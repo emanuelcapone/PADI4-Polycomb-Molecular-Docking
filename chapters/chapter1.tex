@@ -1,0 +1,92 @@
+% ===========================
+%   CHAPTER 1 — Introduction
+% ===========================
+\chapter{The biological background}
+
+\section{Polycomb proteins and PADI4}
+
+This thesis focuses on the computational study of protein–peptide interactions, with a particular emphasis on Polycomb proteins and epigenetic mechanisms and their interaction with the citrullinating enzyme PADI4.
+
+Polycomb-group proteins (PcG proteins) are a family of protein complexes that can remodel chromatin such that epigenetic silencing of genes takes place.
+
+Specific and unique gene expression programs are necessary for the proper development of multicellular organisms. Research into these intricate mechanisms is currently underway, and the results obtained so far suggest that post-translational modifications of histones and chromatin help modulate transcription and gene expression.
+Polycomb systems comprise several sets of multi-protein complexes involved in processes such as the catalysis of histone modifications and interactions with nucleosomes, primarily promoting the transcriptional repression of various genes as well as, in some cases, increased gene activation.
+
+Polycomb genes were first discovered over 70 years ago in Drosophila melanogaster, where they are required for the repression of homeotic (Hox) genes, which are involved in body plan specification. Their mammalian orthologs play a key role in modulating gene expression during development. Polycomb proteins assemble into one of two major multiprotein complexes capable of modifying histones.
+
+The Polycomb Repressor Complex 1 (PRC1) is an E3 ubiquitin ligase capable of mono-ubiquitinating histone H2A at Lys119. On the other hand, the Polycomb Repressor Complex 2 (PRC2) is capable of mono-, di-, and trimethylating histone H3 at Lys27. Both PRC1 and PRC2 form Polycomb chromatin domains that are particularly rich in H2AK119ub1, H3K27me3, and the Polycomb complexes themselves. 
+
+The protein analyzed in this study is Peptidylarginine deiminase 4 (PADI4, also known as PAD4), a member of the peptidylarginine deiminase family of hydrolytic enzymes. The PADI gene family in humans comprises five distinct genes encoding highly homologous isoforms, named PADI1, PADI2, PADI3, PADI4, and PADI6. Most PADI isoforms exist as homodimers. All of them have molecular masses ranging from 74 to 77 kDa for the monomer (i.e., 663–694 residues). Each PADI gene exhibits a different expression pattern
+depending on the tissue, cell type, stage of cell differentiation, and physiological or pathological conditions \cite{AraujoAbad2023}.
+
+PADIs are present in a wide variety of cell types and tissues, including the epidermis and the uterus (PADI1), skeletal muscle, the brain, inflammatory cells, various tumor cell lines, and secretory glands (PADI2), hair follicles and keratinocytes (PADI3), granulocytes and various types of tumors (PADI4), as well as oocytes and embryos (PADI6).
+It is important to note that, while all PADIs are found in the cell cytoplasm, PADI4 is the only isoenzyme for which a role in histone deimination has been confirmed, although recent studies suggest that PADI2 may also deiminate histones \cite{Bicker2013}.
+
+Under physiological conditions, PADI4 catalyzes the post-translational conversion of positively charged peptidyl-arginine residues into neutral peptidyl-citrulline residues in a calcium-dependent (Ca$^{2+}$) manner. 
+
+PADI4 is located in cytoplasmic granules of inflammatory cells (eosinophils, neutrophils and macrophages), mammary gland cells, stem cells, and tumor cells, where it is highly expressed, either in the cytosol or in the nucleus. PADI4 is involved in gene transcription and immune system modulation.
+PADIs are involved in apoptosis, tissue aging, nerve growth, inflammation, embryonic development, epithelial differentiation, and the transcriptional regulation of
+gene expression. Furthermore, several immune-mediated diseases and many types of cancers are associated with increased levels of certain PADI isoforms and their citrullinated targets in various tissues \cite{AlvarezRodriguezING4}.
+
+\subsection{Structural Organization of PADI4}
+
+Unlike some intrinsically disordered proteins with which it interacts, PADI4 is a highly structured, well-folded enzyme that exists in its active state as a homodimer.
+
+The PADI4 monomer displays a distinctive three-lobed linear architecture consisting of an N-terminal domain, composed of two immunoglobulin-like modules arranged in a linear fashion, and a C-terminal domain, which contains the enzymatic active pocket.
+
+The active site of PADI4 contains a key catalytic cysteine residue, Cys645, which is directly engaged in the nucleophilic catalysis of the arginine-to-citrulline conversion.
+During substrate binding, the guanidine group of the target arginine residue is oriented toward the catalytic pocket where it undergoes deimination.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.7\textwidth]{PADI4_dimer.png}
+    \caption{Three-dimensional structure of the PADI4 homodimer. The two monomers are shown in cartoon representation (blue and gray). The catalytic residue Cys645 is highlighted as red spheres. The C-terminal catalytic domain contains the active pocket responsible for the calcium-dependent deimination of peptidyl-arginine residues.}
+    \label{fig:padi4_dimer}
+\end{figure}
+
+\section{Polycomb-derived peptides}
+
+The Polycomb repressive complexes can be considered a paradigm of chromatin-based gene regulation in animals. Two of the proteins involved in such complexes are the Ring finger protein 1 (RING1) and the intrinsically disordered protein RYBP, which is capable of binding to RING1 in the Polycomb complexes. 
+
+\subsection{RING1}
+
+The catalytic core of the E3-ubiquitine ligase Polycomb Repressive Complex 1 (PRC1) is formed by RING1B (334 residues), or alternatively its paralogue RING1A, and one of the six Polycomb group ring finger (PCGF) proteins. PADI4 binds to both the N-terminal RING domain (residues 1–221, disordered) and C-terminal RING-finger (residues 228–336, RAWUL domain) regions of RING1B. Experimental studies demonstrated that Trp319 in C-RING1B directly contacts Cys645 in the active site of PADI4, positioning Arg231 for modification. RING1B is involved in the development and progression of several human cancers, especially human hepatocellular and pancreatic ones \cite{AraujoAbad2024}.
+
+\subsection{RYBP}
+
+It is an intrinsically disordered, highly basic epigenetic factor (228 residues). The N-terminal loop of RYBP (residues 51–55, STRKP) docks with its Arg53 residue directly into the catalytic domain of PADI4.
+The hampering of the interaction between PADI4 and RYBP might have key applications in the therapeutic suppression and development of some tumors \cite{AraujoAbad2023}. 
+
+\section{Citrullination}
+
+Citrullination is a post-translational modification (PTM) catalyzed by peptidyl-arginine deiminases (PADI/PADIs), which convert arginine residues bound to a polypeptide into citrulline in the presence of Ca2+ ions.
+
+Citrulline (\ce{C6H13N3O3}) is a non-proteinogenic amino acid generated by the enzymatic deimination of peptidyl-arginine residues.
+Unlike the canonical amino acids encoded by the genetic code, citrulline is introduced post-translationally through the catalytic activity of PAD enzymes.
+
+
+Unlike phosphorylation, the reaction in this case is irreversible: there are no known decitrullinases that can reverse it through simple hydrolysis. Therefore, if the substrate protein is not degraded, the modification is permanent.
+The key physicochemical consequence is the neutralization of arginine’s positive charge. For this reason, citrullination can alter the molecular properties of the polypeptide chain, electrostatic interactions, and, consequently, binding to protein partners. The effect, however, is not uniform: it depends on the sequence, the modified site, and the binding partner.
+Many ligands, such as peptides derived from RYBP and RING1B, interact with or near the active site of PADI4.
+Specifically, in the RYBP protein, the arginine post-translationally modified by PADI4 appears to be Arg53, although Arg56 is also very close; both are located at the N-terminal end, whereas in the C-RING1B protein, the modified arginine is Arg231.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.6\textwidth]{citrullination.png}
+    \caption{Chemical reaction of citrullination catalyzed by peptidylarginine deiminases (PADs), converting the positively charged guanidinium group of an arginine residue into a neutral ureido group of a citrulline residue.}
+    \label{fig:citrullination}
+\end{figure}
+
+\subsection{RYBP as a possible substrate for PADI4}
+
+RYBP is an intrinsically disordered, multifunctional protein with an N-terminal zinc finger domain; PADI4, on the other hand, is described as a well-folded protein. The two proteins have been observed to be associated in the nucleus and cytosol of various tumor cell lines using immunofluorescence and proximity ligation assay (PLA), and they also interact in vitro with an affinity in the low micromolar range, approximately 1 $\mu M$, as measured by ITC and fluorescence.
+The AlphaFold2-multimer results place Arg53 of RYBP within the catalytic domain of PADI4 and suggest its incorporation into the active site. Taken together, these results make RYBP a candidate substrate for PADI4 and identify Arg53 as the leading candidate residue \cite{AraujoAbad2023}.
+
+\subsection{RING1B and PADI4}
+
+RING1B is an E3 ligase of the Polycomb complex and is involved in transcriptional repression and the monoubiquitination of histone H2A. A PADI4-RING1B interaction has been observed in the nucleus and cytosol of tumor cell lines using immunofluorescence and PLA.
+Both isolated RING1B fragments, the N-terminal fragment (1–221) and the C-terminal fragment (228–336), bind to PADI4; the reported dissociation affinities are in the low micromolar range, approximately 2–10 $\mu M$.
+This interaction may involve the citrullination of RING1B \cite{AraujoAbad2024}.
+
+Studying how PADI4 recognizes its peptide substrates is essential for understanding the principles of citrullination and could contribute to the development of strategies, both diagnostic and therapeutic, aimed at modulating these interactions.
+In this context, molecular docking represents a valuable approach for predicting the preferred binding poses of the peptides analyzed in this study within the catalytic pocket of PADI4, which contains the active site responsible for the enzymatic reaction.
