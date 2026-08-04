@@ -67,6 +67,35 @@ For a subset of peptide fragments, manual adjustments to the side-chain rotamers
     \label{fig:peptide_models}
 \end{figure}
 
+\subsection{Citrullinated peptide generation}
+
+The citrullinated peptide variants were generated manually based on the respective wild-type peptide structures. The arginine residues selected were modified to mimic the post-translational deimination catalyzed by PADI4. Specifically, the terminal guanidinium group of the arginine was converted to the neutral ureido group characteristic of citrulline, while preserving the peptide’s backbone structure and the overall geometry of the side chain. The resulting citrulline residues were constructed by modifying the terminal atoms of the arginine side chain and adding the carbonyl oxygen required for the chemical structure of citrulline. The generated models were subsequently inspected visually to verify correct connectivity and the absence of structural inconsistencies.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{RING1B_WT_detail.png}
+        \caption{C-RING-wt detail}
+        \label{fig:ring1b_wt_detail}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{RYBP_WT_detail.png}
+        \caption{RYBP-wt detail}
+        \label{fig:rybp_wt_detail}
+    \end{subfigure}
+    \caption{Detailed view of the target arginine residues selected for citrullination: (a) Arg231 in C-RING-wt and (b) Arg53/Arg56 in RYBP-wt.}
+    \label{fig:peptide_details}
+\end{figure}
+
+The conversion from arginine to citrulline involved replacing the terminal imino/amino functionality of the guanidinium group with a carbonyl oxygen, resulting in the loss of the positive charge associated with the arginine side chain.
+
+
+\subsection{Terminal capping}
+
+
 
 \section{Preparation of the PADI4 receptor}
 
