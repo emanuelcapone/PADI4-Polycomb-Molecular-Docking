@@ -90,11 +90,22 @@ The citrullinated peptide variants were generated manually based on the respecti
     \label{fig:peptide_details}
 \end{figure}
 
-The conversion from arginine to citrulline involved replacing the terminal imino/amino functionality of the guanidinium group with a carbonyl oxygen, resulting in the loss of the positive charge associated with the arginine side chain.
+The conversion from arginine to citrulline involved replacing the terminal imino\slash amino functionality of the guanidinium group with a carbonyl oxygen, resulting in the loss of the positive charge associated with the arginine side chain.
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{CIT_conversion.png}
+    \caption{Chemical structure conversion from arginine to citrulline, showing the replacement of the guanidinium group with the neutral ureido group.}
+    \label{fig:cit_conversion}
+\end{figure}
 
 \subsection{Terminal capping}
 
+All selected protein regions were modeled as isolated peptides, characterized by an acetylated N-terminus and an amidated C-terminus. This procedure was applied to both the wild-type peptides and their respective citrullinated variants.  
+Terminal capping was performed manually using ChimeraX. Two glycine residues were added to each peptide, one at the N-terminus and one at the C-terminus, which were subsequently modified to yield the ACE and NHE capping groups.  
+To construct the N-terminal cap, the added glycine was modified while retaining the C, O, and C$_\alpha$ atoms. The C$_\alpha$ atom was subsequently converted to a methyl group, and the residue was renamed ACE to represent the terminal acetyl group. To construct the C-terminal cap, only the N atom of the added glycine was retained, and the residue was renamed NHE to represent the amidated C-terminal end.  
+During this procedure, the sequence and peptide backbone of the region of interest were kept unchanged. Capping allowed both ends of the peptide to be blocked and the formal charges associated with the free terminal amino and carboxyl groups to be neutralized, reproducing conditions more similar to those of a peptide segment within a protein.
+At the end of the construction process, the models were subjected to a visual inspection to verify the correct connectivity between atoms, the consistency of valence, the correct naming of the ACE and NHE residues, and the absence of obvious structural anomalies or steric hindrances.
 
 
 \section{Preparation of the PADI4 receptor}
