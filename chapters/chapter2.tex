@@ -13,13 +13,6 @@ Molecular simulations provide an atomic-level description of biomolecular system
 
 Computational molecular modeling involves several complementary approaches, including quantum mechanics, molecular mechanics, molecular dynamics simulations, and Monte Carlo techniques.
 
-\section{Monte Carlo methods}
-
-The first studies on physics simulations (Metropolis et al., 1953) laid the foundation for modern Monte Carlo simulation, where random numbers play a role in simulations.
-This is a specific technique that is still widely used today and is simply referred to as “Metropolis Monte Carlo”. The original models were highly idealized representations of molecules, such as rigid spheres and disks, but within a few years, Monte Carlo (MC) simulations were conducted using the Lennard-Jones interaction potential (Wood and Parker, 1957). This made it possible to compare data obtained from experiments on, for example, liquid argon, with computer-generated thermodynamic data derived from a model \cite{allen2017computer}.
-
-Instead of integrating the equations of motion, Monte Carlo methods generate a sequence of configurations using stochastic shifts that are accepted or rejected based on statistical criteria, in most cases, the Metropolis acceptance probability. In this way, the sampled configurations reproduce the desired thermodynamic ensemble.
-
 \section{Potential energy surfaces}
 
 In molecular modeling, it is always assumed that the Born-Oppenheimer approximation holds. This allows the electronic motions to be separated from the nuclear motions; the much smaller mass of the electrons means that they can quickly adapt to any change in the nuclear positions. Consequently, the energy of a molecule in its ground electronic state can be considered a function of the nuclear coordinates alone: 
@@ -57,99 +50,6 @@ There may be a very large number of minima on the energy surface. The minimum wi
 Geometry optimization algorithms iteratively modify the atomic coordinates until the gradient of the potential energy becomes negligible, thereby locating stationary points on the PES.
 
 The concept of the potential energy surface underlies virtually all molecular modeling techniques. Molecular dynamics explores the potential energy surface (PES) by integrating Newton’s equations of motion, while geometric optimization algorithms directly search for stationary points. Similarly, molecular docking can be interpreted as the exploration of the ligand-protein energy landscape to identify energetically favorable binding conformations.
-
-\section{Molecular mechanics and force fields}
-
-The quantum-mechanical description of a system is formally expressed by the Schr\"odinger equation
-\begin{equation}
-    H\Psi = E\Psi,
-\end{equation}
-where the energy and the wavefunction depend on the quantum-mechanical behaviour of the particles. For large biomolecular systems, however, a complete quantum-mechanical treatment is extremely expensive from a computational point of view. Molecular mechanics therefore replaces the explicit quantum-mechanical description with a classical model in which atoms are represented as interacting particles and the potential energy is described by a parametrized functional form \cite{leach2001molecular}.
-
-The main advantage is a substantial reduction in computational cost, which makes it possible to study much larger systems and to explore a greater number of molecular configurations. This approximation does not describe electrons explicitly and, in standard classical force fields, does not directly represent the breaking and formation of chemical bonds.
-
-\subsection{The energy function}
-
-In the molecular mechanics formalism, the potential energy depends on the atomic coordinates $\mathbf{R}$ and is generally separated into bonded and non-bonded contributions:
-\begin{equation}
-V(\mathbf{R}) = V_{\mathrm{bonded}} + V_{\mathrm{nonbonded}}.
-\end{equation}
-
-A more detailed expression, suitable for describing the potential energy surface (PES), is
-\begin{equation}
-V(\mathbf{R}) = V_{\mathrm{bond}} + V_{\mathrm{angle}} + V_{\mathrm{dihedral}} + V_{\mathrm{vdW}} + V_{\mathrm{elec}}.
-\end{equation}
-
-Bond stretching is described by a harmonic potential:
-\begin{equation}
-V_{\mathrm{bond}} = \sum_{\mathrm{bonds}} \frac{1}{2}k_r(r-r_0)^2,
-\end{equation}
-where $r$ is the instantaneous bond length, $r_0$ is the equilibrium bond length, and $k_r$ is the force constant. The energy increases when the bond is displaced from its equilibrium configuration. Similarly, angle bending is described by
-\begin{equation}
-V_{\mathrm{angle}} = \sum_{\mathrm{angles}} \frac{1}{2}k_{\theta}(\theta-\theta_0)^2,
-\end{equation}
-where $\theta_0$ is the equilibrium angle and $k_{\theta}$ is the corresponding force constant.
-
-The torsional contribution is expressed through a periodic function:
-\begin{equation}
-V_{\mathrm{dihedral}} = \sum_{\mathrm{dihedrals}} \frac{V_n}{2}\left[1+\cos(n\phi-\gamma)\right].
-\end{equation}
-This expression describes the periodic energy associated with rotation around a bond. Torsional degrees of freedom are a major source of conformational flexibility. In peptides, the presence of many such degrees of freedom produces a large conformational search space, which is also relevant to peptide docking.
-
-Among the non-bonded contributions are van der Waals interactions, often represented by the Lennard--Jones potential:
-\begin{equation}
-    V_{\mathrm{vdW}} = \sum_{i<j}4\epsilon_{ij}
-    \left[\left(\frac{\sigma_{ij}}{r_{ij}}\right)^{12}
-    -\left(\frac{\sigma_{ij}}{r_{ij}}\right)^6\right].
-\end{equation}
-The $r^{-12}$ term represents short-range repulsion, whereas the $r^{-6}$ term represents dispersive attraction. The parameter $\epsilon$ determines the depth of the minimum, while $\sigma$ defines the distance scale. This contribution is directly related to steric effects: excessively short interatomic distances produce repulsion and may indicate steric clashes or penetration in a docking pose.
-
-The electrostatic contribution can be written as
-\begin{equation}
-    V_{\mathrm{elec}} = \sum_{i<j}\frac{1}{4\pi\epsilon_0}\frac{q_iq_j}{r_{ij}},
-\end{equation}
-where $q_i$ and $q_j$ are partial atomic charges and $r_{ij}$ is the distance between the particles. This term represents electrostatic interactions.
-In practical molecular mechanics force fields, the treatment of electrostatic screening and solvent effects depends on the adopted model and parametrization.
-
-The complete potential-energy expression can therefore be summarized as
-\begin{equation}
-\begin{split}
-V(\mathbf{R}) ={}& \sum_{\mathrm{bonds}} k_r(r-r_0)^2
- + \sum_{\mathrm{angles}} k_{\theta}(\theta-\theta_0)^2 \\
-&+ \sum_{\mathrm{dihedrals}} \frac{V_n}{2}\left[1+\cos(n\phi-\gamma)\right] \\
-&+ \sum_{i<j}4\epsilon_{ij}
-\left[\left(\frac{\sigma_{ij}}{r_{ij}}\right)^{12}
--\left(\frac{\sigma_{ij}}{r_{ij}}\right)^6\right] \\
-&+ \sum_{i<j}\frac{1}{4\pi\epsilon_0}\frac{q_iq_j}{r_{ij}}.
-\end{split}
-\end{equation}
-
-\subsection{Force-field parameters and limitations}
-
-A force field is defined not only by its functional form, but by the combination of the functional form and its parameters:
-\begin{equation*}
-    \text{Force field} = \text{functional form} + \text{parameters}.
-\end{equation*}
-The parameters include $r_0$, $\theta_0$, $k_r$, $k_{\theta}$, $V_n$, $\gamma$, the partial charges $q_i$, and the van der Waals parameters $\epsilon_i$ and $\sigma_i$. Different combinations of functional forms, parameter sets, and parametrization strategies give rise to different force fields, including AMBER, CHARMM, OPLS, and GROMOS \cite{MacKerell1998, Guvench2008}.
-
-Molecular mechanics is not an exact description of the real potential energy surface. A classical force field does not explicitly describe electrons, is parametrized using experimental data and/or quantum-mechanical results, and represents the real PES through an approximate functional form. It may also present difficulties in describing polarization, charge transfer, and chemical reactions and, in general, does not allow bond breaking or bond formation to be represented directly.
-
-This limitation is particularly important for catalysed reactions such as the citrullination reaction catalysed by PADI4. A classical force field can be used to study the structure, conformation, and interactions of the complex, but it cannot provide a complete description of the chemical transformation itself. Such a description would require a quantum-mechanical or multiscale treatment.
-
-Within molecular mechanics, the force field therefore provides an approximate representation of the potential energy surface introduced in the previous section. Each set of atomic coordinates is assigned a potential energy according to the chosen functional form and parameters.
-
-\section{Molecular dynamics}
-
-Molecular dynamics (MD) is a computational method that numerically solves Newton's equations of motion for a system of interacting particles to generate a trajectory, acting as a sampling technique to determine macroscopic thermodynamic properties via statistical mechanics.
-
-Under the ergodic hypothesis, sufficiently long MD trajectories can be used to sample the relevant statistical ensemble. Ensemble averages of appropriate observables can then be used to estimate macroscopic thermodynamic quantities, while free-energy differences generally require dedicated statistical-mechanical methods.
-
-To better understand molecular dynamics, it is necessary to introduce the concept of the energy landscape: the trajectory generated by MD is a path through high-dimensional phase space. Thermal fluctuations can drive the system across some potential-energy barriers, allowing the trajectory to sample different regions of the energy landscape. However, high barriers may lead to limited sampling and trapping in metastable states.
-
-Although studies on molecular dynamics had already been conducted as early as 1964, the year Rahman performed the first MD simulation of a more realistic liquid (argon) using a Lennard-Jones potential, calculating diffusion constants that were reasonably consistent with experimental values, the first milestone was reached in 1977: McCammon, Gelin, and Karplus published the first molecular dynamics simulation of a realistic protein, the bovine pancreatic trypsin inhibitor (BPTI), in a vacuum \cite{McCammon1977}.
-This paper demonstrated that proteins are dynamic entities subject to fluctuations and paved the way for the computational study of biomolecular function.
-
-Since then, this field has experienced exponential growth, driven by advances in computer hardware (particularly GPUs) and algorithms, which have made it possible to simulate increasingly large and complex systems, ranging from entire viruses to fragments of genes.
 
 \section{Molecular docking}
 
@@ -201,6 +101,10 @@ From the perspective of the potential energy surface, peptide docking correspond
 To distinguish biologically relevant poses from energetically unfavorable ones, efficient sampling strategies and accurate scoring functions are essential.
 
 Protein-peptide docking has therefore become an active area of methodological development, where recent strategies combine classical physics-based scoring functions, machine learning techniques, and diffusion-based generative models to improve sampling efficiency and prediction accuracy. These developments provide a theoretical basis for the computational strategy adopted in this work.
+
+\section{Traditional docking algorithms: AutoDock Vina}
+
+
 
 \section{Machine learning approaches}
 

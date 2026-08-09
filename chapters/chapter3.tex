@@ -48,25 +48,6 @@ All peptides were initially constructed in an extended main-chain conformation, 
 In some peptide fragments, further corrections of specific side-chain torsion angles were necessary to eliminate steric conflicts involving arginine, histidine, or lysine residues. These corrections were made by manually rotating the corresponding dihedral angles in ChimeraX until a physically reasonable initial conformation was obtained. The corrected structures were subsequently exported in PDB format for further analysis.
 For a subset of peptide fragments, manual adjustments to the side-chain rotamers were necessary to resolve steric conflicts that arose during the initial model construction. Specifically, the corrections involved arginine and histidine residues in the RING1B-derived peptides and lysine residues adjacent to proline in some RYBP-derived peptides. These modifications were made only when necessary for the specific peptide fragment under consideration.
 
-\begin{figure}[H]
-    \centering
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RING1B_WT.png}
-        \caption{C-RING-wt}
-        \label{fig:ring1b_wt}
-    \end{subfigure}
-    \hfill
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RYBP_WT.png}
-        \caption{RYBP-wt}
-        \label{fig:rybp_wt}
-    \end{subfigure}
-    \caption{Three-dimensional structural models of the wild-type peptide ligands: (a) C-RING-wt and (b) RYBP-wt.}
-    \label{fig:peptide_models}
-\end{figure}
-
 \subsection{Citrullinated peptide generation}
 
 The citrullinated peptide variants were generated manually based on the respective wild-type peptide structures. The arginine residues selected were modified to mimic the post-translational deimination catalyzed by PADI4. Specifically, the terminal guanidinium group of the arginine was converted to the neutral ureido group characteristic of citrulline, while preserving the peptide’s backbone structure and the overall geometry of the side chain. The resulting citrulline residues were constructed by modifying the terminal atoms of the arginine side chain and adding the carbonyl oxygen required for the chemical structure of citrulline. The generated models were subsequently inspected visually to verify correct connectivity and the absence of structural inconsistencies.
@@ -91,13 +72,6 @@ The citrullinated peptide variants were generated manually based on the respecti
 \end{figure}
 
 The conversion from arginine to citrulline involved replacing the terminal imino\slash amino functionality of the guanidinium group with a carbonyl oxygen, resulting in the loss of the positive charge associated with the arginine side chain.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{CIT_conversion.png}
-    \caption{Chemical structure conversion from arginine to citrulline, showing the replacement of the guanidinium group with the neutral ureido group.}
-    \label{fig:cit_conversion}
-\end{figure}
 
 \subsection{Terminal capping}
 
