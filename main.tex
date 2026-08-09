@@ -126,6 +126,17 @@
 ]{biblatex}
 \addbibresource{references.bib}       % bibliography database
 
+% Make \cite produce (Author, Year) with the ENTIRE text as one hyperlink
+\DeclareFieldFormat{citehyperref}{%
+  \DeclareFieldAlias{bibhyperref}{noformat}% prevent nested links
+  \bibhyperref{#1}}
+\DeclareCiteCommand{\cite}[\mkbibparens]
+  {\usebibmacro{prenote}}
+  {\usebibmacro{citeindex}%
+   \printtext[citehyperref]{\usebibmacro{cite}}}
+  {\multicitedelim}
+  {\usebibmacro{postnote}}
+
 % -------------------------------------------------------------------
 %   CHAPTER & SECTION HEADINGS (elegant styling via titlesec)
 % -------------------------------------------------------------------
