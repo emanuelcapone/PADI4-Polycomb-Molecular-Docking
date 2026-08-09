@@ -3,9 +3,67 @@
 % ===========================
 \chapter{The biological background}
 
-\section{Polycomb proteins and PADI4}
+\section{Proteins}
 
-This thesis focuses on the computational study of protein–peptide interactions, with a particular emphasis on Polycomb proteins and epigenetic mechanisms and their interaction with the citrullinating enzyme PADI4.
+Proteins are a large group of organic compounds consisting of sequences of amino acids linked together by peptide bonds, which form between the amino group and the carboxyl group. Proteins perform a wide range of functions within living organisms, including the catalysis of metabolic reactions, participation in processes such as DNA replication, responses to stimuli, and the transport of molecules. Amino acids are the fundamental building blocks of the primary structure of proteins. From a chemical standpoint, an amino acid is an organic compound containing an amino group (NH$_2$), a carboxyl group (COOH), a hydrogen atom, and a variable side chain attached to a central carbon atom. In addition to these groups, each amino acid is characterized by a variable residue, generally denoted by R, known as the amino acid’s side chain.
+
+Amino acids form chains through peptide bonds. The sequence of amino acids in the peptide chain forms the primary structure of the protein. The secondary, tertiary, and quaternary structures, on the other hand, describe increasingly complex levels of protein organization.
+
+The secondary structure is the local three-dimensional conformation of the polypeptide backbone, without taking into account the overall arrangement of the side chains. The peptide group has a rigid, planar structure. The most common secondary structures are $\alpha$-helices and $\beta$-strands. In $\beta$-sheets, hydrogen bonds are formed between adjacent $\beta$-strands rather than within a single strand. There are two types of $\beta$-sheets, in which the peptide chains are oriented in opposite directions (antiparallel) or in the same direction (parallel).
+
+The tertiary structure refers to the three-dimensional arrangement of an entire polypeptide, including the spatial organization of its side chains. Tertiary structures result from the combination of secondary-structure elements and the interactions between the side chains.
+
+Finally, the quaternary structure consists of two or more polypeptide chains, which are called subunits.
+
+Proteins can be classified as fibrous or globular based on their overall morphology. Fibrous proteins generally have elongated and repetitive structures and perform protective, connective, or supportive functions. Globular proteins, on the other hand, generally have compact three-dimensional structures and perform functions such as catalysis of highly specific reactions, molecular transport, gene regulation, and structural organization. Examples include enzymes, transport proteins, transcription factors, and histones, which are structural components of chromatin.
+
+\section{Post-translational modifications and citrullination}
+
+Proteins are synthesized based on the information contained in the nucleotide sequences of genes. However, the number of proteins and functional states present in a cell is much greater than what would be expected based solely on the sequences encoded by the genome. Post-translational modifications help to expand this diversity by introducing new chemical and functional properties into proteins that have already been synthesized.
+
+Post-translational modifications can alter the conformation, stability, cellular localization, and activity of proteins. They can also alter the electrical charge and interactions with DNA, RNA, other proteins, and small molecules. In this way, PTMs play a role in regulating numerous cellular processes, including signal transduction, the cell cycle, differentiation, metabolism, the immune response, and transcriptional regulation.
+
+PTMs can occur at different stages of a protein’s life cycle. Some modifications occur immediately after synthesis and may contribute to the proper folding of the polypeptide chain. Others are introduced later in response to cellular or environmental stimuli and can activate, inhibit, or modulate specific signaling pathways.
+
+Abnormal regulation of PTMs can alter protein properties and impair their function. For this reason, alterations in post-translational modifications have been linked to the development and progression of numerous diseases, including cancer, metabolic diseases, inflammatory diseases, and neurodegenerative disorders \cite{Zhong2023}.
+
+In particular, histone PTMs contribute to the regulation of chromatin structure and gene expression. Alterations in these processes can influence cell proliferation, differentiation, and the development of various diseases.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{ptm.png}
+    \caption{Overview of common types of protein post-translational modifications (PTMs), classified into categories such as small molecules, lipids, carbohydrates, and polypeptides \cite{Zhong2023}.}
+    \label{fig:ptm}
+\end{figure}
+
+Among the various post-translational modifications, citrullination is particularly relevant to this study because it modifies the arginine side chain and can therefore influence the electrostatic properties and interactions of the modified proteins.
+
+Citrullination is a post-translational modification (PTM) catalyzed by peptidyl-arginine deiminases (PADIs, also known as PADs), which convert arginine residues bound to a polypeptide into citrulline in the presence of \ce{Ca^{2+}} ions.
+
+Citrulline (\ce{C6H13N3O3}) is a non-proteinogenic amino acid generated by the enzymatic deimination of peptidyl-arginine residues.
+Unlike the canonical amino acids encoded by the genetic code, citrulline is introduced post-translationally through the catalytic activity of PADI enzymes.
+Although the chemical difference between arginine and citrulline is relatively small, the modification removes the positive charge of the arginine side chain and can therefore alter electrostatic interactions, hydrogen bonding, protein conformation, and molecular recognition.
+
+Unlike phosphorylation, citrullination is generally considered an irreversible modification, as no validated enzymatic activity capable of reversing citrullination, commonly referred to as decitrullination, has been identified. Therefore, if the substrate protein is not degraded, the modification is permanent.
+The key physicochemical consequence is the neutralization of arginine’s positive charge. For this reason, citrullination can alter the molecular properties of the polypeptide chain, electrostatic interactions, and, consequently, binding to protein partners. The effect, however, is not uniform: it depends on the sequence, the modified site, and the binding partner.
+
+Citrullination frequently affects solvent-exposed arginine residues, including residues located in flexible or intrinsically disordered regions. However, the accessibility and local structural environment of the target residue are more relevant than disorder alone.
+
+Many ligands, such as peptides derived from RYBP and RING1B, interact with or near the active site of PADI4.
+Specifically, in the RYBP protein, the arginine post-translationally modified by PADI4 appears to be Arg53, although Arg56 is also very close; both are located at the N-terminal end, whereas in the C-RING1B protein, the modified arginine is Arg231.
+
+Citrullination has been implicated in chromatin regulation, inflammatory processes, autoimmune diseases, cancer, and neurodegenerative disorders.
+
+Although citrullination has been increasingly investigated, many aspects of its substrate specificity, biological regulation, and functional consequences remain incompletely understood.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{citrullination.png}
+    \caption{Chemical reaction of citrullination catalyzed by peptidylarginine deiminases (PADs), converting the positively charged guanidinium group of an arginine residue into a neutral ureido group of a citrulline residue.}
+    \label{fig:citrullination}
+\end{figure}
+
+\section{Polycomb proteins}
 
 Polycomb-group proteins (PcG proteins) are a family of protein complexes that can remodel chromatin such that epigenetic silencing of genes takes place.
 
@@ -15,6 +73,8 @@ Polycomb systems comprise several sets of multi-protein complexes involved in pr
 Polycomb genes were first discovered over 70 years ago in Drosophila melanogaster, where they are required for the repression of homeotic (Hox) genes, which are involved in body plan specification. Their mammalian orthologs play a key role in modulating gene expression during development. Polycomb proteins assemble into one of two major multiprotein complexes capable of modifying histones.
 
 The Polycomb Repressor Complex 1 (PRC1) is an E3 ubiquitin ligase capable of mono-ubiquitinating histone H2A at Lys119. On the other hand, the Polycomb Repressor Complex 2 (PRC2) is capable of mono-, di-, and trimethylating histone H3 at Lys27. Both PRC1 and PRC2 form Polycomb chromatin domains that are particularly rich in H2AK119ub1, H3K27me3, and the Polycomb complexes themselves. 
+
+\section{PADI4}
 
 The protein analyzed in this study is Peptidylarginine deiminase 4 (PADI4, also known as PAD4), a member of the peptidylarginine deiminase family of hydrolytic enzymes. The PADI gene family in humans comprises five distinct genes encoding highly homologous isoforms, named PADI1, PADI2, PADI3, PADI4, and PADI6. Most PADI isoforms exist as homodimers. All of them have molecular masses ranging from 74 to 77 kDa for the monomer (i.e., 663–694 residues). Each PADI gene exhibits a different expression pattern
 depending on the tissue, cell type, stage of cell differentiation, and physiological or pathological conditions \cite{AraujoAbad2023}.
@@ -56,26 +116,6 @@ The catalytic core of the E3-ubiquitine ligase Polycomb Repressive Complex 1 (PR
 
 It is an intrinsically disordered, highly basic epigenetic factor (228 residues). The N-terminal loop of RYBP (residues 51–55, STRKP) docks with its Arg53 residue directly into the catalytic domain of PADI4.
 The hampering of the interaction between PADI4 and RYBP might have key applications in the therapeutic suppression and development of some tumors \cite{AraujoAbad2023}. 
-
-\section{Citrullination}
-
-Citrullination is a post-translational modification (PTM) catalyzed by peptidyl-arginine deiminases (PADI/PADIs), which convert arginine residues bound to a polypeptide into citrulline in the presence of Ca2+ ions.
-
-Citrulline (\ce{C6H13N3O3}) is a non-proteinogenic amino acid generated by the enzymatic deimination of peptidyl-arginine residues.
-Unlike the canonical amino acids encoded by the genetic code, citrulline is introduced post-translationally through the catalytic activity of PAD enzymes.
-
-
-Unlike phosphorylation, the reaction in this case is irreversible: there are no known decitrullinases that can reverse it through simple hydrolysis. Therefore, if the substrate protein is not degraded, the modification is permanent.
-The key physicochemical consequence is the neutralization of arginine’s positive charge. For this reason, citrullination can alter the molecular properties of the polypeptide chain, electrostatic interactions, and, consequently, binding to protein partners. The effect, however, is not uniform: it depends on the sequence, the modified site, and the binding partner.
-Many ligands, such as peptides derived from RYBP and RING1B, interact with or near the active site of PADI4.
-Specifically, in the RYBP protein, the arginine post-translationally modified by PADI4 appears to be Arg53, although Arg56 is also very close; both are located at the N-terminal end, whereas in the C-RING1B protein, the modified arginine is Arg231.
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.6\textwidth]{citrullination.png}
-    \caption{Chemical reaction of citrullination catalyzed by peptidylarginine deiminases (PADs), converting the positively charged guanidinium group of an arginine residue into a neutral ureido group of a citrulline residue.}
-    \label{fig:citrullination}
-\end{figure}
 
 \subsection{RYBP as a possible substrate for PADI4}
 

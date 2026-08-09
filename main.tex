@@ -115,9 +115,10 @@
 % -------------------------------------------------------------------
 \usepackage[
     backend=biber,
-    style=numeric-comp,        % numeric compressed: [1–3]
+    style=authoryear,          % author–year: (Zhong et al., 2023)
     sorting=nyt,               % name-year-title ordering
     maxbibnames=99,
+    maxcitenames=2,            % show up to 2 authors, then "et al."
     giveninits=true,
     doi=true,
     url=false,
@@ -270,10 +271,7 @@
             {\fontsize{13}{16}\selectfont Prof. Bruno Rizzuti\par}
 
             \vspace{0.4cm}
-
-            {\fontsize{13}{16}\bfseries\itshape Co-Supervisor\par}
-            \vspace{0.1cm}
-            {\fontsize{13}{16}\selectfont Prof. Giovanni Iacucci\par}
+            
         \end{minipage}
         \hfill
         \begin{minipage}[t]{0.48\textwidth}
