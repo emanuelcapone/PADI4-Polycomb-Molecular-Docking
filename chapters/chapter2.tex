@@ -190,18 +190,6 @@ The effective use of backpropagation was a major achievement of the connectionis
     \label{fig:backpropagation}
 \end{figure}
 
-\subsection{Machine learning in structural biology}
-
-Protein structure prediction involves predicting the three-dimensional structure that a protein adopts based on its amino acid sequence. This is important for understanding how proteins function. The challenge is particularly evident when considering the large disparity between the number of known protein sequences and the much smaller number of experimentally determined structures.
-
-A major breakthrough in this field was achieved with AlphaFold 2, which demonstrated that deep learning could be used to predict protein structures with unprecedented accuracy. AlphaFold 2 predicts a protein's three-dimensional structure by combining amino acid sequences with evolutionary data from multiple sequence alignments (MSAs) and, when available, structural templates. The approach demonstrated the capacity of deep learning to learn structural relationships from sequence and evolutionary information, achieving near-experimental accuracy for a significant portion of the targets assessed in CASP14 \cite{Jumper2021}.
-
-This framework was expanded from single-protein structure prediction to biomolecular complex prediction in a later development called AlphaFold 3. AlphaFold 3 is more directly applicable to the study of molecular interactions since it can model complexes that include proteins, nucleic acids, small molecules, ions, and modified residues \cite{Abramson2024}. Unlike AlphaFold 2, AlphaFold 3 incorporates a diffusion-based generative process. During training, the model learns to recover molecular structures from noisy atomic coordinates, whereas during inference it progressively denoises randomly initialized atomic coordinates to generate plausible molecular configurations.
-
-This distinction is relevant to molecular docking. Structure prediction methods such as AlphaFold aim to determine a plausible three-dimensional arrangement of molecular components, whereas docking specifically addresses the relative spatial arrangement of interacting molecules and the identification of favorable binding poses.
-
-Thus, although modern structure-prediction models can directly generate models of biomolecular complexes, molecular docking remains conceptually focused on the sampling and ranking of alternative binding poses.
-
 \subsection{Generative models}
 
 A discriminative model attempts to define a connection between input and output variables. In supervised learning, the common objective is to estimate a conditional probability distribution like $\mathrm{p}(\mathrm{y} | \mathrm{x})$. The model is thus concerned with predicting a variable or a label based on observed information.
@@ -238,29 +226,66 @@ p_{\theta}(\mathbf{x}_{t-1}|\mathbf{x}_t),
 enabling the model to iteratively denoise the sample and generate a new sample from the learned data distribution. Starting from a noisy state, the model therefore performs a sequence of denoising steps:
 
 \[
-\mathbf{x}_T \rightarrow \mathbf{x}_{T-1} \rightarrow \cdots \rightarrow \mathbf{x}_1 \rightarrow \mathbf{x}_0.
+\mathbf{x}_T\rightarrow\mathbf{x}_{T-1}\rightarrow\cdots
+\rightarrow\mathbf{x}_1\rightarrow\mathbf{x}_0.
 \]
 
 Because the reverse process is stochastic, a diffusion model can generate multiple different samples from the same initial noise distribution. This feature may be especially important in the case where there exists more than one possible solution, which often occurs for molecular structures and intermolecular interactions.
 
 Moreover, a diffusion model may be conditioned on some extra data. In the context of conditional generative modeling, the reverse process would depend not only on the noisy variable but also on the conditioning variable $\mathbf{c}$. This allows the generation of structures that would be consistent with the provided molecular context. For molecular applications, this context might be the structure of a receptor, identity of a ligand or some other structural data.
 
-In the case of docking, the variable that is to be sampled is not the image nor a vector in the Euclidean space but rather a molecular pose. The pose may have translational, rotational, and conformational degrees of freedom:
+\subsection{Diffusion models for molecular docking: DiffDock}
 
-\[x=(t,R,\tau).\]
+Molecular docking is the task of predicting how a small ligand molecule binds to a protein, specifically determining the ligand’s position, orientation, and conformation. Traditional docking methods generally combine a search algorithm, which explores the ligand pose space, with a scoring function that ranks the generated configurations. However, the conformational space can be very large, especially in blind docking, and the corresponding scoring landscape may contain numerous local minima.
 
-Thus, the generative process for docking algorithms based on diffusion modeling is defined in the space of molecular poses \cite{Corso2023}.
-
-\subsection{Diffusion models for molecular docking}
-
-Docking is the task of predicting how a small ligand molecule binds to a protein, specifically determining the ligand’s position, orientation, and shape. Some earlier deep learning approaches treated docking as a regression problem. While this cut down on the computational load, it didn’t lead to notably better accuracy.
+Some earlier deep-learning approaches formulated docking as a regression problem. In this setting, the model directly predicts a single ligand pose from the protein structure and the ligand. Although this strategy considerably reduces the computational cost compared with search-based methods, it does not fully reflect the nature of the docking problem. Indeed, a given protein-ligand system may be compatible with multiple binding modes. A regression model forced to predict a single configuration may therefore generate an average pose between different plausible alternatives. Such an average configuration may not correspond to a physically realistic binding mode and may contain steric clashes or self-intersections.
 
 DiffDock, on the other hand, treats docking as a conditional generative problem \cite{Corso2023}. The model learns a distribution of ligand poses conditioned on the protein structure and the ligand itself:
 
-\[\mathrm{p}(\text{pose} | \text{protein}, \text{ligand})\]
+\[
+p(\text{pose}\mid\text{protein},\text{ligand})
+\]
 
-The specific challenge lies in the fact that the pose space is a non-Euclidean manifold. The authors represent it through the product space of the degrees of freedom involved in docking: ligand translations, rigid rotations, and changes in torsion angles. An efficient diffusion process is defined in this space, allowing the iterative generation typical of diffusion models to be applied to molecular poses.
+This formulation allows DiffDock to represent multiple plausible binding configurations rather than producing a single deterministic prediction. The molecular pose is described by the degrees of freedom involved in docking, namely the translation of the ligand relative to the protein, its rigid-body rotation, and the torsional angles associated with its rotatable bonds. It can therefore be represented as
 
-During inference, DiffDock starts with noisy poses and applies the reverse process to generate possible binding configurations. Its generative nature allows it to produce multiple candidate poses rather than a single deterministic prediction. The model also provides confidence estimates, which are useful for selecting the most reliable predictions.
+\[
+\mathbf{x}=(\mathbf{t},\mathbf{R},\boldsymbol{\tau}),
+\]
 
-For instance, on the PDBBind dataset, it achieved a top-1 success rate of 38\% using an RMSD threshold of < 2 \AA, compared to 23\% for the previous state-of-the-art traditional methods and 20\% for the deep learning methods considered. These results position DiffDock as a direct application of the theoretical sequence described above: conditional distribution, a forward process that adds noise, a reverse process that removes it, and the generation of plausible molecular poses.
+where $\mathbf{t}$ denotes the translational degrees of freedom, $\mathbf{R}$ the rigid rotation, and $\boldsymbol{\tau}$ the set of torsional angles.
+
+The pose space is not a conventional Euclidean space because translations, rotations, and torsional angles have different mathematical properties. DiffDock addresses this problem by representing the pose space as a product space of the corresponding degrees of freedom:
+
+\[
+\mathcal{P}=\mathbb{R}^{3}\times SO(3)\times SO(2)^m,
+\]
+
+where $m$ is the number of rotatable bonds in the ligand. This representation enables the definition of a diffusion process directly on the space of molecular poses rather than on unconstrained Cartesian coordinates.
+
+DiffDock applies this forward and reverse diffusion framework directly to the space of molecular poses. During inference, the model progressively refines noisy or randomly initialized poses by updating their translational, rotational, and torsional degrees of freedom.
+
+At each step, the model refines the translational, rotational, and torsional components of the ligand pose. Because the reverse process is stochastic, different samples generated for the same protein-ligand system may correspond to different candidate binding modes.
+
+DiffDock also includes a confidence model that ranks the poses generated by the diffusion model. The confidence score is intended to estimate the likelihood that a predicted pose is close to the experimentally observed structure according to a specified RMSD threshold. The pose with the highest confidence is selected as the top-1 prediction. This score is not a direct estimate of the binding free energy or of the experimental binding affinity; rather, it represents the model's confidence in the structural prediction.
+
+For instance, on the PDBBind blind-docking benchmark, DiffDock achieved a top-1 success rate of approximately 35\% when generating ten poses and 38.2\% when generating forty poses, using an RMSD threshold of $2~\text{\AA}$. These results exceeded the performance of the traditional and deep-learning-based methods considered in the study, which achieved approximately 23\% and 20\%, respectively. These results position DiffDock as a direct application of the theoretical sequence described above: conditional distribution, a forward process that adds noise, a reverse process that removes it, and the generation of plausible molecular poses.
+
+The generative formulation of DiffDock is particularly relevant to protein-peptide docking, since peptides possess many internal degrees of freedom and may adopt multiple conformations in solution or upon binding. Nevertheless, the original DiffDock benchmark focused mainly on small-molecule ligands. Therefore, its application to the flexible peptides investigated in this thesis should be interpreted as a complementary computational approach rather than as a method whose performance is already fully established for protein-peptide systems. The predictions obtained with DiffDock can be compared with those generated by AutoDock Vina in terms of binding-site localization, pose geometry, confidence, and interactions with the catalytic region of PADI4.
+
+\subsection{AlphaFold-based structure prediction}
+
+The prediction of protein architecture aims to determine the three-dimensional structure adopted by a protein based on its amino acid sequence. This problem is important for understanding the relationship between protein structure and function, but it poses a challenge because the number of known protein sequences is significantly greater than the number of experimentally determined structures.
+
+A major breakthrough in this field was achieved with AlphaFold2, a deep learning model capable of predicting protein structures with high accuracy \cite{Jumper2021}. AlphaFold2 combines information from the amino acid sequence with evolutionary information derived from multiple sequence alignments (MSAs) and, when available, from structural models. By learning structural relationships from sequence and evolutionary data, the model achieved near-experimental accuracy for a substantial fraction of the targets evaluated in the CASP14 assessment.
+
+The AlphaFold framework was subsequently extended to the prediction of biomolecular complexes. AlphaFold3 can model systems containing proteins, nucleic acids, small molecules, ions, and chemically modified residues \cite{Abramson2024}. In contrast to AlphaFold2, AlphaFold3 incorporates a diffusion-based generative process. During training, the model learns to reconstruct molecular structures from perturbed atomic coordinates, whereas during inference it progressively denoises randomly initialized coordinates to generate plausible molecular configurations.
+
+In the present thesis, AlphaFold-Multimer v3 was used to predict complexes formed by PADI4 and peptide ligands. The model receives the sequences of the molecular components as input and generates possible three-dimensional arrangements of the resulting complex. This approach is different from conventional molecular docking, which starts from separate receptor and ligand structures and explicitly searches for favorable relative positions, orientations, and conformations.
+
+The use of AlphaFold-Multimer v3 is particularly relevant to protein-peptide systems because it allows the peptide and the receptor to be considered simultaneously. The model can therefore provide a structural hypothesis for the interaction without requiring the binding site to be specified in advance. Its predictions can be used as an additional structural reference for comparison with the docking poses obtained using AutoDock Vina and DiffDock.
+
+However, the interpretation of AlphaFold-Multimer v3 predictions requires particular caution for short or intrinsically disordered peptides. Such peptides may not adopt a single well-defined conformation in solution, and their structure can be strongly influenced by the binding partner and by the molecular environment. Consequently, a predicted peptide conformation should be considered a structural hypothesis rather than definitive evidence of a unique experimentally observed state.
+
+AlphaFold-Multimer v3 and molecular docking address related but distinct computational problems. AlphaFold-Multimer v3 predicts a plausible structure of the complete molecular complex from the input sequences, whereas docking methods generate and rank alternative binding poses based on the structures of the receptor and ligand. Agreement between AlphaFold-Multimer v3 models and docking predictions may support the plausibility of a predicted interaction. Conversely, differences between the methods may reflect peptide flexibility, receptor rearrangements, or the approximations associated with the individual computational approaches.
+
+In the present study, AlphaFold-Multimer v3 was used as an additional structural comparison for the complexes formed by PADI4 and the RING1B- and RYBP-derived peptides. The predicted models were compared with the docking results in terms of peptide localization, binding mode, and interactions with the catalytic region of PADI4.
