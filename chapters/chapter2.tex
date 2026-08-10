@@ -117,7 +117,7 @@ The Vina scoring function is an approximate model of the energetics of the ligan
 In the case of protein-peptide docking, these limitations become particularly relevant. Peptides contain a greater number of rotatable bonds than typical small-molecule ligands and can therefore adopt a wide range of conformations. Conformational analysis must simultaneously account for the peptide’s position and orientation, its internal flexibility, and the possible interactions established by its side chains. Treating the receptor as rigid and relying on an approximate scoring function can therefore limit the accuracy of the predicted complexes. Nevertheless, AutoDock Vina remains useful for comparing alternative binding modes and for evaluating how variations in the peptide sequence or in the local conformational context affect the predicted interaction.
 
 AutoDock Vina is therefore particularly well-suited for this study as a physics-based reference method. Its relatively low computational cost allows for the performance of multiple docking calculations for different peptide sequences and sliding-window fragments. The results can then be compared in terms of predicted binding scores, pose localization, and interactions with the catalytic region of PADI4. At the same time, the inherent approximations of the method justify comparison with an independent deep learning-based approach, such as DiffDock.
-
+\newpage
 \section{Machine learning approaches}
 
 \subsection{Machine learning fundamentals}
