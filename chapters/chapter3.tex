@@ -48,8 +48,8 @@ All peptide sequences correspond to experimentally characterized regions of the 
 Peptide structures were generated using UCSF ChimeraX, a molecular visualization and modeling platform that provides tools for structure building, editing, and analysis. ChimeraX was employed to construct the initial peptide models, assign the desired backbone conformations, inspect the resulting structures for steric clashes, and perform manual adjustments of side-chain conformations when necessary \cite{Pettersen2021}.
 All peptides were initially constructed in an extended main-chain conformation, with standard amino acid residues assigned main-chain dihedral angles of $\varphi = 180^\circ$ and $\psi = 180^\circ$. Since proline residues have conformational constraints due to their cyclic side chains, all proline residues were assigned main-chain dihedral angles of $\varphi = -60^\circ$ and $\psi = 0^\circ$. The resulting structures were visually inspected to identify possible steric conflicts before proceeding with additional processing.
 
-It was necessary to manually adjust specific torsional angles of the side chains to reduce steric overlaps with neighboring residues, particularly with prolines. In the RING1B models, the side-chain torsions of Arg12 and His14 were modified, setting them to $-120^\circ$, $-180^\circ$, and $-120^\circ$, respectively. In the RYBP models, on the other hand, certain torsions of the Lys8 side chain were adjusted to $120^\circ$ and $-60^\circ$.
-These corrections were applied during the initial model construction in UCSF ChimeraX and were intended to yield initial conformations free of obvious steric overlaps. However, for some peptide fragments derived from RING1B, these adjustments were not sufficient to eliminate all structural conflicts. These models were therefore subjected to a subsequent minimization using the UCSF ChimeraX add-on tool, ISOLDE.
+It was necessary to manually adjust specific torsional angles of the side chains to reduce steric overlaps with neighboring residues, particularly with prolines. In the RING1B model, the following corrections were applied: the torsion of the \texttt{CB--CG} bond of Arg12 was set to $-120^\circ$, that of the \texttt{CG--CD} bond of Arg12 to $-180^\circ$, and that of the \texttt{CA--CB} bond of His14 to $-120^\circ$. In the RYBP model, the corrections concerned Lys8: the torsion of the \texttt{CA--CB} bond was set to $120^\circ$, while that of the \texttt{CG--CD} bond was set to $-60^\circ$.
+These corrections were applied during the initial model construction in UCSF ChimeraX and were intended to yield initial conformations free of relevant steric overlaps. However, for some peptide fragments derived from RING1B, these adjustments were not sufficient to eliminate all structural conflicts. These models were therefore subjected to a subsequent minimization using the UCSF ChimeraX add-on tool, ISOLDE.
 
 \subsection{Citrullinated peptide generation}
 
@@ -117,7 +117,7 @@ In the first phase, simulations were conducted using the complete peptide models
 
 The simulations were performed using the DiffDock web interface. The standard numerical parameters were retained: 20 diffusion time divisions, 18 effective inference steps, and no additional noise in the final step. For each receptor-ligand combination, DiffDock generated multiple candidate poses (ranks), each associated with a corresponding confidence score.
 
-The poses obtained from the complete peptide models were used for an initial assessment of possible modes of interaction between the peptides and PADI4. The poses generated from the three-residue truncated models, on the other hand, were subjected to a more in-depth analysis. The candidate poses were sorted by confidence score and then visually inspected to identify any structural artifacts, obvious steric clashes, or conformations incompatible with the geometry of the peptide backbone. The poses deemed most plausible were selected for subsequent analysis.
+The poses obtained from the complete peptide models were used for an initial assessment of possible modes of interaction between the peptides and PADI4. The poses generated from the three-residue truncated models, on the other hand, were subjected to a more in-depth analysis. The candidate poses were sorted by confidence score and then visually inspected to identify any structural artifacts, relevant steric clashes, or conformations incompatible with the geometry of the peptide backbone. The poses deemed most plausible were selected for subsequent analysis.
 
 The selected poses of the truncated peptide models were then subjected to energy minimization using GROMACS and rescored with AutoDock Vina.
 
@@ -176,7 +176,7 @@ The use of seven-residue windows made it possible to reduce the conformational c
 For each window, the fragment consisting of the seven residues from the original sequence was initially placed between two artificially added glycine residues. The model used for structural preparation thus included a total of nine residues, as shown in the scheme below:
 
 \[
-\text{Gly--(seven-residue window)--Gly}.
+\texttt{Gly--(seven-residue window)--Gly}.
 \]
 
 The two terminal glycine residues were subsequently converted into the ACE and NHE capping groups, respectively. The final model used for docking therefore had the following structure:
@@ -256,3 +256,64 @@ Separate wild-type and citrullinated models were prepared. In the citrullinated 
 
 \subsection{Structural correction of sterically conflicting windows}
 
+During the preparation of the seven-residue peptide windows, some fragments derived from RING1B, specifically windows from 8 to 11, exhibited significant steric clashes and unfavorable intramolecular contacts. These structural issues were particularly relevant for the windows including the local region around the target residue and prevented the direct use of the models in the standard procedure with AutoDock Vina.
+
+The affected peptide models were therefore subjected to an additional minimization procedure using the ISOLDE plugin~\cite{Croll2018} within UCSF ChimeraX, which is primarily an interactive molecular-dynamics environment for rebuilding models against experimental cryo-EM or crystallographic maps and includes minimization and molecular-dynamics simulations. The minimization was applied exclusively to the windows that exhibited structural conflicts, while the remaining windows were processed using the standard protocol.
+
+After minimization, the correct structures were subjected to a visual inspection to verify the geometry of the peptide backbone, the conformation of the side chains, and the absence of significant steric clashes. The minimized models were then subjected to the same capping and protonation procedures applied to the other peptide windows. Finally, they were converted to PDBQT format and used in simulations with AutoDock Vina.  
+
+The use of ISOLDE was therefore limited to the structural correction of the problematic windows and did not involve any changes to the docking parameters. For the subsequent calculations, the same receptor models, the same docking box coordinates and dimensions, the same \textit{exhaustiveness} value, the same maximum number of poses, and the same \textit{energy range} used for the other windows were maintained.
+
+\section{Energy minimization and rescoring of predicted complexes}
+
+\subsection{Rationale for energy minimization and rescoring}
+
+The values provided by the two machine learning approaches, DiffDock and AlphaFold-Multimer, were not used as a directly comparable measure of the interaction energy between the peptide and PADI4. Specifically, the DiffDock confidence score reflects the predicted reliability of a pose generated by the model, but it does not represent a binding free energy or an energy score that is directly comparable to that of AutoDock Vina. Similarly, AlphaFold-Multimer was used to predict the complex structure and the corresponding structural confidence values, but not to calculate an energy scoring function specific to the peptide–PADI4 interaction.
+
+To obtain a consistent energy assessment for the conformations generated by the two methods, AutoDock Vina was therefore used in a subsequent rescoring step. In this way, the structures obtained with DiffDock and AlphaFold were evaluated using the same empirical scoring function, enabling a more consistent comparison between the different conformations and the different systems analyzed.
+
+Before rescoring, the complexes were subjected to energy minimization using GROMACS. This procedure was necessary because some conformations exhibited steric clashes or unfavorable atomic contacts that could have negatively affected the value calculated by Vina. The minimization was intended to relax the local geometry of the complex and reduce these inconsistencies, while preserving, as much as possible, the bonding mode predicted by the original method.  
+
+Energy minimization was performed using GROMACS and the AMBER99SB-ILDN force field. A force field is a set of mathematical functions and parameters used to describe the potential energy of a molecular system based on its bonds, angles, torsions, and non-bonded interactions. AMBER99SB-ILDN was used to assign the parameters necessary to describe the peptide, the receptor, and their interactions during the minimization.
+
+The Verlet cutoff scheme was used to treat non-bonded interactions. This scheme defines how GROMACS updates and calculates interactions between atoms that are not directly bonded, limiting the calculation to atoms located within a specified cutoff distance. In this study, the cutoff for Coulomb and van der Waals interactions was set to 1.2 nm.
+
+After minimization, the complexes were rescored using AutoDock Vina in \texttt{score\_\allowbreak only} mode. No new blind docking was performed at this phase: the conformation obtained from DiffDock or AlphaFold was maintained and evaluated using Vina’s scoring function.
+
+\subsection{System preparation with GROMACS}
+
+For structures derived from DiffDock, the coordinates of the peptide heavy atoms were reconstructed using the coordinates generated by DiffDock, while the hydrogen atoms were regenerated during the preparation phase with GROMACS. This procedure was necessary because the hydrogen coordinates inherited from the original peptide model might no longer be consistent with the new geometry predicted by DiffDock.
+
+The peptide and the receptor were processed using \texttt{pdb2gmx}. In the final topology file, the peptide and PADI4 were retained as distinct molecular components. The ACE and NHE terminal groups of the capped peptides used in DiffDock were preserved during preparation. The receptor and the peptide were then treated as separate molecular species, allowing the structure of the complex to be minimized while preserving the identity of the two components.
+
+No explicit solvent was added to the systems. A cubic box large enough to satisfy the requirements of the Verlet cutoff scheme and to prevent unwanted interactions between the complex and nearby periodic images was generated around each complex.
+
+For the complexes derived from AlphaFold, the peptide and PADI4 were processed directly from the PDB models obtained with AlphaFold-Multimer. The two chains were kept as separate molecular components, and distinct atomic groups were defined to allow for independent analysis of the peptide and the receptor before and after minimization.
+
+\subsection{Energy minimization}
+
+The complexes were subjected to energy minimization using the steepest descent algorithm. During the minimization, the peptide–PADI4 complex was allowed to relax locally, with the aim of reducing unfavorable atomic contacts and improving the interface geometry.
+
+For the systems derived from DiffDock, an initial minimization was performed with a convergence threshold of \texttt{emtol = 1000 kJ mol$^{-1}$ nm$^{-1}$}. Subsequently, a second, more accurate minimization was performed, using a convergence threshold of \texttt{emtol = 100 kJ mol$^{-1}$ nm$^{-1}$}, a maximum of 20,000 steps, and a value of \texttt{emstep = 0.0005 nm}. Non-bonded interactions were treated using the Verlet cutoff scheme, with electrostatic and van der Waals cutoffs of 1.2 nm. No positional constraints were applied to the system.
+
+For the systems derived from AlphaFold, the minimization was performed using the steepest descent algorithm, with a convergence threshold of \texttt{emtol = 1000 kJ mol$^{-1}$ nm$^{-1}$} and a maximum of 50,000 iterations. Constraints were applied to hydrogen-containing bonds using the LINCS algorithm. Here as well, the Verlet cutoff scheme was used, with electrostatic and van der Waals cutoffs set to 1.2 nm.
+
+The minimization was considered complete when the maximum force fell below the specified convergence threshold or when the maximum number of iterations was reached. The minimized complexes were subsequently inspected to verify that the peptide remained bound to the PADI4 interaction region and that no significant structural deformations or dissociation of the two components occurred.
+
+After minimization, the structures were analyzed to evaluate the effect of the procedure on the peptide–PADI4 complexes. The minimum distance between the peptide and the receptor was calculated before and after minimization to assess the reduction in steric clashes at the interface.
+
+The structural shift associated with minimization was also evaluated by calculating the root-mean-square deviation (RMSD) of the complex’s backbone. Where appropriate, the RMSD values for the peptide and PADI4 were also calculated separately. These analyses made it possible to distinguish local structural relaxation from any significant changes in the predicted binding mode.
+
+\subsection{Rescoring with AutoDock Vina}
+
+After minimization, the peptide and PADI4 components were extracted separately from the minimized complex and converted to the PDBQT format using Open Babel. PADI4 was converted as a rigid receptor, while the peptide was converted as a ligand.
+
+For the receptor, the \texttt{-xr} option was used when necessary to prevent the generation of ROOT and BRANCH records that are inappropriate for a PDBQT file related to a rigid receptor. The peptide was converted while retaining or adding the hydrogen atoms necessary for score evaluation.
+
+The minimized complexes were evaluated using AutoDock Vina 1.2.5 in score-only mode. The \texttt{--score\_only} option allowed us to calculate the energy of the existing minimized pose without performing a new docking search.
+
+For complexes derived from DiffDock, the \texttt{--autobox} option was used, which defines the scoring region based on the ligand’s coordinates. For complexes derived from AlphaFold, the scoring box was explicitly defined using coordinates and dimensions sufficient to contain the minimized peptide and the corresponding PADI4 interaction region.
+
+AutoDock Vina’s output included intermolecular energy, ligand internal energy, and other terms of the scoring function. For the comparison of the different complexes, intermolecular energy was primarily considered, as it describes the estimated interaction between the peptide and PADI4.
+
+The values obtained with AutoDock Vina were therefore treated as rescoring scores assigned to pre-existing minimized poses. They were used to compare the relative energetic favorability of the complexes generated by DiffDock and AlphaFold, and not as results obtained from a new blind docking simulation.
