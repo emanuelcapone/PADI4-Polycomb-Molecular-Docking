@@ -2,7 +2,7 @@
 
 \section{Computational workflow}
 
-This study describes a computational workflow designed to investigate the interaction between PADI4 and peptides derived from the Polycomb proteins RING1B and RYBP. The protocol included the preparation of molecular models, blind molecular docking, pose analysis, and quantitative evaluation of predicted docking scores.
+This study describes a computational workflow designed to investigate the interaction between PADI4 and peptides derived from the Polycomb proteins C-RING1B and RYBP. The protocol included the preparation of molecular models, blind molecular docking, pose analysis, and quantitative evaluation of predicted docking scores.
 
 The computational pipeline consisted of several consecutive steps. First, molecular modeling software was used to create and prepare the peptide structures, while the three-dimensional structure of the PADI4 receptor was downloaded from the Protein Data Bank (PDB). The prepared receptor and ligand structures were then analyzed using DiffDock and AutoDock Vina. DiffDock was used for the initial prediction of peptide--PADI4 binding poses, whereas AutoDock Vina was applied to the seven-residue fragments generated for the sliding-window analysis.
 The predicted docking poses were subsequently analyzed to identify the most plausible binding modes and to evaluate their localization relative to the catalytic site.
@@ -15,25 +15,25 @@ Structural models of selected peptide--PADI4 complexes were also generated using
 
 \subsection{PADI4 receptor}
 
-Peptidyl arginine deiminase 4 (PADI4) was selected as the receptor because it is the enzyme responsible for the citrullination of arginine residues into citrulline, the post-translational modification investigated in this work. Previous experimental studies have demonstrated that PADI4 interacts with peptides derived from the Polycomb proteins RING1B and RYBP, making it an appropriate model system for computational investigation.
+Peptidyl arginine deiminase 4 (PADI4) was selected as the receptor because it is the enzyme responsible for the citrullination of arginine residues into citrulline, the post-translational modification investigated in this work. Previous experimental studies have demonstrated that PADI4 interacts with peptides derived from the Polycomb proteins C-RING1B and RYBP, making it an appropriate model system for computational investigation.
 
 The three-dimensional structure of PADI4 was obtained from the Protein Data Bank (PDB), specifically the structure with the PDB ID 3APN (Uniprot accession: Q9UM07). To study the impact of receptor representation on the predicted peptide binding, docking simulations were performed using both the complete monomeric structure and the isolated catalytic domain (residues 295–663).
 The catalytic domain contains the active site, including the catalytic residue Cys645, which is directly involved in substrate recognition and catalysis.
 
 \subsection{Peptide ligands}
 
-All peptide sequences correspond to experimentally characterized regions of the parent proteins. The RING1B-derived peptides comprise residues 221–240 of the native protein, whereas the RYBP-derived peptides correspond to residues 48–65. In the RYBP peptides, an additional C-terminal tyrosine residue was included to facilitate spectroscopic determination of peptide concentration, following the experimental design adopted in the reference study.
+All peptide sequences correspond to experimentally characterized regions of the parent proteins. The C-RING1B-derived peptides comprise residues 221–240 of the native protein, whereas the RYBP-derived peptides correspond to residues 48–65. In the RYBP peptides, an additional C-terminal tyrosine residue was included to facilitate spectroscopic determination of peptide concentration, following the experimental design adopted in the reference study.
 
 \begin{table}[htbp]
     \centering
-    \caption{Peptide ligands derived from RING1B and RYBP used in this study, including wild-type sequences and their citrullinated variants.}
+    \caption{Peptide ligands derived from C-RING1B and RYBP used in this study, including wild-type sequences and their citrullinated variants.}
     \label{tab:peptide_ligands}
     \begin{tabular}{cccc}
         \toprule
         \textbf{Peptide} & \textbf{Origin} & \textbf{Sequence} & \textbf{Modification} \\
         \midrule
-        C-RING-wt & RING1B & \texttt{DGASEIELVFRPHPTLMEKD} & None \\
-        C-RING-R231Cit & RING1B & \texttt{DGASEIELVFXPHPTLMEKD} & Arg231 $\rightarrow$ Cit \\
+        C-RING-wt & C-RING1B & \texttt{DGASEIELVFRPHPTLMEKD} & None \\
+        C-RING-R231Cit & C-RING1B & \texttt{DGASEIELVFXPHPTLMEKD} & Arg231 $\rightarrow$ Cit \\
         RYBP-wt & RYBP & \texttt{KGTSTRKPRINSQLVAQQY} & None \\
         RYBP-R53Cit & RYBP & \texttt{KGTSTXKPRINSQLVAQQY} & Arg53 $\rightarrow$ Cit \\
         RYBP-R56Cit & RYBP & \texttt{KGTSTRKPXINSQLVAQQY} & Arg56 $\rightarrow$ Cit \\
@@ -48,18 +48,18 @@ All peptide sequences correspond to experimentally characterized regions of the 
 Peptide structures were generated using UCSF ChimeraX, a molecular visualization and modeling platform that provides tools for structure building, editing, and analysis. ChimeraX was employed to construct the initial peptide models, assign the desired backbone conformations, inspect the resulting structures for steric clashes, and perform manual adjustments of side-chain conformations when necessary \cite{Pettersen2021}.
 All peptides were initially constructed in an extended main-chain conformation, with standard amino acid residues assigned main-chain dihedral angles of $\varphi = 180^\circ$ and $\psi = 180^\circ$. Since proline residues have conformational constraints due to their cyclic side chains, all proline residues were assigned main-chain dihedral angles of $\varphi = -60^\circ$ and $\psi = 0^\circ$. The resulting structures were visually inspected to identify possible steric conflicts before proceeding with additional processing.
 
-It was necessary to manually adjust specific torsional angles of the side chains to reduce steric overlaps with neighboring residues, particularly with prolines. In the RING1B model, the following corrections were applied: the torsion of the \texttt{CB--CG} bond of Arg12 was set to $-120^\circ$, that of the \texttt{CG--CD} bond of Arg12 to $-180^\circ$, and that of the \texttt{CA--CB} bond of His14 to $-120^\circ$. In the RYBP model, the corrections concerned Lys8: the torsion of the \texttt{CA--CB} bond was set to $120^\circ$, while that of the \texttt{CG--CD} bond was set to $-60^\circ$.
-These corrections were applied during the initial model construction in UCSF ChimeraX and were intended to yield initial conformations free of relevant steric overlaps. However, for some peptide fragments derived from RING1B, these adjustments were not sufficient to eliminate all structural conflicts. These models were therefore subjected to a subsequent minimization using the UCSF ChimeraX add-on tool, ISOLDE.
+It was necessary to manually adjust specific torsional angles of the side chains to reduce steric overlaps with neighboring residues, particularly with prolines. In the C-RING1B model, the following corrections were applied: the torsion of the \texttt{CB--CG} bond of Arg12 was set to $-120^\circ$, that of the \texttt{CG--CD} bond of Arg12 to $-180^\circ$, and that of the \texttt{CA--CB} bond of His14 to $-120^\circ$. In the RYBP model, the corrections concerned Lys8: the torsion of the \texttt{CA--CB} bond was set to $120^\circ$, while that of the \texttt{CG--CD} bond was set to $-60^\circ$.
+These corrections were applied during the initial model construction in UCSF ChimeraX and were intended to yield initial conformations free of relevant steric overlaps. However, for some peptide fragments derived from C-RING1B, these adjustments were not sufficient to eliminate all structural conflicts. These models were therefore subjected to a subsequent minimization using the UCSF ChimeraX add-on tool, ISOLDE.
 
 \subsection{Citrullinated peptide generation}
 
-Citrullinated peptide variants were generated from the corresponding wild-type peptide structures. The initial peptide models were constructed using UCSF ChimeraX, and the selected arginine residues were subsequently modified to reproduce the chemical structure of citrulline. The arginine residues selected as citrullination sites were Arg231 in the RING1B-derived peptide and Arg53 or Arg56 in the RYBP-derived peptide.
+Citrullinated peptide variants were generated from the corresponding wild-type peptide structures. The initial peptide models were constructed using UCSF ChimeraX, and the selected arginine residues were subsequently modified to reproduce the chemical structure of citrulline. The arginine residues selected as citrullination sites were Arg231 in the C-RING1B-derived peptide and Arg53 or Arg56 in the RYBP-derived peptide.
 
 For each wild-type peptide, the target arginine residue was modified to reproduce the chemical structure of citrulline while preserving the peptide backbone and the overall geometry of the side chain. The modification consisted of converting the terminal guanidinium group of arginine into the neutral ureido group characteristic of citrulline, including the introduction of the carbonyl oxygen and the corresponding adjustment of the terminal side-chain atoms.
 
 The resulting residue was assigned the residue name \texttt{CIT} and inspected to verify the expected connectivity, atom valence, and structural geometry. The citrulline residue contained the atoms \texttt{N, CA, C, O, CB, CG, CD, NE, CZ, NH1, OH2}.
 
-The same procedure was subsequently applied to the seven-residue fragments generated for the sliding-window analysis. Only windows containing the corresponding target residue were modified, while windows lacking the target residue were identical between the wild-type and citrullinated series. For RING1B, the citrullinated windows contained the Arg231-derived residue, whereas for RYBP the corresponding modifications were generated independently for Arg53 and Arg56.
+The same procedure was subsequently applied to the seven-residue fragments generated for the sliding-window analysis. Only windows containing the corresponding target residue were modified, while windows lacking the target residue were identical between the wild-type and citrullinated series. For C-RING1B, the citrullinated windows contained the Arg231-derived residue, whereas for RYBP the corresponding modifications were generated independently for Arg53 and Arg56.
 
 \begin{figure}[H]
     \centering
@@ -191,15 +191,15 @@ The same procedure was applied to the wild-type fragments and their respective c
 
 Each window was independently docked against both representations of the PADI4 receptor: the full monomer and the catalytic domain consisting of residues 295–663. For all windows, the parameters for the peptide variants and receptor models were kept unchanged.
 
-\subsection{RING1B window generation}
+\subsection{C-RING1B window generation}
 
-For the RING1B-derived peptide, fourteen consecutive windows were generated by progressively scanning the sequence from the N-terminus towards the C-terminus. 
+For the C-RING1B-derived peptide, fourteen consecutive windows were generated by progressively scanning the sequence from the N-terminus towards the C-terminus. 
 
 In the wild-type series, the target residue was arginine, whereas in the citrullinated series it was replaced by citrulline.
 
 \begin{table}[H]
     \centering
-    \caption{Seven-residue sliding windows generated from the RING1B-derived peptide. The sequences include the ACE and NHE terminal capping groups. The target residue is shown in bold in the windows in which it is present.}
+    \caption{Seven-residue sliding windows generated from the C-RING1B-derived peptide. The sequences include the ACE and NHE terminal capping groups. The target residue is shown in bold in the windows in which it is present.}
     \label{tab:ring1b_windows}
     \begin{tabular}{cc}
         \toprule
@@ -256,7 +256,7 @@ Separate wild-type and citrullinated models were prepared. In the citrullinated 
 
 \subsection{Structural correction of sterically conflicting windows}
 
-During the preparation of the seven-residue peptide windows, some fragments derived from RING1B, specifically windows from 8 to 11, exhibited significant steric clashes and unfavorable intramolecular contacts. These structural issues were particularly relevant for the windows including the local region around the target residue and prevented the direct use of the models in the standard procedure with AutoDock Vina.
+During the preparation of the seven-residue peptide windows, some fragments derived from C-RING1B, specifically windows from 8 to 11, exhibited significant steric clashes and unfavorable intramolecular contacts. These structural issues were particularly relevant for the windows including the local region around the target residue and prevented the direct use of the models in the standard procedure with AutoDock Vina.
 
 The affected peptide models were therefore subjected to an additional minimization procedure using the ISOLDE plugin~\cite{Croll2018} within UCSF ChimeraX, which is primarily an interactive molecular-dynamics environment for rebuilding models against experimental cryo-EM or crystallographic maps and includes minimization and molecular-dynamics simulations. The minimization was applied exclusively to the windows that exhibited structural conflicts, while the remaining windows were processed using the standard protocol.
 

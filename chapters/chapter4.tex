@@ -2,15 +2,259 @@
 
 \section{Docking results with DiffDock}
 
-The simulations performed with DiffDock involved the C-RING1B and RYBP peptides, which underwent the capping process and from which 3 residues were removed on each termini, respectively.
-Simulations were performed between the peptides containing both arginine and citrulline, with either the entire PADI4 monomer or the domain consisting of residues 295–663.
-For each peptide and for each PADI4 protein model used, 20 simulation runs were performed, and the five best favorable results were considered.
+The DiffDock simulations were performed using capped C-RING1B- and
+RYBP-derived peptides shortened by three residues at each terminus.
+For each peptide, both the arginine-containing and citrullinated variants
+were docked to two PADI4 models: the complete monomer and the isolated
+catalytic domain comprising residues 295--663.
+For each peptide--PADI4 system, the five most favorable rank-1 poses
+obtained from independent simulations were selected for statistical
+analysis.
 
 \subsection{C-RING1B peptide}
 
-Listed below are the five best favorable conformations obtained for the C-RING1B peptide, for both the monomer and the PADI4 domain.
+Listed below are the five best favorable conformations obtained for the C-RING1B peptide, for both the monomer and the PADI4 domain, considering both the arginine and citrullinated variants.
+
+% C-RING1-wt -- complete PADI4 monomer
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the C-RING1-wt peptide docked to the complete PADI4 monomer. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-ring1wt-monomer}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.566 \\
+        2 & 2.586 \\
+        3 & 2.634 \\
+        4 & 2.804 \\
+        5 & 3.066 \\
+        \midrule
+        Mean & 2.7312 \\
+        Sample standard deviation & 0.2093 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% C-RING1-wt -- PADI4 catalytic domain
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the C-RING1-wt peptide docked to the PADI4 catalytic domain. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-ring1wt-domain}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.406 \\
+        2 & 2.627 \\
+        3 & 2.933 \\
+        4 & 2.962 \\
+        5 & 3.053 \\
+        \midrule
+        Mean & 2.7962 \\
+        Sample standard deviation & 0.2707 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% C-RING1-cit -- complete PADI4 monomer
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the C-RING1-cit peptide docked to the complete PADI4 monomer. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-ring1cit-monomer}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.720 \\
+        2 & 3.038 \\
+        3 & 3.062 \\
+        4 & 3.099 \\
+        5 & 3.314 \\
+        \midrule
+        Mean & 3.0466 \\
+        Sample standard deviation & 0.2129 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% C-RING1-cit -- PADI4 catalytic domain
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the C-RING1-cit peptide docked to the PADI4 catalytic domain. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-ring1cit-domain}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.862 \\
+        2 & 2.992 \\
+        3 & 3.001 \\
+        4 & 3.027 \\
+        5 & 3.027 \\
+        \midrule
+        Mean & 2.9818 \\
+        Sample standard deviation & 0.0688 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
 
 \subsection{RYBP peptide}
 
+Listed below are the five best favorable conformations obtained for the RYBP peptide, for both the monomer and the PADI4 domain, considering both the arginine and citrullinated variants.
+
+% RYBP-wt -- complete PADI4 monomer
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the RYBP-wt peptide docked to the complete PADI4 monomer. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-rybpwt-monomer}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.880 \\
+        2 & 2.932 \\
+        3 & 3.096 \\
+        4 & 3.180 \\
+        5 & 3.204 \\
+        \midrule
+        Mean & 3.0584 \\
+        Sample standard deviation & 0.1459 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% RYBP-wt -- PADI4 catalytic domain
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the RYBP-wt peptide docked to the PADI4 catalytic domain. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-rybpwt-domain}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.629 \\
+        2 & 2.632 \\
+        3 & 2.691 \\
+        4 & 2.730 \\
+        5 & 2.791 \\
+        \midrule
+        Mean & 2.6946 \\
+        Sample standard deviation & 0.0685 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% RYBP-cit53 -- complete PADI4 monomer
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the RYBP-cit53 peptide docked to the complete PADI4 monomer. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-rybpcit53-monomer}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.624 \\
+        2 & 2.775 \\
+        3 & 2.827 \\
+        4 & 2.865 \\
+        5 & 2.881 \\
+        \midrule
+        Mean & 2.7944 \\
+        Sample standard deviation & 0.1036 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% RYBP-cit53 -- PADI4 catalytic domain
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the RYBP-cit53 peptide docked to the PADI4 catalytic domain. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-rybpcit53-domain}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.423 \\
+        2 & 2.503 \\
+        3 & 2.626 \\
+        4 & 2.643 \\
+        5 & 2.724 \\
+        \midrule
+        Mean & 2.5838 \\
+        Sample standard deviation & 0.1197 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% RYBP-cit56 -- complete PADI4 monomer
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the RYBP-cit56 peptide docked to the complete PADI4 monomer. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-rybpcit56-monomer}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.852 \\
+        2 & 2.869 \\
+        3 & 3.023 \\
+        4 & 3.025 \\
+        5 & 3.286 \\
+        \midrule
+        Mean & 3.0110 \\
+        Sample standard deviation & 0.1742 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% RYBP-cit56 -- PADI4 catalytic domain
+\begin{table}[H]
+    \centering
+    \caption{Confidence scores of the five best poses obtained for the RYBP-cit56 peptide docked to the PADI4 catalytic domain. Each pose corresponds to rank 1 of an independent DiffDock simulation.}
+    \label{tab:diffdock-rybpcit56-domain}
+    \begin{tabular}{cc}
+        \toprule
+        Best simulation run & Confidence score \\
+        \midrule
+        1 & 2.236 \\
+        2 & 2.360 \\
+        3 & 2.370 \\
+        4 & 2.379 \\
+        5 & 2.448 \\
+        \midrule
+        Mean & 2.3586 \\
+        Sample standard deviation & 0.0768 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
 
 \subsection{Overall comparison}
+
+Below, the confidence scores for the top 5 poses for each peptide were averaged, both for the monomer and for the catalytic domain of PADI4.
+
+\begin{table}[H]
+    \centering
+    \caption{Comparison of the mean confidence scores obtained using the PADI4 catalytic domain and the complete PADI4 monomer.}
+    \label{tab:diffdock-domain-monomer}
+    \begin{tabular}{ccc}
+        \toprule
+        Peptide & PADI4 catalytic domain & Complete PADI4 monomer \\
+        \midrule
+        C-RING1-wt  & $2.7962 \pm 0.2707$ & $2.7312 \pm 0.2093$ \\
+        C-RING1-cit & $2.9818 \pm 0.0688$ & $3.0466 \pm 0.2129$ \\
+        RYBP-wt     & $2.6946 \pm 0.0685$ & $3.0584 \pm 0.1459$ \\
+        RYBP-cit53  & $2.5838 \pm 0.1197$ & $2.7944 \pm 0.1036$ \\
+        RYBP-cit56  & $2.3586 \pm 0.0768$ & $3.0110 \pm 0.1742$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Structural analysis of the DiffDock poses}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{docking.jpg}
+    \caption{Docking poses of C-RING1B and RYBP peptides on PADI4 obtained by using the algorithm DiffDock: (A) Best docking poses for wild-type peptides, C-RING-wt (green) and RYBP-wt (pink). PADI4 monomer in ribbon representation, with the C-terminal domain (residues 295--663) and active site (around residue Cys645) explicitly labeled. The best five docking poses (red, orange, yellow, cyan, and blue) of citrullinated peptides are shown for (B) C-RING-R231, (C) RYBP-R53, and (D) RYBP-R56.}
+    \label{fig:diffdock_poses}
+\end{figure}
