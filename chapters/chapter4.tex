@@ -472,3 +472,71 @@ To facilitate the comparison between the different peptide variants, the Mode1 d
     \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit56 peptide: (a) complete PADI4 monomer and (b) isolated catalytic domain. The shaded region highlights windows containing the target residue (Arg56/Cit56).}
     \label{fig:vina_energy_rybp56}
 \end{figure}
+
+\section{AlphaFold2-Multimer predictions}
+
+Two protein-peptide complexes were analyzed using AlphaFold2-Multimer v3: the complex formed by the wild-type C-RING1B peptide and the full-length PADI4 monomer, and the complex formed by the wild-type RYBP peptide and the full-length PADI4 monomer.
+
+For each complex, only the model ranked first by the multimer confidence metric was considered for the subsequent structural analysis. The selected models were subsequently analyzed using ChimeraX, with particular attention paid to the position of the arginines relative to the catalytic pocket and to the Cys645 residue of PADI4.
+
+\subsection{Rank 1 model confidence metrics}
+
+The C-RING1B–PADI4 complex model had pLDDT, pTM, and ipTM values of 92.8, 0.934, and 0.500, respectively. For the RYBP–PADI4 complex, the values were 93.6, 0.941, and 0.656, respectively.
+
+\begin{table}[H]
+    \centering
+    \caption{Confidence metrics of the rank 1 AlphaFold2-Multimer models
+    obtained for the C-RING1B--PADI4 and RYBP--PADI4 complexes.}
+    \label{tab:alphafold-rank1-metrics}
+    \begin{tabular}{cccc}
+        \toprule
+        Complex & pLDDT & pTM & ipTM \\
+        \midrule
+        C-RING1B--PADI4 & 92.8 & 0.934 & 0.500 \\
+        RYBP--PADI4     & 93.6 & 0.941 & 0.656 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Both models showed high pLDDT and pTM values, indicating a high degree of confidence in the local structure and global organization of the complex. In contrast, the ipTM values revealed a difference in the predicted quality of the interface. The RYBP–PADI4 complex showed an ipTM of 0.656, which was higher than that of the C-RING1B–PADI4 complex, which was 0.500.
+
+\subsection{Distances from the target arginine residues to Cys645}
+
+In the C-RING1B--PADI4 complex model, Arg231 was oriented toward the catalytic region. The distance was measured between the \texttt{CZ} of Arg231 and the \texttt{SG} atom of Cys645. The value obtained was 1.560~\AA.
+In the RYBP–PADI4 complex, both arginines in the analyzed region—Arg53 and Arg56—may contribute to the recognition of the catalytic pocket. The simultaneous presence of these two residues thus allows for a different distribution of contacts compared to the C-RING1B case, in which Arg231 is the primary target residue in the region under consideration.
+In this case, the distances between the arginines and Cys645 were 13.330~\AA\ for Arg53 and 17.048~\AA\ for Arg56. These values indicate that, in the predicted conformation, the two arginines were not in direct contact with Cys645. However, they may still contribute to the interaction with the catalytic pocket through other contacts and through the overall geometry of the peptide region.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{interact_Cys645_Arg11_AlphaFold.png}
+        \caption{C-RING1B--PADI4 complex}
+        \label{fig:alphafold_cring1b_cys645}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{interact_Cys645_RYBP_AlphaFold.png}
+        \caption{RYBP--PADI4 complex}
+        \label{fig:alphafold_rybp_cys645}
+    \end{subfigure}
+    \caption{Structural details of the rank 1 AlphaFold2-Multimer models showing the relative orientation of the target arginine residues and the catalytic Cys645 of PADI4: (a) C-RING1B--PADI4 complex with Arg231 located in close proximity to Cys645, and (b) RYBP--PADI4 complex with Arg53 and Arg56 oriented towards the catalytic pocket. The peptide is represented in blue ribbon, target arginine and Cys645 residues in stick representation, and PADI4 in light gray ribbon.}
+    \label{fig:alphafold_cys645_interactions}
+\end{figure}
+
+\begin{table}[H]
+    \centering
+    \caption{Distances between the target arginine residues and the
+    catalytic Cys645 in the rank 1 AlphaFold2-Multimer models.}
+    \label{tab:alphafold-distances}
+    \begin{tabular}{cccc}
+        \toprule
+        Complex & Target residue & PADI4 residue & Distance (\AA) \\
+        \midrule
+        C-RING1B--PADI4 & Arg231 & Cys645 & 1.560 \\
+        RYBP--PADI4     & Arg53 & Cys645 & 13.330 \\
+        RYBP--PADI4     & Arg56 & Cys645 & 17.048 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
