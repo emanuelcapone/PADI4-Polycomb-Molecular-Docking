@@ -265,7 +265,7 @@ citrullinated peptides can interact with the catalytic region of PADI4
 
 In addition to the main cluster, located near the catalytic pocket,
 a second cluster of conformations was observed. The conformations belonging to the main cluster positioned the target residue near Cys645, while those in the second cluster were located in a different region of the protein surface and did not exhibit a comparable orientation relative to the catalytic residue.
-Furthermore, these poses exhibited a higher incidence of steric clashes and an unnatural conformation, causing the peptides to overlap with the protein.
+Furthermore, these poses of the secondary cluster showed steric overlaps and geometries that were visually less plausible
 The second cluster was therefore considered an alternative and artifactual binding mode and was excluded from the main structural interpretation of the results. The presence of alternative poses can be attributed to the high flexibility of the peptides and the possibility that the docking simulation explores different configurations of the complex.
 
 \begin{figure}[H]
@@ -290,7 +290,7 @@ The sliding-window analysis was performed by docking consecutive seven-residue c
 
 \subsection{C-RING1B-derived peptides}
 
-The following table shows the results of simulations performed with AutoDock Vina for the different windows of the C-RING1B residues.
+The following tables show the results of simulations performed with AutoDock Vina for the different windows of the C-RING1B residues.
 For the C-RING1B peptide, the windows 8 to 11 were analysed using structures subjected to an additional ISOLDE minimization step, whereas the remaining windows were analysed using the standard peptide models.
 
 \begin{table}[H]
@@ -323,9 +323,7 @@ For the C-RING1B peptide, the windows 8 to 11 were analysed using structures sub
 \begin{table}[H]
     \centering
     \caption{AutoDock Vina Mode1 docking energies (kcal mol$^{-1}$) for the C-RING1B
-    sliding-window analysis performed using the PADI4 catalytic domain.
-    The position of the target arginine or citrulline within each window
-    is also reported.}
+    sliding-window analysis performed using the PADI4 catalytic domain.}
     \label{tab:vina-ring1-domain}
     \begin{tabular}{cccc}
         \toprule
@@ -351,7 +349,7 @@ For the C-RING1B peptide, the windows 8 to 11 were analysed using structures sub
 
 \subsection{RYBP-derived peptides}
 
-The following table shows the results of simulations performed with AutoDock Vina for the different windows of the RYBP residues.
+The following tables show the results of simulations performed with AutoDock Vina for the different windows of the RYBP residues.
 
 \begin{table}[H]
     \centering
@@ -540,3 +538,75 @@ In this case, the distances between the arginines and Cys645 were 13.330~\AA\ fo
         \bottomrule
     \end{tabular}
 \end{table}
+
+\section{Energy minimization with GROMACS and rescoring with AutoDock Vina}
+
+The highest-confidence wild-type poses obtained with DiffDock and the rank 1 AlphaFold2-Multimer models were subjected to energy minimization using GROMACS. The same general workflow was applied to the four peptide--PADI4 systems. After minimization, the peptide and PADI4 components were separated and converted into PDBQT format for rescoring with AutoDock Vina using the \texttt{--score\_only} option. Therefore, the Vina calculations evaluated the minimized poses without performing a new docking search.
+
+Energy minimization resulted in relatively minor changes in the peptide structures. For the conformations obtained with DiffDock, the RMSD of the peptide was 0.303~\AA\ for C-RING1B-wt and 0.280~\AA\ for RYBP-wt, indicating that the overall geometry of the initial conformations was preserved.
+
+For the models obtained with AlphaFold2-Multimer, the peptide RMSDs were 0.685~\AA\ for C-RING1B-wt and 0.386~\AA\ for RYBP-wt. The RMSDs for PADI4, on the other hand, were 0.210~\AA\ and 0.185~\AA, respectively, indicating that the minimization produced changes limited primarily to the peptide and the interface region.
+
+\begin{table}[H]
+    \centering
+    \caption{RMSD values obtained after GROMACS energy minimization of the
+    DiffDock- and AlphaFold2-Multimer-derived peptide--PADI4 complexes.}
+    \label{tab:gromacs-rmsd}
+    \begin{tabular}{cccc}
+        \toprule
+        Peptide & Starting pose & PADI4 model &
+        \begin{tabular}[c]{@{}c@{}}Peptide RMSD\\(\AA)\end{tabular} \\
+        \midrule
+        C-RING1B-wt & DiffDock  & Domain  & 0.303 \\
+        RYBP-wt     & DiffDock  & Domain  & 0.280 \\
+        \addlinespace
+        C-RING1B-wt & AlphaFold & Monomer & 0.685 \\
+        RYBP-wt     & AlphaFold & Monomer & 0.386 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+For the poses obtained with DiffDock, rescoring yielded intermolecular energies of $-14.198$~kcal mol$^{-1}$ for C-RING1B-wt and $-17.005$~kcal mol$^{-1}$ for RYBP-wt. The Estimated Free Energies of Binding also showed more favorable values for RYBP-wt, at $-4.209$~kcal mol$^{-1}$, compared to $-3.416$~kcal mol$^{-1}$ for C-RING1B-wt.
+
+For the poses obtained with AlphaFold2-Multimer, RYBP-wt showed an Estimated Free Energy of Binding of $-3.614$~kcal mol$^{-1}$, compared to $-1.321$~kcal mol$^{-1}$ for C-RING1B-wt. The Final Intermolecular Energy was also more negative for RYBP-wt ($-20.091$~kcal mol$^{-1}$) than for C-RING1B-wt ($-7.189$~kcal mol$^{-1}$).
+
+\begin{table}[H]
+    \centering
+    \caption{AutoDock Vina rescoring values obtained after GROMACS energy
+    minimization.}
+    \label{tab:gromacs-vina-rescoring}
+    \begin{tabular}{ccccc}
+        \toprule
+        Peptide & Starting pose & PADI4 model &
+        \begin{tabular}[c]{@{}c@{}}Estimated Free\\Energy of Binding\\(kcal mol$^{-1}$)\end{tabular} &
+        \begin{tabular}[c]{@{}c@{}}Final Intermolecular\\Energy\\(kcal mol$^{-1}$)\end{tabular} \\
+        \midrule
+        C-RING1B-wt & DiffDock  & Domain  & $-3.416$ & $-14.198$ \\
+        RYBP-wt     & DiffDock  & Domain  & $-4.209$ & $-17.005$ \\
+        \addlinespace
+        C-RING1B-wt & AlphaFold & Monomer & $-1.321$ & $-7.189$ \\
+        RYBP-wt     & AlphaFold & Monomer & $-3.614$ & $-20.091$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Final total internal energies obtained from AutoDock Vina
+    after GROMACS energy minimization.}
+    \label{tab:gromacs-vina-internal-energy}
+    \begin{tabular}{cccc}
+        \toprule
+        Peptide & Starting pose & PADI4 model &
+        \begin{tabular}[c]{@{}c@{}}Final Total Internal Energy\\(kcal mol$^{-1}$)\end{tabular} \\
+        \midrule
+        C-RING1B-wt & DiffDock  & Domain  & $-4.115$ \\
+        RYBP-wt     & DiffDock  & Domain  & $-5.779$ \\
+        \addlinespace
+        C-RING1B-wt & AlphaFold & Monomer & $+0.231$ \\
+        RYBP-wt     & AlphaFold & Monomer & $-9.462$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Overall, minimization with GROMACS allowed the initial geometries to be relaxed while maintaining the general position of the peptides relative to PADI4. Rescoring with AutoDock Vina yielded more favorable values for RYBP-wt compared to C-RING1B-wt, both when starting from the DiffDock poses and from the AlphaFold2-Multimer models. This result suggests greater predicted energetic stability for the RYBP–PADI4 complex under the conditions analyzed, although caution is warranted in the interpretation due to differences in the structural models of PADI4 and the characteristics of the initial poses.
