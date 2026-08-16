@@ -563,14 +563,18 @@ For the poses obtained with AlphaFold2-Multimer, RYBP-wt showed an Estimated Fre
 
 \begin{table}[H]
     \centering
+    \small
+    \setlength{\tabcolsep}{5pt}
     \caption{AutoDock Vina rescoring values obtained after GROMACS energy
     minimization.}
     \label{tab:gromacs-vina-rescoring}
     \begin{tabular}{ccccc}
         \toprule
-        Peptide & Starting pose & PADI4 model &
+        Peptide &
+        \begin{tabular}[c]{@{}c@{}}Starting\\pose\end{tabular} &
+        \begin{tabular}[c]{@{}c@{}}PADI4\\model\end{tabular} &
         \begin{tabular}[c]{@{}c@{}}Estimated Free\\Energy of Binding\\(kcal mol$^{-1}$)\end{tabular} &
-        \begin{tabular}[c]{@{}c@{}}Final Intermolecular\\Energy\\(kcal mol$^{-1}$)\end{tabular} \\
+        \begin{tabular}[c]{@{}c@{}}Final\\Intermolecular Energy\\(kcal mol$^{-1}$)\end{tabular} \\
         \midrule
         C-RING1B-wt & DiffDock  & Domain  & $-3.416$ & $-14.198$ \\
         RYBP-wt     & DiffDock  & Domain  & $-4.209$ & $-17.005$ \\
