@@ -412,64 +412,55 @@ along the sliding-window analysis.
 
 Windows that do not contain the target residue show identical values between the wild-type variant and the corresponding citrullinated variants. This result is expected, since the chemical composition of the window is identical in both systems. Differences in docking values, however, emerge exclusively in windows containing arginine or citrulline, indicating that the result depends on both the post-translational modification and the local sequence context.
 
-To facilitate the comparison between the different peptide variants, the Mode1 docking energies were plotted as a function of the sliding-window number. Separate plots were generated for the complete PADI4 monomer and the isolated catalytic domain, for both the C-RING1B- and RYBP-derived peptides (Figures~\ref{fig:vina_energy_ring1}, \ref{fig:vina_energy_rybp53}, and \ref{fig:vina_energy_rybp56}).
+To facilitate the comparison between the different peptide variants, the Mode1 docking energies were plotted as a function of the sliding-window number. Separate plots were generated for the complete PADI4 monomer and the isolated catalytic domain, for both the C-RING1B- and RYBP-derived peptides (Figures~\ref{fig:vina_energy_ring1_monomer}--\ref{fig:vina_energy_rybp56_domain}).
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RING1_MONOMER_energy_thesis.png}
-        \caption{Complete PADI4 monomer}
-        \label{fig:vina_energy_ring1_monomer}
-    \end{subfigure}
-    \hfill
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RING1_DOMAIN_energy_thesis.png}
-        \caption{PADI4 catalytic domain}
-        \label{fig:vina_energy_ring1_domain}
-    \end{subfigure}
-    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the C-RING1B peptide: (a) complete PADI4 monomer and (b) isolated catalytic domain. The shaded region highlights windows containing the target residue (Arg231/Cit231).}
-    \label{fig:vina_energy_ring1}
+    \includegraphics[width=\textwidth]{RING1_MONOMER_energy_thesis.png}
+    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the C-RING1B peptide docked against the complete PADI4 monomer. The shaded region highlights windows containing the target residue (Arg231/Cit231).}
+    \label{fig:vina_energy_ring1_monomer}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RYBP53_MONOMER_energy_thesis.png}
-        \caption{Complete PADI4 monomer}
-        \label{fig:vina_energy_rybp53_monomer}
-    \end{subfigure}
-    \hfill
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RYBP53_DOMAIN_energy_thesis.png}
-        \caption{PADI4 catalytic domain}
-        \label{fig:vina_energy_rybp53_domain}
-    \end{subfigure}
-    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit53 peptide: (a) complete PADI4 monomer and (b) isolated catalytic domain. The shaded region highlights windows containing the target residue (Arg53/Cit53).}
-    \label{fig:vina_energy_rybp53}
+    \includegraphics[width=\textwidth]{RING1_DOMAIN_energy_thesis.png}
+    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the C-RING1B peptide docked against the PADI4 catalytic domain. The shaded region highlights windows containing the target residue (Arg231/Cit231).}
+    \label{fig:vina_energy_ring1_domain}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RYBP56_MONOMER_energy_thesis.png}
-        \caption{Complete PADI4 monomer}
-        \label{fig:vina_energy_rybp56_monomer}
-    \end{subfigure}
-    \hfill
-    \begin{subfigure}[b]{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{RYBP56_DOMAIN_energy_thesis.png}
-        \caption{PADI4 catalytic domain}
-        \label{fig:vina_energy_rybp56_domain}
-    \end{subfigure}
-    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit56 peptide: (a) complete PADI4 monomer and (b) isolated catalytic domain. The shaded region highlights windows containing the target residue (Arg56/Cit56).}
-    \label{fig:vina_energy_rybp56}
+    \includegraphics[width=\textwidth]{RYBP53_MONOMER_energy_thesis.png}
+    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit53 peptide docked against the complete PADI4 monomer. The shaded region highlights windows containing the target residue (Arg53/Cit53).}
+    \label{fig:vina_energy_rybp53_monomer}
 \end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{RYBP53_DOMAIN_energy_thesis.png}
+    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit53 peptide docked against the PADI4 catalytic domain. The shaded region highlights windows containing the target residue (Arg53/Cit53).}
+    \label{fig:vina_energy_rybp53_domain}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{RYBP56_MONOMER_energy_thesis.png}
+    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit56 peptide docked against the complete PADI4 monomer. The shaded region highlights windows containing the target residue (Arg56/Cit56).}
+    \label{fig:vina_energy_rybp56_monomer}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{RYBP56_DOMAIN_energy_thesis.png}
+    \caption{AutoDock Vina Mode1 docking energies across the sliding windows for the RYBP-cit56 peptide docked against the PADI4 catalytic domain. The shaded region highlights windows containing the target residue (Arg56/Cit56).}
+    \label{fig:vina_energy_rybp56_domain}
+\end{figure}
+
+The graphs show that, in the case of C-RING1B peptides, the most favorable energy values are observed for windows containing the target residue. In particular, window 8 exhibits the minimum value for both the wild-type and citrullinated peptides, using both the full monomer and the catalytic domain of PADI4. In this window, arginine or citrulline occupies the central position of the seven-residue fragment.
+
+The behavior of the RYBP peptides is more complex, as the analyzed region contains two arginines, Arg53 and Arg56. In the wild-type peptide, both arginines can contribute to interaction with the catalytic pocket, leading to competition between possible interaction sites. A similar competition is present in the citrullinated variants, in which citrulline competes with the remaining unmodified arginine.
+
+These results indicate that, for RYBP, the central position of the target residue alone is not sufficient to determine the most favorable energy value. The docking profile also depends on the presence and position of the other arginine, possible competition between residues, and the overall sequence context of the window.
 
 \section{AlphaFold2-Multimer predictions}
 
