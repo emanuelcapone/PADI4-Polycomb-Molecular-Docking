@@ -601,3 +601,66 @@ For the poses obtained with AlphaFold2-Multimer, RYBP-wt showed an Estimated Fre
 \end{table}
 
 Overall, minimization with GROMACS allowed the initial geometries to be relaxed while maintaining the general position of the peptides relative to PADI4. Rescoring with AutoDock Vina yielded more favorable values for RYBP-wt compared to C-RING1B-wt, both when starting from the DiffDock poses and from the AlphaFold2-Multimer models. This result suggests greater predicted energetic stability for the RYBP–PADI4 complex under the conditions analyzed, although caution is warranted in the interpretation due to differences in the structural models of PADI4 and the characteristics of the initial poses.
+
+\section{Comparison with experimental data}
+
+The experimental data confirmed that all peptides analyzed are capable of interacting with PADI4.
+
+A frequent occurrence from both ITC and BLI measurements was a reduction in affinity following citrullination. For C-RING1B, the $K_d$ value obtained by ITC increased from 2.2~$\mu$M for the wild-type peptide to
+8.8~$\mu$M for the variant citrullinated at Arg231. Similarly, for RYBP, the value increased from 2.9~$\mu$M for the wild-type peptide to 13~$\mu$M and 39~$\mu$M for the citrullinated variants at Arg53 and Arg56, respectively. The most significant effect was therefore associated with the citrullination of Arg56.
+
+\begin{table}[H]
+    \centering
+    \caption{Experimental dissociation constants ($K_d$) measured for the
+    C-RING1B- and RYBP-derived peptides interacting with PADI4.}
+    \label{tab:experimental-kd}
+    \begin{tabular}{cccc}
+        \toprule
+        Peptide & Fluorescence ($\mu$M) & ITC ($\mu$M) & BLI ($\mu$M) \\
+        \midrule
+        C-RING1B-wt &
+        $13 \pm 8$ &
+        $2.2$ &
+        $26 \pm 10$ \\
+        
+        C-RING1B-cit231 &
+        $23 \pm 18$ &
+        $8.8$ &
+        $114 \pm 40$ \\
+        
+        RYBP-wt &
+        $23 \pm 20$ &
+        $2.9$ &
+        $5.5 \pm 5.0$ \\
+        
+        RYBP-cit53 &
+        $8 \pm 5$ &
+        $13$ &
+        $23 \pm 10$ \\
+        
+        RYBP-cit56 &
+        $14 \pm 10$ &
+        $39$ &
+        $66 \pm 35$ \\
+        \bottomrule
+    \end{tabular}
+    
+    \vspace{2mm}
+    
+    \begin{minipage}{0.9\textwidth}
+        \small
+        \centering
+        The $K_d$ values obtained by ITC had an estimated relative error of 30\%. Lower $K_d$ values indicate a higher apparent affinity for PADI4.
+    \end{minipage}
+\end{table}
+
+The kinetic data obtained by BLI also showed a higher dissociation rate for citrullinated peptides compared to the corresponding wild-type peptides. In the case of RYBP, the citrullinated variant at Arg56 exhibited a lower association rate than the citrullinated variant at Arg53. These results indicate that the modification at Arg56 is particularly unfavorable from both a thermodynamic and a kinetic perspective.
+
+The results obtained with DiffDock are consistent with experimental evidence showing that the C-RING1B and RYBP peptides interact with the catalytic region of PADI4. The main poses obtained for all peptides, including the citrullinated variants, were located near Cys645. This result is in line with experimental observations showing that wild-type peptides are substrates of PADI4 and are citrullinated by the enzyme.
+Docking analysis also showed that citrullination does not necessarily prevent the peptide from reaching the catalytic region, but may alter its orientation and local geometry. This observation is supported by experimental data showing a decrease in affinity without a complete loss of interaction with PADI4 \cite{AlvarezRodriguez2026}.
+
+The sliding-window analysis showed that the docking score depends on the local sequence context and the simultaneous presence of the two arginines in the RYBP region. In particular, competition between Arg53, Arg56, and their corresponding citrullinated forms may contribute to the different responses of the citrullinated variants.
+This outcome is confirmed by experimental data, in which the citrullination of Arg53 and Arg56 produces different effects on affinity for PADI4. In fact, the modification of Arg56 results in the greatest increase in the $K_d$ value, suggesting that the position of the modified residue within the sequence significantly influences recognition by the enzyme.
+
+Overall, comparison with experimental data supports the interpretation that the C-RING1B and RYBP peptides interact with the catalytic region of PADI4. The computational results qualitatively reproduce the interaction of wild-type peptides with PADI4, the preservation of the catalytic region as a recognition site even after citrullination, and the particularly significant effect of the modification of Arg56 in the RYBP peptide.
+The comparison also shows that citrullination alters the stability and geometry of the interaction but does not necessarily result in the complete loss of the bond. The computational results should therefore be considered a structural and comparative interpretation of the experimental findings.
