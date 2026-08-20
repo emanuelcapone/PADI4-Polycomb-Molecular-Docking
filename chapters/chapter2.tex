@@ -53,6 +53,7 @@ The concept of the potential energy surface underlies virtually all molecular mo
 Molecular docking can be interpreted as the exploration of a ligand-protein energy landscape to identify energetically favorable binding conformations. In this respect, this technique shares with MD (and other methodologies) the feature of sampling the potential energy hypersurface of a complex biological system. Although being simpler than MD (e.g., it does not capture conformational changes in the target protein), it is computational less demanding and, therefore, it can explore binding processes that are not realistically accessible to more powerful modeling technique.  
 
 \section{Molecular docking}
+\label{sec:md}
 
 Molecular docking is a computational technique that determines the preferred orientation (conformation) of a small molecule (ligand) within the binding site of a macromolecular target (typically a protein), while evaluating the strength of the interaction (binding affinity) \cite{Kitchen2004}.
 
@@ -203,20 +204,20 @@ The network produces a prediction; the prediction is compared to the target usin
 
 A discriminative model attempts to define a connection between input and output variables. In supervised learning, the common objective is to estimate a conditional probability distribution like $\mathrm{p}(\mathrm{y} | \mathrm{x})$. The model is thus concerned with predicting a variable or a label based on observed information.
 
-Instead, a generative model aims to represent the distribution of the data and use it to generate new examples.
+In contrast, a generative model aims to learn the probability distribution underlying the data and to generate new samples from this distribution.
 This approach involves estimating a distribution $\mathrm{p}(\mathrm{x})$, where $\mathrm{x}$ represents a sample drawn from the data space. Learning $\mathrm{p}(\mathrm{x})$ means determining which configurations are plausible and which are not. The learned distribution can then be used to sample new examples.
 
-The difference concerns not only the type of output but also the learning task. A discriminative model tries to find a boundary or relationship useful for distinguishing or predicting; a generative model, on the other hand, tries to describe the probabilistic structure of the data.
+The difference concerns not only the type of output but also the learning task. A discriminative model tries to find a boundary or relationship useful for distinguishing between classes or predicting target values; a generative model, on the other hand, tries to describe the probabilistic structure of the data.
 
 The distribution $\mathrm{p}(\mathrm{x})$ describes the unconditional case: the model has to produce an example $\mathrm{x}$ without receiving any specific external information. In many applications, however, the generation must depend on a context. In this case, we have a conditional distribution:
 
 \[\mathrm{p}(\mathrm{x} | \mathrm{c})\]
 
-Here, $\mathrm{c}$ stands for the condition or context that influences the generated sample. Therefore, the model isn’t just outputting any sample from the overall distribution, but rather one that aligns with $\mathrm{c}$. This extends the idea of generative modeling: it’s no longer just about the whole data distribution, but about the subset consistent with a given constraint.
+Here, $\mathrm{c}$ stands for the condition or context that influences the generated sample. Therefore, the model is not just outputting any sample from the overall distribution, but rather one that best aligns with $\mathrm{c}$. This extends the idea of generative modeling by describing the subset of the data distribution that is consistent with a given set of constraints.
 
 \subsection{Diffusion models}
 
-Diffusion models are a family of generative models that learn to generate new samples by reversing a gradual data corruption process. In particular, diffusion models corrupt a data sample using a number of steps by adding noise until the sample resembles noise and learn the reverse procedure in order to regenerate a sample based on the noisy sample \cite{Ho2020}.
+Diffusion models are a family of generative models that learn to generate new samples by reversing a gradual data corruption process. In particular, diffusion models corrupt a data sample using a number of steps by adding noise until the sample resembles noise. The models then learn the reverse procedure in order to regenerate a new sample from the learned data distribution based on the noisy sample \cite{Ho2020}.
 
 A sample from the data distribution is indicated with $\mathbf{x}_0$. Through a series of forward steps, Gaussian noise is gradually added to the sample. The forward diffusion process can be described as a Markov chain:
 
@@ -240,13 +241,13 @@ enabling the model to iteratively denoise the sample and generate a new sample f
 \]
 
 Because the reverse process is stochastic, a diffusion model can generate multiple different samples from the same initial noise distribution. This feature may be especially important in the case where there exists more than one possible solution, which often occurs for molecular structures and intermolecular interactions.
-Moreover, a diffusion model may be conditioned on some extra data. In the context of conditional generative modeling, the reverse process would depend not only on the noisy variable but also on the conditioning variable $\mathbf{c}$. This allows the generation of structures that would be consistent with the provided molecular context. For molecular applications, this context might be the structure of a receptor, identity of a ligand or some other structural data.
+Moreover, a diffusion model may be trained on some extra data. In the context of conditional generative modeling, the reverse process would depend not only on the noisy variable but also on the conditioning variable $\mathbf{c}$. This allows the generation of molecular structures that would be consistent with the provided molecular context. For molecular applications, this context might be the structure of a receptor, the chemical structure of a ligand, or some other structural data.
 
 \subsection{DiffDock: diffusion-based molecular docking}
 
-Molecular docking is the task of predicting how a small ligand molecule binds to a protein, specifically determining the ligand’s position, orientation, and conformation. Traditional docking methods generally combine a search algorithm, which explores the ligand pose space, with a scoring function that ranks the generated configurations. However, the conformational space can be very large, especially in blind docking, and the corresponding scoring landscape may contain numerous local minima.
+As previously discussed (see Section \ref{sec:md}), molecular docking is the task of predicting how a relatively small ligand molecule binds to a protein, specifically determining the ligand position, orientation, and conformation. Traditional docking methods generally combine a search algorithm, which explores the ligand pose space, with a scoring function that ranks the generated configurations. However, the conformational space can be very large, especially in blind docking and for relatively large ligands, and the corresponding scoring landscape may contain numerous local minima.
 
-Some earlier deep-learning approaches formulated docking as a regression problem. In this setting, the model directly predicts a single ligand pose from the protein structure and the ligand. Although this strategy considerably reduces the computational cost compared with search-based methods, it does not fully reflect the nature of the docking problem. Indeed, a given protein-ligand system may be compatible with multiple binding modes. A regression model forced to predict a single configuration may therefore generate an average pose between different plausible alternatives. Such an average configuration may not correspond to a physically realistic binding mode and may contain steric clashes or self-intersections.
+Early deep-learning approaches to molecular docking formulated the task as a regression problem, in which the model directly predicted a single ligand pose from the three-dimensional structure of the receptor and the chemical structure of the ligand. Although this strategy considerably reduces the computational cost compared with search-based methods, it does not fully reflect the nature of the docking problem. Indeed, a given protein-ligand system may be compatible with multiple binding modes. A regression model forced to predict a single configuration may therefore generate an average pose between different plausible alternatives. Such an average configuration may not correspond to a physically realistic binding mode and may contain steric clashes or self-intersections \cite{Stark2022,Lu2022}.
 
 DiffDock, on the other hand, treats docking as a conditional generative problem \cite{Corso2023}. The model learns a distribution of ligand poses conditioned on the protein structure and the ligand itself:
 
