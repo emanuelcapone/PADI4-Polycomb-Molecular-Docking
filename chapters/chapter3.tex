@@ -131,27 +131,27 @@ The selected poses of the truncated peptide models were therefore subjected to e
 
 \section{AutoDock Vina}
 
-AutoDock Vina was used as a docking method based on an empirical scoring function, to complement the predictions obtained with DiffDock. Compared to DiffDock, which generates docking poses using a diffusion-based generative model, AutoDock Vina uses a scoring function combined with a conformational search procedure to estimate the compatibility between the receptor and the ligand.
+AutoDock Vina was used as a docking method based on an empirical scoring function, to complement the predictions obtained with DiffDock. Compared to DiffDock, which generates docking poses using a diffusion-based generative model, AutoDock Vina uses a scoring function combined with a conformational search procedure to estimate the compatibility between the docking receptor and the ligands.
 
-The use of AutoDock Vina for blind docking of the complete peptides against PADI4 was not considered, as this procedure proves to be computationally inefficient due to the high number of torsional degrees of freedom in the peptides. The high number of internal rotations in the ligands results in a very large conformational space, making the search for binding configurations particularly computationally intensive.
+The use of AutoDock Vina for blind docking of the complete peptides against PADI4 was not considered, as this procedure is computationally inefficient due to the high number of torsional degrees of freedom in the peptides. The high number of internal rotations in the full-lenght peptides results in a very large conformational space, making the search for binding configurations computationally intensive and, therefore, not reliable.
 
-This limitation is also significant considering that AutoDock Vina is primarily used for docking relatively small molecules, such as drug-like molecules and other small-molecule ligands, against macromolecular targets. The peptides studied in this work, on the other hand, exhibit much greater conformational flexibility than is typical of the ligands for which the program is normally used.
+This limitation is also significant considering that AutoDock Vina is primarily used for docking relatively small molecules, such as drug-like molecules and other small-molecule ligands, against macromolecular targets. The peptides studied in this work, on the other hand, exhibit much greater conformational flexibility than is typical of the ligands for which AutoDock Vina is normally used.
 
-For this reason, blind docking of the complete peptides was not adopted as the definitive protocol. Instead, a strategy based on shorter peptide fragments, consisting of seven amino acid residues, was used. Reducing the ligand length made it possible to decrease the number of rotatable bonds and make the conformational search computationally manageable, while maintaining the local sequence context around the target residue, which is either arginine or citrulline.
+For this reason, blind docking of the complete peptides was not adopted as the definitive protocol. In contrast, the strategy used was based on shorter peptide fragments, consisting of seven amino acid residues. Reducing the ligand length made it possible to decrease the number of rotatable bonds and make the conformational search computationally manageable, while maintaining the local sequence context around the residue selected for citrullination, namely Arg231 in C-RING1B and Arg53 or Arg56 in RYBP, or the corresponding citrulline residue in the modified variants.
 
-The simulations were performed using both representations of the receptor: the full PADI4 monomer and the catalytic domain consisting of residues 295–663. For both models, the same docking parameters were used, including the center and size of the docking box, the exhaustiveness value, the maximum number of poses, and the energy range. This approach allowed for a direct comparison of the results obtained with the monomer and with the catalytic domain, ensuring that any differences were not due to differing simulation conditions.
+The simulations with AutoDock Vina were performed using both representations of the receptor: the full PADI4 monomer and the catalytic domain consisting of residues 295–663. For both models, the same docking parameters were used (see next section for details), including the center and size of the docking box, the exhaustiveness value, the maximum number of poses, and the energy range. This approach allowed for a direct comparison of the results obtained with the monomer and with the catalytic domain, ensuring that any differences were not due to differing simulation conditions.
 
 \subsection{Receptor and ligands preparation}
 
-Before simulations, the PADI4 receptor structures were converted from PDB format to PDBQT format using Open Babel. The receptor was treated as a rigid structure; therefore, during docking, the atomic coordinates and internal conformation of the protein were kept fixed.
+Before simulations with AutoDock Vina, the PADI4 receptor structures were converted from PDB format to the required PDBQT format by using Open Babel \cite{OBoyle2011}. The docking receptor was treated as a rigid structure; therefore, during docking, the atomic coordinates and internal conformation of the protein were kept fixed.
 
 The peptide fragments were prepared separately as flexible ligands. The seven-residue models were converted to PDBQT format and provided to AutoDock Vina as independent ligands. The same procedure was applied to the wild-type peptides and their respective citrullinated variants.
 
-To reduce the artificial electrostatic effects associated with the new termini of the isolated fragments, the peptides were constructed with a glycine residue added to each end. The terminal glycines were subsequently converted into ACE and NHE capping groups, yielding models of the form \texttt{ACE--peptide--NHE}.
-
 \subsection{Parameters of the docking protocol}
 
-To define the region explored by the ligand during docking, a cubic docking box was established. The center of the box was placed at the catalytic region of PADI4, near the sulfur atom of the catalytic residue Cys645. The center of the box was kept identical for both the complete monomer and the catalytic domain, since the domain corresponds to the portion of the structure between residues 295 and 663 in the same spatial representation of the monomer. Consequently, the coordinates of the catalytic site and of Cys645 remained unchanged between the two receptor representations.
+To define the region explored by the ligand during docking, a cubic docking box was established. 
+Although the center was defined in corrispondence with the catalytic site, the relatively large size of the box allowed the peptide fragments to explore different regions of the receptor without imposing a specific binding mode. This approach was adopted to maintain the blind nature of the docking.
+The center of the box was arbitrarily placed at the catalytic region of PADI4, near the sulfur atom of the catalytic residue Cys645. The center of the box was kept identical for both the complete monomer and the catalytic domain, since the domain corresponds to the portion of the structure between residues 295 and 663 in the same spatial representation of the monomer. Consequently, the coordinates of the catalytic site and of Cys645 remained unchanged between the two receptor representations.
 
 The coordinates of the center of the box were:
 
@@ -162,10 +162,9 @@ z = 63.470~\text{\AA}.
 \]
 
 The dimensions of the box were $50 \times 50 \times 50$ \AA.
-Although the center was defined near the catalytic site, the relatively large size of the box allowed the peptide fragments to explore different regions of the receptor without imposing a specific binding mode. This approach was adopted to maintain the blind nature of the docking.
 
-For all simulations, the standard AutoDock Vina scoring function was used. The program returns an estimated affinity value expressed in kcal/mol, which was used in this study as the docking score.
-The values obtained were not interpreted as rigorous thermodynamic free energies of binding. Instead, they were used as empirical estimates provided by the Vina scoring function and as relative quantities to compare the different peptide windows, the wild-type and citrullinated variants, and the two receptor models.
+For all simulations, the standard AutoDock Vina scoring function was used \cite{Trott2010}. The program returns an estimated affinity value expressed in kcal/mol, which represents the docking score.
+It is important to note that such values obtained were not interpreted as rigorous thermodynamic free energies of binding. In contrast, they were used as empirical estimates provided by the AutoDock Vina scoring function and as relative quantities to compare affinity of the different peptide fragments used, the variations between the wild-type and citrullinated variants, and the variability of the results obtained with the two receptor models (either full-length PADI4 monomer or the sole catalytic domain).
 
 The \textit{exhaustiveness} parameter was set to 8 for all simulations. In AutoDock Vina, this parameter controls the intensity of the conformational search performed by the program within the space of possible ligand configurations.
 Higher values increase the number of search attempts and can improve sampling of the conformational space, but they also result in increased computational time. The value 8 was chosen as a compromise between sufficient exploration of possible configurations and the need to keep the computational cost of the numerous simulations required by the sliding-window strategy manageable.
