@@ -4,16 +4,16 @@
 
 In this chapter it is described the computational workflow designed to investigate the interaction between PADI4 and five peptides derived from the Polycomb proteins C-RING1B and RYBP (two peptides from C-RING1B and three peptides from RYBP). The protocol included the preparation of molecular models, the procedure for blind molecular docking, the analysis of the binding location, and the quantitative evaluation of the predicted docking scores. The simulations were carried out by using three well-known docking algorithms: DiffDock \cite{Corso2023}, AutoDock Vina \cite{Trott2010}, and AlphaFold2-Multimer \cite{Evans2021}.
 
-The computational pipeline consisted of several consecutive steps. First, the three-dimensional structure of the PADI4 receptor was obtained from the Protein Data Bank (PDB) \cite{Berman2000}. In contrast, a molecular modeling software \cite{Pettersen2021} was used to create and prepare the peptide structures in an arbitrary (elongated) conformation. The accuracy of the initial structure of the peptides is important only in term of its topology, since the exact docked conformation (determined by the rotations around the rototatable dihedral angles) is the output of the docking algorithm used. The peptide models were prepared each with an acetylated N-terminus and amidated C-terminus, as this is the most common occurrence for peptides used in wet-lab experiments.  
+The computational pipeline consisted of several consecutive steps. First, the three-dimensional structure of the PADI4 receptor was obtained from the Protein Data Bank (PDB) \cite{Berman2000}. In contrast, a molecular modeling software \cite{Pettersen2021} was used to create and prepare the peptide structures in an arbitrary (elongated) conformation. The accuracy of the initial structure of the peptides is important only in terms of its topology, since the exact docked conformation (determined by the rotations around the rotatable dihedral angles) is the output of the docking algorithm used. The peptide models were prepared each with an acetylated N-terminus and amidated C-terminus, as this is the most common occurrence for peptides used in wet-lab experiments.  
 
 The prepared receptor and ligand structures were then analyzed by using DiffDock and AutoDock Vina. In particular, DiffDock was used as the main tool for the generation of the PADI4--peptide binding poses, because of the very accurate predictive power of this algorithm \cite{Corso2023}, coupled with the possibility of treating such ligands with a relatively large number of degrees of freedom.  
 
-In contrast, AutoDock Vina is one of the most popular among the "traditional" docking algorithm \cite{Trott2010}, but not powerful enough to treat our relatively long peptides. For this reason, AutoDock Vina was applied in a so-called "divide-and-conquer" mode, by dividing each peptide into seven-residue fragments and applying a sliding-window analysis.
+In contrast, AutoDock Vina is one of the most popular among the "traditional" docking algorithms \cite{Trott2010}, but not powerful enough to treat our relatively long peptides. For this reason, AutoDock Vina was applied in a so-called "divide-and-conquer" mode, by dividing each peptide into seven-residue fragments and applying a sliding-window analysis.
 The predicted docking poses of each fragment were subsequently analyzed to identify the most plausible binding modes and to evaluate their localization relative to the catalytic site.
 Next, a sliding-window strategy was adopted to investigate the influence of the local sequential context, defined here as the amino acid sequence and its order surrounding the residue selected for citrullination, on peptide recognition. The detailed generation and docking of the seven-residue fragments are described in Section~\ref{sec:sliding_window}.
 The peptide models were prepared with acetylated N-termini and amidated C-termini to reduce artifacts associated with the free termini of isolated peptide segments. The same terminal-capping strategy was subsequently applied to the seven-residue fragments generated for the sliding-window analysis.
 
-Structural models of selected peptide--PADI4 complexes were also generated using AlphaFold2-Multimer as an independent complementary approach. This is a different approach that does not rely directly on the knowledge of the experimentally-determined PADI4 structure \cite{Evans2021}, and does not necessitate to provide any starting peptide structure to the docking algorithm. The resulting complexes obtained by AlphaFold2-Multimer were subsequently analyzed, minimized to reduce steric clashes between the target protein and the obtained peptide structures, and energy rescored to obtain an estimation of the binding energy of the peptide conformations obtained.
+Structural models of selected peptide--PADI4 complexes were also generated using AlphaFold2-Multimer as an independent complementary approach. This is a different approach that does not rely directly on the knowledge of the experimentally-determined PADI4 structure \cite{Evans2021}, and does not require providing any starting peptide structure to the docking algorithm. The resulting complexes obtained by AlphaFold2-Multimer were subsequently analyzed, minimized to reduce steric clashes between the target protein and the obtained peptide structures, and energy rescored to obtain an estimation of the binding energy of the peptide conformations obtained.
 
 \section{Molecular systems}
 
@@ -21,7 +21,7 @@ Structural models of selected peptide--PADI4 complexes were also generated using
 
 Peptidyl arginine deiminase 4 (PADI4) was selected as the docking receptor because it is a representative member of the PADI enzyme family \cite{Neira2024} that is responsible for the citrullination of arginine residues into citrulline, the post-translational modification investigated in this work. Previous experimental studies have demonstrated that PADI4 interacts with peptides derived from the Polycomb proteins C-RING1B and RYBP \cite{AraujoAbad2023,AraujoAbad2024}, making it an appropriate model system for computational investigation.
 
-The three-dimensional structure of PADI4 was obtained from the Protein Data Bank (PDB), specifically the structure with the PDB ID 3APN (Uniprot accession code for the sequence: Q9UM07). To study the impact of the protein host representation on the predicted peptide binding, docking simulations were performed using either the complete monomeric structure or the isolated catalytic domain (residues 295–663 of the intact PADI4 protein).
+The three-dimensional structure of PADI4 was obtained from the Protein Data Bank (PDB), specifically the structure with the PDB ID 3APN (UniProt accession code for the sequence: Q9UM07). To study the impact of the protein host representation on the predicted peptide binding, docking simulations were performed using either the complete monomeric structure or the isolated catalytic domain (residues 295–663 of the intact PADI4 protein).
 The catalytic domain contains the active site, including the key residue Cys645, which is directly involved in substrate recognition and catalysis \cite{AraujoAbad2024}.
 
 \subsection{Peptide ligands}
@@ -49,7 +49,7 @@ All peptide sequences correspond to experimentally characterized regions of the 
 \section{PADI4 receptor preparation}
 
 The PADI4 receptor structure was based on the X-ray structure deposited in the Protein Data Bank under the PDB identifier 3APN \cite{PDB_3APN}.
-This protein is a homodimer under physiological conditions. However, since the two monomers are identical to each other, only one (corresponding to chain A in the crystallographic structure) was considered, to reduce the computational complexity of the dockin simulations. Furthermore, to further reduce the computation an increase the accuracy of the docking poses obtained, two representations of the receptor were considered: beside the complete monomeric structure, it was also considered the sole catalytic-domain model.
+This protein is a homodimer under physiological conditions. However, since the two monomers are identical to each other, only one (corresponding to chain A in the crystallographic structure) was considered, to reduce the computational complexity of the docking simulations. Furthermore, to further reduce the computational cost and increase the accuracy of the docking poses obtained, two representations of the receptor were considered: beside the complete monomeric structure, it was also considered the sole catalytic-domain model.
 
 The second model consisted of chain A and included residues 295--663. This model corresponds to the catalytic region of PADI4 and contains the key residue Cys645 that performs the catalytic function.
 
@@ -133,7 +133,7 @@ The selected poses of the truncated peptide models were therefore subjected to e
 
 AutoDock Vina was used as a docking method based on an empirical scoring function, to complement the predictions obtained with DiffDock. Compared to DiffDock, which generates docking poses using a diffusion-based generative model, AutoDock Vina uses a scoring function combined with a conformational search procedure to estimate the compatibility between the docking receptor and the ligands.
 
-The use of AutoDock Vina for blind docking of the complete peptides against PADI4 was not considered, as this procedure is computationally inefficient due to the high number of torsional degrees of freedom in the peptides. The high number of internal rotations in the full-lenght peptides results in a very large conformational space, making the search for binding configurations computationally intensive and, therefore, not reliable.
+The use of AutoDock Vina for blind docking of the complete peptides against PADI4 was not considered, as this procedure is computationally inefficient due to the high number of torsional degrees of freedom in the peptides. The high number of internal rotations in the full-length peptides results in a very large conformational space, making the search for binding configurations computationally intensive and, therefore, not reliable.
 
 This limitation is also significant considering that AutoDock Vina is primarily used for docking relatively small molecules, such as drug-like molecules and other small-molecule ligands, against macromolecular targets. The peptides studied in this work, on the other hand, exhibit much greater conformational flexibility than is typical of the ligands for which AutoDock Vina is normally used.
 
@@ -149,8 +149,8 @@ The peptide fragments were prepared separately as flexible ligands. The seven-re
 
 \subsection{Parameters of the docking protocol}
 
-To define the region explored by the ligand during docking, a cubic docking box was established. 
-Although the center was defined in corrispondence with the catalytic site, the relatively large size of the box allowed the peptide fragments to explore different regions of the receptor without imposing a specific binding mode. This approach was adopted to maintain the blind nature of the docking.
+To define the region explored by the ligand during docking, a cubic docking box was established.
+Although its center was placed near the catalytic site, the docking box was sufficiently large to encompass the entire PADI4 protein, thereby enabling blind docking over the full protein surface rather than restricting the search to the active site. This setup preserved the blind nature of the docking.
 The center of the box was arbitrarily placed at the catalytic region of PADI4, near the sulfur atom of the catalytic residue Cys645. The center of the box was kept identical for both the complete monomer and the catalytic domain, since the domain corresponds to the portion of the structure between residues 295 and 663 in the same spatial representation of the monomer. Consequently, the coordinates of the catalytic site and of Cys645 remained unchanged between the two receptor representations.
 
 The coordinates of the center of the box were:
@@ -164,21 +164,21 @@ z = 63.470~\text{\AA}.
 The dimensions of the box were $50 \times 50 \times 50$ \AA.
 
 For all simulations, the standard AutoDock Vina scoring function was used \cite{Trott2010}. The program returns an estimated affinity value expressed in kcal/mol, which represents the docking score.
-It is important to note that such values obtained were not interpreted as rigorous thermodynamic free energies of binding. In contrast, they were used as empirical estimates provided by the AutoDock Vina scoring function and as relative quantities to compare affinity of the different peptide fragments used, the variations between the wild-type and citrullinated variants, and the variability of the results obtained with the two receptor models (either full-length PADI4 monomer or the sole catalytic domain).
+It is important to note that such values obtained were not interpreted as rigorous thermodynamic free energies of binding. In contrast, they were used as empirical estimates provided by the AutoDock Vina scoring function and as relative quantities to compare the affinity of the different peptide fragments used, the variations between the wild-type and citrullinated variants, and the variability of the results obtained with the two receptor models (either full-length PADI4 monomer or the sole catalytic domain).
 
-In AutoDock Vina, the exhaustiveness parameter controls of the conformational search performed by the program within the space of possible ligand configurations.
+In AutoDock Vina, the exhaustiveness parameter controls the conformational search performed by the program within the space of possible ligand configurations.
 Higher values increase the number of search attempts and can improve sampling of the conformational space, but they also result in increased computational time. The default value (exhaustiveness = 8) was chosen as a compromise between a reasonably sufficient exploration of possible configurations and the need to keep the computational cost of the numerous simulations required by the sliding-window strategy manageable.
 The same value was maintained for all windows, for both PADI4 models, and for all peptide variants, in order to ensure that the results obtained are comparable. 
-For each simulation, up to ten output poses were requested as output for each simulation run. The generated poses were sorted by docking score, recalling that binding energies are negative and, therefore, lower values correspond to more favorable binding mode.
+For each simulation, up to ten output poses were requested as output for each simulation run. The generated poses were sorted by docking score, recalling that binding energies are negative and, therefore, lower values correspond to more favorable binding modes.
 
-The \textit{energy range} parameter defines the maximum difference in predicted affinity between an output pose and the best-ranked pose that allows each pose to be retained in the final docking ensemble. It was set to 3 kcal/mol.
+The energy range parameter defines the maximum difference in predicted affinity between an output pose and the best-ranked pose that allows each pose to be retained in the final docking ensemble. It was set to 3 kcal/mol.
 Among the poses obtained, the pose with the most favorable score was considered. 
 
 \section{Sliding-window docking methodology}
 \label{sec:sliding_window}
 To study the influence of the local peptide sequence context on the predicted interaction with PADI4, a sliding-window docking strategy was adopted. Each peptide sequence was divided into consecutive fragments consisting of seven amino acid residues from the original sequence, and each fragment was treated as an independent ligand in the simulations using AutoDock Vina.
 
-The use of seven-residue windows made it possible to reduce the conformational complexity of the ligands and to analyze the effect of the local sequence context. The windows were progressively shifted along the entire peptide sequence, without limiting the analysis to only those fragments containing the target residue. Consequently, some windows included the arginine or citrulline residue of interest, whereas others did not.
+The use of seven-residue windows made it possible to reduce the conformational complexity of the ligands and to analyze the effect of the local sequence context. The windows were progressively shifted by one amino acid at a time along the entire peptide sequence, without limiting the analysis to only those fragments containing the target residue. Consequently, some windows included the arginine or citrulline residue of interest, whereas others did not.
 
 The same procedure was applied to the wild-type fragments and their respective citrullinated variants. For windows containing the modifiable residue, arginine was retained in the wild-type models and replaced with citrulline in the corresponding citrullinated models. Windows that did not contain the target residue, however, required no structural modification and were identical between the wild-type series and the corresponding citrullinated series.
 
@@ -186,7 +186,7 @@ Each window was independently docked against both model representations of the P
 
 \subsection{C-RING1B window generation}
 
-For the C-RING1B-derived peptide, fourteen consecutive windows were generated by progressively scanning the sequence from the N-terminus towards the C-terminus. 
+For the C-RING1B-derived peptide, fourteen consecutive windows were generated by progressively scanning the sequence from the N-terminus towards the C-terminus (Table~\ref{tab:ring1b_windows}). 
 
 In the wild-type series, the target residue was arginine, whereas in the citrullinated series it was replaced by citrulline.
 
@@ -218,7 +218,7 @@ In the wild-type series, the target residue was arginine, whereas in the citrull
 \newpage
 \subsection{RYBP window generation}
 
-For the RYBP-derived peptide, thirteen consecutive seven-residue windows were generated by scanning the sequence from the N-terminus towards the C-terminus. The sequence contains two arginine residues of interest, Arg53 and Arg56.
+For the RYBP-derived peptide, thirteen consecutive seven-residue windows were generated by scanning the sequence from the N-terminus towards the C-terminus (Table~\ref{tab:rybp_windows}). The sequence contains two arginine residues of interest, Arg53 and Arg56.
 
 Separate wild-type and citrullinated models were prepared. In the citrullinated variants, Arg53 or Arg56 was replaced by the corresponding citrulline residue. 
 
@@ -289,12 +289,12 @@ The selected models underwent visual inspection to assess the position of each p
         \bottomrule
     \end{tabular}
 \end{table}
-\newpage
+
 \section{Energy minimization and rescoring of the predicted complexes}
 
 \subsection{Rationale for energy minimization and rescoring}
 
-The values provided by the two machine learning approaches, DiffDock and AlphaFold-Multimer, were not used as a directly comparable measure of the interaction energy between PADI4 and the peptides. In fact, the DiffDock confidence score reflects the predicted reliability of a pose generated by the model, but it does not represent a binding free energy or an energy score that is directly comparable to that predicted by AutoDock Vina. Similarly, AlphaFold-Multimer was used to predict the complex structure and the corresponding structural confidence values, but not to calculate an energy scoring function specific to the PADI4--peptide interaction.
+The values provided by the two machine learning approaches, DiffDock and AlphaFold-Multimer, were not used as a directly comparable measures of the interaction energy between PADI4 and the peptides. In fact, the DiffDock confidence score reflects the predicted reliability of a pose generated by the model, but it does not represent a binding free energy or an energy score that is directly comparable to that predicted by AutoDock Vina. Similarly, AlphaFold-Multimer was used to predict the complex structure and the corresponding structural confidence values, but not to calculate an energy scoring function specific to the PADI4--peptide interaction.
 
 To obtain a consistent energy assessment for the conformations generated by the two methods, therefore, AutoDock Vina was used in a subsequent rescoring step. In this way, the structures obtained with DiffDock and AlphaFold were evaluated using the same empirical scoring function, enabling a more consistent comparison between the different conformations and systems analyzed.
 
@@ -304,13 +304,13 @@ Energy minimization was performed using GROMACS and the AMBER99SB-ILDN force fie
 
 The Verlet cutoff scheme \cite{Pall2013} was used to treat non-bonded interactions. This scheme defines how GROMACS updates and calculates interactions between atoms that are not directly bonded, limiting the calculation to atoms located within a specified cutoff distance. In this study, the cutoff for Coulomb and van der Waals interactions was set to 1.2 nm.
 
-After minimization, the complexes were rescored using AutoDock Vina in the so-called \texttt{score\_\allowbreak only} mode. No new blind docking was performed at this phase: the conformation obtained from DiffDock or AlphaFold was maintained and evaluated using AutoDock Vina scoring function, without any docking search.
+After minimization, the complexes were rescored using AutoDock Vina in the so-called \texttt{score\_\allowbreak only} mode. No new blind docking was performed at this phase: the conformation obtained from DiffDock or AlphaFold was maintained and evaluated using the AutoDock Vina scoring function, without any docking search.
 
 \subsection{System preparation with GROMACS}
 
 For structures derived from DiffDock, the coordinates of the peptide heavy atoms were reconstructed using the coordinates generated by DiffDock, while the hydrogen atoms were regenerated during the preparation phase with GROMACS. This procedure was necessary because the hydrogen coordinates inherited from the original peptide model might no longer be consistent with the new geometry predicted by DiffDock.
 
-The peptide and the receptor were processed using \texttt{pdb2gmx} command in GROMACS \cite{Abraham2015}. In the final topology file, the peptide and PADI4 were retained as distinct molecular components. The ACE and NHE terminal groups of the capped peptides used in DiffDock were preserved during preparation. The receptor and the peptide were then treated as separate molecular species, allowing the structure of the complex to be minimized while preserving the identity of the two components.
+The peptide and the receptor were processed using the \texttt{pdb2gmx} command in GROMACS \cite{Abraham2015}. In the final topology file, the peptide and PADI4 were retained as distinct molecular components. The ACE and NHE terminal groups of the capped peptides used in DiffDock were preserved during preparation. The receptor and the peptide were then treated as separate molecular species, allowing the structure of the complex to be minimized while preserving the identity of the two components.
 
 In contrast to typical molecular dynamics simulation protocols, explicit solvent was not added to the systems. A cubic box large enough to satisfy the requirements of the Verlet cutoff scheme and to prevent unwanted interactions between the complex and nearby periodic images was generated around each complex.
 
