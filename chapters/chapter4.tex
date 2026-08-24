@@ -8,7 +8,7 @@ This structural analysis was performed using ChimeraX (Figure~\ref{fig:diffdock_
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{docking.jpg}
+    \includegraphics[width=0.70\textwidth]{docking.jpg}
     \caption{Docking poses of the full-length C-RING1B and RYBP peptides on the complete PADI4 monomer obtained using DiffDock. (A) Best poses for the wild-type peptides, C-RING1B-wt (green) and RYBP-wt (pink). The PADI4 monomer is shown in ribbon representation, with the C-terminal domain (residues 295--663) and the catalytic site around Cys645 indicated. The five best poses of the citrullinated peptides are shown for (B) C-RING1B-cit231, (C) RYBP-cit53, and (D) RYBP-cit56.}
     \label{fig:diffdock_poses}
 \end{figure}
@@ -28,12 +28,12 @@ The full-length docking poses mainly formed a cluster near the catalytic pocket 
     \label{fig:cluster_padi4}
 \end{figure}
 
-The Table \ref{tab:full-length-diffdock-scores} shows the confidence scores obtained with DiffDock for the full-length, capped C-RING1B- and RYBP-derived peptides docked to the complete PADI4 monomer.
+The Table \ref{tab:full-length-diffdock-scores} reports the confidence scores obtained with DiffDock for the full-length, capped C-RING1B- and RYBP-derived peptides docked to the complete PADI4 monomer.
 
 \begin{table}[H]
     \centering
     \small
-    \caption{Confidence score for the five most favorable docking poses of C-RING1B and RYBP peptides to PADI4 as obtained with the DiffDock algorithm.}
+    \caption{Confidence scores for the five most favorable docking poses of C-RING1B and RYBP peptides to PADI4 as obtained with the DiffDock algorithm.}
     \label{tab:full-length-diffdock-scores}
     \begin{tabular}{lc}
         \toprule
@@ -52,18 +52,18 @@ The confidence scores reported in Table \ref{tab:full-length-diffdock-scores} ar
 
 \subsection{Docking of shortened peptides}
 
-To decrease computational costs, additional simulations were performed using shortened peptides missing three residues at each end and employing as docking host the C-terminal PADI4 domain, comprising residues 295--663, where docking poses had accumulated \cite{AlvarezRodriguez2026}. This reduction in peptide length was introduced to decrease the conformational complexity associated with the large number of rotatable bonds in the full-length peptides and to assess whether more favorable confidence scores could be obtained.
+To decrease computational costs, additional simulations were performed using shortened peptides missing three residues at each end and employing as docking host the C-terminal PADI4 domain, comprising residues 295--663, where docking poses had accumulated. This reduction in peptide length was introduced to decrease the conformational complexity associated with the large number of rotatable bonds in the full-length peptides and to assess whether more favorable confidence scores could be obtained.
 
-For comparison, the shortened peptides were also docked to the complete monomeric model of PADI4. The results obtained with the complete monomer and with the isolated catalytic domain were then compared to evaluate the effect of the receptor representation on the predicted confidence scores.
+For comparison, the shortened peptides were also docked to the complete monomeric model of PADI4.
 
 \subsection{C-RING1B peptide}
 
-The confidence scores of the five more favorable poses obtained for the shortened C-RING1B peptides, including the wild-type and citrullinated variants, docked against the complete PADI4 monomer and the PADI4 catalytic domain are reported in Table~\ref{tab:diffdock-ring1-all}.
+The confidence scores of the five most favorable poses obtained for the shortened C-RING1B peptides, including the wild-type and citrullinated variants, docked against the complete PADI4 monomer and the PADI4 catalytic domain are reported in Table~\ref{tab:diffdock-ring1-all}.
 
 \begin{table}[H]
     \centering
     \small
-    \caption{Confidence scores of the five more favorable poses obtained for shortened C-RING1B peptides, including wild-type and citrullinated variants, docked to the complete PADI4 monomer and the PADI4 catalytic domain. Each pose was selected from an independent DiffDock simulation.}
+    \caption{Confidence scores of the five most favorable poses obtained for shortened C-RING1B peptides, including wild-type and citrullinated variants, docked to the complete PADI4 monomer and the PADI4 catalytic domain. Each pose was selected from an independent DiffDock simulation.}
     \label{tab:diffdock-ring1-all}
     \renewcommand{\arraystretch}{1.3}
     \setlength{\tabcolsep}{6pt}
@@ -91,12 +91,12 @@ The confidence scores of the five more favorable poses obtained for the shortene
 
 \subsection{RYBP peptide}
 
-Similarly, the confidence scores obtained for the five more favorable poses of the shortened RYBP peptide variants, namely RYBP-wt, RYBP-cit53, and RYBP-cit56, docked against the complete monomer and the catalytic domain are summarized in Table~\ref{tab:diffdock-rybp-all}.
+Similarly, the confidence scores obtained for the five most favorable poses of the shortened RYBP peptide variants, namely RYBP-wt, RYBP-cit53, and RYBP-cit56, docked against the complete monomer and the catalytic domain are summarized in Table~\ref{tab:diffdock-rybp-all}.
 
 \begin{table}[H]
     \centering
     \small
-    \caption{Confidence scores of the five more favorable poses obtained for shortened RYBP peptides, including wild-type, cit53, and cit56 variants, docked to the complete PADI4 monomer and the PADI4 catalytic domain. Each pose was selected from an independent DiffDock simulation.}
+    \caption{Confidence scores of the five most favorable poses obtained for shortened RYBP peptides, including wild-type, cit53, and cit56 variants, docked to the complete PADI4 monomer and the PADI4 catalytic domain. Each pose was selected from an independent DiffDock simulation.}
     \label{tab:diffdock-rybp-all}
     \renewcommand{\arraystretch}{1.3}
     \setlength{\tabcolsep}{3.6pt}
@@ -126,7 +126,7 @@ Similarly, the confidence scores obtained for the five more favorable poses of t
 
 \subsection{Overall comparison}
 
-To facilitate an overall comparison across all investigated systems, the confidence scores for the five more favorable poses of each peptide were averaged for both the complete monomer and the catalytic domain of PADI4, as shown in Table~\ref{tab:diffdock-domain-monomer}.
+To facilitate an overall comparison across all investigated systems, the confidence scores for the five most favorable poses of each peptide were averaged for both the complete monomer and the catalytic domain of PADI4, as shown in Table~\ref{tab:diffdock-domain-monomer}.
 
 \begin{table}[H]
     \centering
@@ -145,7 +145,10 @@ To facilitate an overall comparison across all investigated systems, the confide
     \end{tabular}
 \end{table}
 
-For the complete PADI4 monomer, the mean confidence scores obtained for the shortened peptides ranged approximately from $-2.73$ to $-3.06$, whereas the values obtained using the catalytic domain ranged from approximately $-2.36$ to $-2.98$. These values were generally more favorable than those obtained for the full-length peptides, whose confidence scores ranged approximately from $-3.13$ to $-3.35$, and again no clear difference was observed between wild-type and citrullinated peptides. The catalytic residue Cys645 was the target of all the peptides, including, in some cases, direct contact with the arginine side chain. In particular, for the RYBP peptides, contacts with at least one arginine were observed for RYBP-wt, whereas competition between arginine and citrulline was observed for RYBP-cit53 and RYBP-cit56.
+For the complete PADI4 monomer, the mean confidence scores obtained for the shortened peptides ranged approximately from $-2.73$ to $-3.06$, whereas the values obtained using the catalytic domain ranged from approximately $-2.36$ to $-2.98$. These values were generally more favorable than those obtained for the full-length peptides, and again no clear difference was observed between wild-type and citrullinated peptides. The catalytic residue Cys645 was the target of all the peptides, including, in some cases, direct contact with the arginine side chain. In particular, for the RYBP peptides, contacts with at least one arginine were observed for RYBP-wt, whereas competition between arginine and citrulline was observed for RYBP-cit53 and RYBP-cit56.
+
+Consistently with the stochasticity of the diffusion-based docking algorithm and the variability observed in the results of different simulation runs, the docking poses were interpreted as late-stage intermediates along the PADI4--peptide binding process rather than ideal binding configurations. They were therefore not considered equivalent to structures that could be obtained by crystallography or cryo-electron microscopy.
+Furthermore, as previously hypothesized \cite{Neira2025,AlvarezRodriguezING4}, such variability may suggest an induced-fit association mechanism for the corresponding Polycomb protein regions, which would limit the conformational landscape in the process of recognition and binding to PADI4 \cite{AlvarezRodriguez2026}.
 
 \section{Sliding-window analysis with AutoDock Vina}
 
@@ -279,3 +282,205 @@ The graphs show that, in the case of C-RING1B peptides (Figures~\ref{fig:vina_en
 The behavior of the RYBP peptides (Figures~\ref{fig:vina_energy_rybp53_monomer}--\ref{fig:vina_energy_rybp56_domain}) is more complex, as the analysed region contains two arginines, Arg53 and Arg56. In the wild-type peptide, both arginines can contribute to the interaction with the catalytic pocket, leading to competition between possible interaction sites. A similar competition is present in the citrullinated variants, in which citrulline competes with the remaining unmodified arginine.
 
 These results indicate that, for RYBP, the central position of the target residue alone is not sufficient to determine the most favorable energy value. The docking profile also depends on the presence and position of the other arginine, possible competition between residues, and the overall sequence context of the window.
+
+\section{AlphaFold2-Multimer predictions}
+
+Two protein--peptide complexes were analyzed using AlphaFold2-Multimer v3: the complex formed by the wild-type C-RING1B peptide and the full-length PADI4 monomer, and the complex formed by the wild-type RYBP peptide and the full-length PADI4 monomer.
+
+For each complex, the best AlphaFold2-Multimer model according to the multimer confidence metric was considered for the subsequent structural analysis. The selected models were subsequently analyzed using ChimeraX, with particular attention paid to the position of the arginine residues relative to the catalytic pocket and to the Cys645 residue of PADI4.
+
+\subsection{Best model confidence metrics}
+
+The confidence metrics of the best AlphaFold2-Multimer models obtained for both complexes are reported in Table~\ref{tab:alphafold-selected-metrics}. The C-RING1B--PADI4 complex model had pLDDT, pTM, and ipTM values of 92.8, 0.934, and 0.500, respectively. For the RYBP--PADI4 complex, the corresponding values were 93.6, 0.941, and 0.656, respectively.
+
+\begin{table}[H]
+    \centering
+    \caption{Confidence metrics of the best AlphaFold2-Multimer models obtained for the C-RING1B--PADI4 and RYBP--PADI4 complexes.}
+    \label{tab:alphafold-selected-metrics}
+    \begin{tabular}{cccc}
+        \toprule
+        Complex & pLDDT & pTM & ipTM \\
+        \midrule
+        C-RING1B--PADI4 & 92.8 & 0.934 & 0.500 \\
+        RYBP--PADI4     & 93.6 & 0.941 & 0.656 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Both models showed high pLDDT and pTM values, indicating a high degree of confidence in the local structure and global organization of the complexes. In contrast, the ipTM values revealed a difference in the predicted quality of the interface. The RYBP--PADI4 complex showed an ipTM value of 0.656, which was higher than the value of 0.500 obtained for the C-RING1B--PADI4 complex.
+
+\subsection{Distances from the target arginine residues to Cys645}
+
+In the C-RING1B--PADI4 complex model (Figure~\ref{fig:alphafold_cring1b_cys645}), Arg231 was oriented toward the catalytic region. The distance was measured between the \texttt{CZ} atom of Arg231 and the \texttt{SG} atom of Cys645, yielding a value of 1.560~\AA.
+
+In the RYBP--PADI4 complex (Figure~\ref{fig:alphafold_rybp_cys645}), both arginines in the analyzed region, Arg53 and Arg56, may contribute to the recognition of the catalytic pocket. The simultaneous presence of these two residues thus allows for a different distribution of contacts compared to the C-RING1B case, in which Arg231 is the primary target residue in the region under consideration.
+
+In this case, the distances between the arginines and Cys645 were 13.330~\AA\ for Arg53 and 17.048~\AA\ for Arg56. These values indicate that, in the predicted conformation, the two arginines were not in direct contact with Cys645. However, they may still contribute to the interaction with the catalytic pocket through other contacts and through the overall geometry of the peptide region. The measured distances for all target residues are summarized in Table~\ref{tab:alphafold-distances}.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{interact_Cys645_Arg11_AlphaFold.png}
+        \caption{C-RING1B--PADI4 complex}
+        \label{fig:alphafold_cring1b_cys645}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{interact_Cys645_RYBP_AlphaFold.png}
+        \caption{RYBP--PADI4 complex}
+        \label{fig:alphafold_rybp_cys645}
+    \end{subfigure}
+    \caption{Structural details of the best AlphaFold2-Multimer models showing the relative orientation of the target arginine residues and the catalytic Cys645 of PADI4: (a) C-RING1B--PADI4 complex with Arg231 located in close proximity to Cys645, and (b) RYBP--PADI4 complex with Arg53 and Arg56 oriented towards the catalytic pocket. The peptide is represented in blue ribbon, target arginine and Cys645 residues in stick representation, and PADI4 in light gray ribbon.}
+    \label{fig:alphafold_cys645_interactions}
+\end{figure}
+
+\begin{table}[H]
+    \centering
+    \caption{Distances between the target arginine residues and the catalytic Cys645 in the best AlphaFold2-Multimer models.}
+    \label{tab:alphafold-distances}
+    \begin{tabular}{cccc}
+        \toprule
+        Complex & Target residue & PADI4 residue & Distance (\AA) \\
+        \midrule
+        C-RING1B--PADI4 & Arg231 & Cys645 & 1.560 \\
+        RYBP--PADI4     & Arg53 & Cys645 & 13.330 \\
+        RYBP--PADI4     & Arg56 & Cys645 & 17.048 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Energy minimization with GROMACS and rescoring with AutoDock Vina}
+
+The best wild-type poses obtained with DiffDock and the best AlphaFold2-Multimer models according to the multimer confidence metric were subjected to energy minimization using GROMACS. The same general workflow was applied to the four peptide--PADI4 systems. After minimization, the peptide and PADI4 components were separated and converted into PDBQT format for rescoring with AutoDock Vina using the \texttt{--score\_only} option. Therefore, the Vina calculations evaluated the minimized poses without performing a new docking search.
+
+Energy minimization resulted in relatively minor changes in the peptide structures, as quantified by the peptide RMSD values reported in Table~\ref{tab:gromacs-rmsd}. For the conformations obtained with DiffDock, the peptide RMSD was 0.303~\AA\ for C-RING1B-wt and 0.280~\AA\ for RYBP-wt, indicating that the overall geometry of the initial conformations was preserved.
+
+For the models obtained with AlphaFold2-Multimer, the peptide RMSDs were 0.685~\AA\ for C-RING1B-wt and 0.386~\AA\ for RYBP-wt. The corresponding PADI4 RMSDs were 0.210~\AA\ and 0.185~\AA, respectively, indicating that the minimization produced changes limited primarily to the peptide and the interface region.
+
+\begin{table}[H]
+    \centering
+    \caption{RMSD values obtained after GROMACS energy minimization of the DiffDock- and AlphaFold2-Multimer-derived peptide--PADI4 complexes.}
+    \label{tab:gromacs-rmsd}
+    \begin{tabular}{cccc}
+        \toprule
+        Peptide & Starting pose & PADI4 model & \begin{tabular}[c]{@{}c@{}}Peptide RMSD\\(\AA)\end{tabular} \\
+        \midrule
+        C-RING1B-wt & DiffDock  & Domain  & 0.303 \\
+        RYBP-wt     & DiffDock  & Domain  & 0.280 \\
+        \addlinespace
+        C-RING1B-wt & AlphaFold & Monomer & 0.685 \\
+        RYBP-wt     & AlphaFold & Monomer & 0.386 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The energy values obtained from AutoDock Vina rescoring of the minimized complexes are summarized in Table~\ref{tab:gromacs-vina-rescoring}. For the poses obtained with DiffDock, rescoring yielded intermolecular energies of $-14.198$~kcal/mol for C-RING1B-wt and $-17.005$~kcal/mol for RYBP-wt. The estimated free energies of binding also showed more favorable values for RYBP-wt, at $-4.209$~kcal/mol, compared to $-3.416$~kcal/mol for C-RING1B-wt.
+
+For the poses obtained with AlphaFold2-Multimer, RYBP-wt showed an estimated free energy of binding of $-3.614$~kcal/mol, compared to $-1.321$~kcal/mol for C-RING1B-wt. The final intermolecular energy was also more negative for RYBP-wt ($-20.091$~kcal/mol) than for C-RING1B-wt ($-7.189$~kcal/mol).
+
+\begin{table}[H]
+    \centering
+    \small
+    \setlength{\tabcolsep}{5pt}
+    \caption{AutoDock Vina rescoring values obtained after GROMACS energy minimization.}
+    \label{tab:gromacs-vina-rescoring}
+    \begin{tabular}{ccccc}
+        \toprule
+        Peptide & \begin{tabular}[c]{@{}c@{}}Starting\\pose\end{tabular} & \begin{tabular}[c]{@{}c@{}}PADI4\\model\end{tabular} & \begin{tabular}[c]{@{}c@{}}Estimated Free\\Energy of Binding\\(kcal/mol)\end{tabular} & \begin{tabular}[c]{@{}c@{}}Final\\Intermolecular Energy\\(kcal/mol)\end{tabular} \\
+        \midrule
+        C-RING1B-wt & DiffDock  & Domain  & $-3.416$ & $-14.198$ \\
+        RYBP-wt     & DiffDock  & Domain  & $-4.209$ & $-17.005$ \\
+        \addlinespace
+        C-RING1B-wt & AlphaFold & Monomer & $-1.321$ & $-7.189$ \\
+        RYBP-wt     & AlphaFold & Monomer & $-3.614$ & $-20.091$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The corresponding final total internal energies computed by AutoDock Vina are listed in Table~\ref{tab:gromacs-vina-internal-energy}.
+
+\begin{table}[H]
+    \centering
+    \caption{Final total internal energies obtained from AutoDock Vina after GROMACS energy minimization.}
+    \label{tab:gromacs-vina-internal-energy}
+    \begin{tabular}{cccc}
+        \toprule
+        Peptide & Starting pose & PADI4 model & \begin{tabular}[c]{@{}c@{}}Final Total Internal Energy\\(kcal/mol)\end{tabular} \\
+        \midrule
+        C-RING1B-wt & DiffDock  & Domain  & $-4.115$ \\
+        RYBP-wt     & DiffDock  & Domain  & $-5.779$ \\
+        \addlinespace
+        C-RING1B-wt & AlphaFold & Monomer & $+0.231$ \\
+        RYBP-wt     & AlphaFold & Monomer & $-9.462$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Overall, minimization with GROMACS allowed the initial geometries to be relaxed while maintaining the general position of the peptides relative to PADI4. Rescoring with AutoDock Vina yielded more favorable values for RYBP-wt compared to C-RING1B-wt, both when starting from the DiffDock poses and from the AlphaFold2-Multimer models. This result suggests greater predicted energetic stability for the RYBP--PADI4 complex under the conditions analyzed, although caution is warranted in the interpretation due to differences in the structural models of PADI4 and the characteristics of the initial poses.
+
+\section{Comparison with experimental data}
+
+The experimental measurements confirmed that the C-RING1B- and RYBP-derived peptides were capable of binding to PADI4. 
+The colorimetric assays provided a proof of binding to the catalytic active site for the two wild-type Polycomb peptides, namely C-RING1B-wt and RYBP-wt. These assays can be performed only for the wild-type peptides and do not provide analogous evidence for the citrullinated species. Therefore, the docking simulations provide a confirmation of active-site binding for the wild-type peptides and a prediction for the citrullinated peptides. The simulations additionally provide information about possible binding modes and their locations, which cannot be obtained from the colorimetric assays alone. This interpretation is consistent with the docking results, in which the best poses of all wild-type and citrullinated peptides were located near the catalytic residue Cys645 \cite{AlvarezRodriguez2026}.
+
+The docking results also provide an interpretation of the fluorescence data, since the binding region of PADI4 included a few nearby tryptophans (e.g., Trp347, located within 1~nm from Cys645), which could contribute to the variations in the fluorescence signal observed upon binding (Figure~\ref{fig:fluo_curves}) \cite{AlvarezRodriguez2026}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{fluo.jpg}
+    \caption{Fluorescence binding curves of PADI4 in the presence of increasing concentrations of the RYBP-derived peptides: (A) RYBP-wt ($\lambda_{\text{em}} = 330$~nm), (B) RYBP-cit53 ($\lambda_{\text{em}} = 350$~nm), and (C) RYBP-cit56 ($\lambda_{\text{em}} = 315$~nm), with excitation at $\lambda_{\text{ex}} = 280$~nm. The solid lines represent the best fits to the experimental data.}
+    \label{fig:fluo_curves}
+\end{figure}
+
+The NMR experiments showed that the isolated C-RING1B and RYBP peptides were disordered in solution. Consistently with this observation, the simulations showed that the peptides remained highly disordered while targeting the catalytic site of PADI4.
+
+The confidence scores obtained for the wild-type and citrullinated peptides were similar, and no clear difference was observed between the two groups. This indicates that the simulations did not have sufficient sensitivity to detect variations associated with the small chemical difference between the peptides, since citrulline and arginine differ by a single atom \cite{AlvarezRodriguez2026}.
+
+ITC and BLI measurements indicated that citrullination reduced the affinity of the peptides for PADI4, as shown by the higher $K_d$ values of the citrullinated species (Table~\ref{tab:experimental-kd}). In the case of RYBP, citrullination at Arg56 produced the most unfavorable effect from both a thermodynamic and a kinetic point of view \cite{AlvarezRodriguez2026}.
+
+\begin{table}[H]
+    \centering
+    \caption{Experimental dissociation constants ($K_d$) measured for the
+    C-RING1B- and RYBP-derived peptides interacting with PADI4.}
+    \label{tab:experimental-kd}
+    \begin{tabular}{cccc}
+        \toprule
+        Peptide & Fluorescence ($\mu$M) & ITC ($\mu$M) & BLI ($\mu$M) \\
+        \midrule
+        C-RING1B-wt &
+        $13 \pm 8$ &
+        $2.2$ &
+        $26 \pm 10$ \\
+        
+        C-RING1B-cit231 &
+        $23 \pm 18$ &
+        $8.8$ &
+        $114 \pm 40$ \\
+        
+        RYBP-wt &
+        $23 \pm 20$ &
+        $2.9$ &
+        $5.5 \pm 5.0$ \\
+        
+        RYBP-cit53 &
+        $8 \pm 5$ &
+        $13$ &
+        $23 \pm 10$ \\
+        
+        RYBP-cit56 &
+        $14 \pm 10$ &
+        $39$ &
+        $66 \pm 35$ \\
+        \bottomrule
+    \end{tabular}
+    
+    \vspace{2mm}
+    
+    \begin{minipage}{0.9\textwidth}
+        \small
+        \centering
+        The $K_d$ values obtained by ITC had an estimated relative error of 30\%. Lower $K_d$ values indicate a higher apparent affinity for PADI4.
+    \end{minipage}
+\end{table}
