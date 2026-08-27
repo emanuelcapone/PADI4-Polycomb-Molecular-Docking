@@ -146,6 +146,22 @@
 % Add comma between author name and year: (Author, Year)
 \renewcommand{\nameyeardelim}{\addcomma\space}
 
+% Numbered bibliography list in the final bibliography section
+\newcounter{bibcount}
+\defbibenvironment{bibliography}
+  {\setcounter{bibcount}{0}%
+   \list
+     {\stepcounter{bibcount}[\arabic{bibcount}]}
+     {\setlength{\leftmargin}{2.5em}%
+      \setlength{\itemindent}{0pt}%
+      \setlength{\itemsep}{\bibitemsep}%
+      \setlength{\parsep}{\bibparsep}%
+      \setlength{\labelwidth}{2em}%
+      \setlength{\labelsep}{0.5em}%
+      \setlength{\listparindent}{\parindent}}}
+  {\endlist}
+  {\item}
+
 % -------------------------------------------------------------------
 %   CHAPTER & SECTION HEADINGS (elegant styling via titlesec)
 % -------------------------------------------------------------------
@@ -347,7 +363,6 @@
 %   BIBLIOGRAPHY
 % ===========================
 \cleardoublepage
-\nocite{*}
 \printbibliography[heading=bibintoc, title={Bibliography}]
 
 % ===========================
