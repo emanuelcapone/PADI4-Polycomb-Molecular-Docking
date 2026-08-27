@@ -4,7 +4,7 @@
 
 In this chapter it is described the computational workflow designed to investigate the interaction between PADI4 and five peptides derived from the Polycomb proteins C-RING1B and RYBP (two peptides from C-RING1B and three peptides from RYBP). The protocol included the preparation of molecular models, the procedure for blind molecular docking, the analysis of the binding location, and the quantitative evaluation of the predicted docking scores. The simulations were carried out by using three well-known docking algorithms: DiffDock \cite{Corso2023}, AutoDock Vina \cite{Trott2010, Eberhardt2021}, and AlphaFold2-Multimer \cite{Evans2021}.
 
-The computational pipeline consisted of several consecutive steps. First, the three-dimensional structure of the PADI4 dimer was obtained from the Protein Data Bank (PDB) \cite{Berman2000}. In contrast, a molecular modeling software ChimeraX \cite{Pettersen2021} was used to create and prepare the peptide structures in an arbitrary (elongated) conformation. The accuracy of the initial structure of the peptides is important only in terms of its topology, since the exact docked conformation (determined by the rotations around the rotatable dihedral angles) is the output of the docking algorithm used. The peptide models were prepared each with an acetylated N-terminal and amidated C-terminal ends, as this is the most common occurrence for peptides used in wet-lab experiments.  
+The computational pipeline consisted of several consecutive steps. First, the three-dimensional structure of the PADI4 dimer was obtained from the Protein Data Bank (PDB) \cite{Berman2000}. In contrast, the molecular modeling software ChimeraX \cite{Pettersen2021} was used to create and prepare the peptide structures in an arbitrary (elongated) conformation. The accuracy of the initial structure of the peptides is important only in terms of its topology, since the exact docked conformation (determined by the rotations around the rotatable dihedral angles) is the output of the docking algorithm used. The peptide models were prepared each with an acetylated N-terminal and amidated C-terminal ends, as this is the most common occurrence for peptides used in wet-lab experiments.  
 
 The prepared receptor and ligand structures were then treated by using DiffDock and AutoDock Vina. In particular, DiffDock was used as the main tool for the generation of the PADI4/peptide binding poses, because of the very accurate predictive power of this algorithm \cite{Corso2023}, coupled with the possibility of treating such ligands with a relatively large number of degrees of freedom.  
 
@@ -35,11 +35,11 @@ All peptide sequences correspond to experimentally characterized regions of the 
         \toprule
         \textbf{Peptide} & \textbf{Protein} & \textbf{Sequence} & \textbf{Modification} \\
         \midrule
-        C-RING-wt & C-RING1B & \texttt{D\textsuperscript{221}GASEIELVFRPHPTLMEKD\textsuperscript{240}} & None (wild-type) \\
-        C-RING-R231Cit & C-RING1B & \texttt{G\textsuperscript{221}ASEIELVFXPHPTLMEKD\textsuperscript{240}} & Arg231 $\rightarrow$ Cit \\
-        RYBP-wt & RYBP & \texttt{G\textsuperscript{48}TSTRKPRINSQLVAQQ\textsuperscript{65}Y} & None (wild-type) \\
-        RYBP-R53Cit & RYBP & \texttt{K\textsuperscript{48}GTSTXKPRINSQLVAQQ\textsuperscript{65}Y} & Arg53 $\rightarrow$ Cit \\
-        RYBP-R56Cit & RYBP & \texttt{K\textsuperscript{48}GTSTRKPXINSQLVAQQ\textsuperscript{65}Y} & Arg56 $\rightarrow$ Cit \\
+        C-RING1B-wt & C-RING1B & \texttt{D\textsuperscript{221}GASEIELVFRPHPTLMEKD\textsuperscript{240}} & None (wild-type) \\
+        C-RING1B-cit231 & C-RING1B & \texttt{D\textsuperscript{221}GASEIELVFXPHPTLMEKD\textsuperscript{240}} & Arg231 $\rightarrow$ Cit \\
+        RYBP-wt & RYBP & \texttt{K\textsuperscript{48}GTSTRKPRINSQLVAQQ\textsuperscript{65}Y} & None (wild-type) \\
+        RYBP-cit53 & RYBP & \texttt{K\textsuperscript{48}GTSTXKPRINSQLVAQQ\textsuperscript{65}Y} & Arg53 $\rightarrow$ Cit \\
+        RYBP-cit56 & RYBP & \texttt{K\textsuperscript{48}GTSTRKPXINSQLVAQQ\textsuperscript{65}Y} & Arg56 $\rightarrow$ Cit \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -47,8 +47,8 @@ All peptide sequences correspond to experimentally characterized regions of the 
 
 \section{PADI4 receptor preparation}
 
-The PADI4 receptor structure was based on the X-ray structure deposited in the Protein Data Bank under the PDB under the identifier 3APN \cite{PDB_3APN}.
-This protein is a homodimer under physiological conditions. However, since the two monomers are identical to each other, only one (corresponding to chain A in the crystallographic structure) was considered, to reduce the computational complexity of the docking simulations. Moreover, to further reduce the computational cost and increase the accuracy of the docking poses obtained, two representations of the receptor were considered: beside the complete monomeric structure, it was also considered the sole catalytic-domain model (residues 295--663). This model corresponds to the catalytic region of PADI4 and contains the crucial residue Cys645 that performs the catalytic function.
+The PADI4 receptor structure was based on the X-ray structure deposited in the Protein Data Bank under the PDB identifier 3APN \cite{PDB_3APN}.
+This protein is a homodimer under physiological conditions. However, since the two monomers are identical to each other, only one (corresponding to chain A in the crystallographic structure) was considered, to reduce the computational complexity of the docking simulations. Moreover, to further reduce the computational cost and increase the accuracy of the docking poses obtained, two representations of the receptor were considered: besides the complete monomeric structure, it was also considered the sole catalytic-domain model (residues 295--663). This model corresponds to the catalytic region of PADI4 and contains the crucial residue Cys645 that performs the catalytic function.
 
 For the docking calculations, both receptor models were treated as rigid structures, neglecting any structural modification of the protein in the binding. For the simulations with AutoDock Vina, the docking receptor structures were converted from PDB to the PDBQT format required by this program by using Open Babel \cite{OBoyle2011}. The resulting PDBQT files were subsequently used as receptor inputs for the docking calculations.
 
@@ -164,7 +164,7 @@ It is important to note that such values obtained could not be interpreted as ri
 In AutoDock Vina, the exhaustiveness parameter controls the conformational search performed by the program within the space of possible ligand configurations.
 Higher values increase the number of search attempts and can improve sampling of the conformational space, but they also result in increased computational time. The default value (exhaustiveness = 8) was chosen as a compromise between a reasonably sufficient exploration of possible configurations and the need to keep the computational cost of the numerous simulations required by the sliding-window strategy manageable.
 The same value was maintained for all windows, for both PADI4 models, and for all peptide variants, in order to ensure that the results obtained are comparable. 
-For each simulation, up to ten output poses were requested as output for each simulation run. The generated poses were sorted by docking score, recalling that binding energies are negative and, therefore, lower values correspond to more favorable binding modes.
+Up to ten output poses were requested for each simulation run. The generated poses were sorted by docking score, recalling that binding energies are negative and, therefore, lower values correspond to more favorable binding modes.
 
 The energy range parameter defines the maximum difference in predicted affinity between an output pose and the best-ranked pose that allows each pose to be retained in the final docking ensemble. Its value was set to 3 kcal/mol.
 Among the poses obtained, the pose with the most favorable score was considered. 
