@@ -43,7 +43,6 @@ All peptide sequences correspond to experimentally characterized regions of the 
         \bottomrule
     \end{tabular}
 \end{table}
-\newpage
 
 \section{PADI4 receptor preparation}
 
@@ -93,11 +92,11 @@ The same procedure was subsequently applied to the seven-residue fragments gener
 \subsection{Terminal capping}
 \label{sec:terminal_capping}
 
-The peptide sequences investigated in this study represent isolated regions of the parent proteins. This is particularly relevant for docking simulations performed with AutoDock Vina, which used short peptide fragments for the sliding-window analysis. When modeled as isolated peptides, these regions possess free N- and C-terminal groups, namely an \(-\mathrm{NH_3^+}\) group at the N-terminal end and a \(-\mathrm{COO^-}\) group at the C-terminal end, which are charged in solution (positively and negatively, respectively) and, therefore, not representative of an internal segment within the native protein. To reduce the influence of these artificial terminal charges on the docking calculations, the peptide models were constructed with an acetylated N-terminal and an amidated C-terminal ends.
+The peptide sequences investigated in this study represent isolated regions of the parent proteins. This is particularly relevant for docking simulations performed with AutoDock Vina, which used short peptide fragments for the sliding-window analysis. When modeled as isolated peptides, these regions possess free N- and C-terminal groups, namely an \ce{-NH3^+} group at the N-terminal end and a \ce{-COO^-} group at the C-terminal end, which are charged in solution (positively and negatively, respectively) and, therefore, not representative of an internal segment within the native protein. To reduce the influence of these artificial terminal charges on the docking calculations, the peptide models were constructed with an acetylated N-terminal and an amidated C-terminal ends.
 
 Terminal capping was performed manually during the preparation of the initial peptide models and was subsequently applied using the same procedure to the peptide fragments generated for the sliding-window analysis. As a practical "trick" tool, during peptide construction one glycine residue was included at each end of the sequence, resulting in an initial model of the form \texttt{G--peptide--G}. These terminal glycine residues were subsequently transformed into the corresponding capping groups.
 
-The N-terminal glycine was converted into an acetyl group and assigned the three-letter residue name \texttt{ACE}, retaining the atoms required for the acetyl moiety (C, O, and CH$_3$). The C-terminal glycine was converted into an amide group and assigned the three-letter residue name \texttt{NHE}, retaining the terminal nitrogen atom. The resulting capped models therefore had the general structure \texttt{ACE--peptide--NHE} (Figure~\ref{fig:capping}). It should be noted that the capping procedure did not modify the amino acid sequence or backbone geometry of the peptide region under investigation. 
+The N-terminal glycine was converted into an acetyl group and assigned the three-letter residue name \texttt{ACE}, retaining the atoms required for the acetyl moiety (\ce{C}, \ce{O}, and \ce{CH3}). The C-terminal glycine was converted into an amide group and assigned the three-letter residue name \texttt{NHE}, retaining the terminal nitrogen atom. The resulting capped models therefore had the general structure \texttt{ACE--peptide--NHE} (Figure~\ref{fig:capping}). It should be noted that the capping procedure did not modify the amino acid sequence or backbone geometry of the peptide region under investigation. 
 
 The capped peptide models were subsequently protonated using the hydrogen-addition procedure implemented in UCSF ChimeraX \cite{Pettersen2021}. The protonated structures were then subjected to a final PDB normalization step in which \texttt{HETATM} records were converted to \texttt{ATOM} records and \texttt{CONECT} records (which explicitly indicate connections in the molecular topology, but are not necessary in this context) were removed, while preserving the \texttt{ACE}, \texttt{NHE}, and \texttt{CIT} definitions.
 
