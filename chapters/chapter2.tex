@@ -50,7 +50,7 @@ Geometry optimization algorithms iteratively modify the atomic coordinates until
 
 The concept of the potential energy surface underlies virtually all molecular modeling techniques. For instance, classical molecular dynamics (MD) simulation explores the potential energy surface by integrating Newton's equations of motion. This is convenient when the physical system may have access to many almost-equivalent energy minima that rapidly interconvert, as is the case in most biological systems. However, this classical simulation technique is difficult to apply for systems with a large quantity of degrees of freedom, for instance to study the binding of largely disordered polypeptides.
 
-Molecular docking can be interpreted as the exploration of a ligand-protein energy landscape to identify energetically favorable binding conformations. In this respect, this technique shares with MD (and other methodologies) the feature of sampling the potential energy hypersurface of a complex biological system. Although being simpler than MD (e.g., it does not capture conformational changes in the target protein), it is less computationally demanding and, therefore, it can explore binding processes that are not realistically accessible to more powerful modeling techniques.  
+Molecular docking can be interpreted as the exploration of a ligand-protein energy landscape to identify energetically favorable binding conformations. In this respect, this technique shares with MD (and other methodologies) the feature of sampling the potential energy hypersurface of a complex biological system. Although being simpler than MD (e.g., it does not capture conformational changes in the target protein), it is less computationally demanding and, therefore, it can explore binding processes that are not realistically accessible to more powerful modeling techniques.
 
 \section{Molecular docking}
 \label{sec:md}
@@ -119,14 +119,33 @@ The conformational search performed by AutoDock Vina is stochastic. Therefore, t
 The AutoDock Vina scoring function is an approximate model of the energetics of the ligand-receptor association~\cite{Trott2010}:
 
 \begin{equation}
-c =
-\sum_{i<j} f_{t_i t_j}(r_{ij}),
+\Delta G_{\mathrm{bind}} =
+V_{\mathrm{s,attr}}
++ w_{\mathrm{s,rep}} V_{\mathrm{s,rep}}
++ w_{\mathrm{hydr}} V_{\mathrm{hydr}}
++ w_{\mathrm{hbond}} V_{\mathrm{hbond}}
++ w_{\mathrm{rot}} N_{\mathrm{rot}},
 \label{eq:vina_general}
 \end{equation}
 
-where $r_{ij}$ is the distance between atoms $i$ and $j$, $t_i$ and $t_j$ denote their atom types, and $f_{t_i t_j}$ is a symmetric set of interaction functions of the interatomic distance $r_{ij}$.
+where $V_{\mathrm{s,attr}}$, $V_{\mathrm{s,rep}}$, $V_{\mathrm{hydr}}$, and
+$V_{\mathrm{hbond}}$ represent the intermolecular contributions to the
+binding affinity due to steric attraction, steric repulsion, hydrophobic
+forces, and hydrogen-bond interactions, respectively. In particular, the
+steric attraction term is defined as:
 
-The scoring function includes contributions related to steric complementarity, van der Waals interactions, hydrophobic contacts, hydrogen bonds, and entropic conformational effects. However, the score should not be interpreted as an accurate experimental free energy of binding. In particular, the treatment of solvent effects, entropy, receptor flexibility, and long-range electrostatic interactions is simplified.
+\begin{equation}
+V_{\mathrm{s,attr}} =
+w_{\mathrm{gauss1}}\,\mathrm{gauss1}
++
+w_{\mathrm{gauss2}}\,\mathrm{gauss2}.
+\label{eq:vina_gaussian}
+\end{equation}
+
+The quantity $N_{\mathrm{rot}}$ denotes the number of rotatable bonds
+between non-hydrogen atoms. The default weighting factors $w_i$ were
+determined empirically by fitting the scoring function to an extensive
+experimental dataset including various protein/ligand complexes. However, the score should not be interpreted as an accurate experimental free energy of binding. In particular, the treatment of solvent effects, entropy, receptor flexibility, and long-range electrostatic interactions is simplified.
 
 In the case of protein-peptide docking, these limitations become particularly relevant. Peptides contain a greater number of rotatable bonds than typical small-molecule ligands and can therefore adopt a wide range of conformations. Conformational analysis must simultaneously account for the peptide's position and orientation, its internal flexibility, and the possible interactions established by its side chains. Treating the receptor as rigid and relying on an approximate scoring function can therefore limit the accuracy of the predicted complexes. Nevertheless, AutoDock Vina is useful for comparing alternative binding modes and for evaluating how variations in the peptide sequence or in the local conformational context may affect the predicted interaction.
 
