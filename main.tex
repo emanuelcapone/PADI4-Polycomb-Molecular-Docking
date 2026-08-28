@@ -6,6 +6,8 @@
 %  Bibtex engine: biber  (backend for biblatex)
 % ============================================================================
 
+\pdfminorversion=7                  % PDF 1.7 required for PDF/A-2b
+
 \documentclass[
     12pt,           % standard body font size
     a4paper,        % EU paper format
@@ -36,7 +38,7 @@
     left=3.0cm,       % symmetric left and right margins
     right=3.0cm,
     headheight=15pt,
-    headsep=1.2cm,
+    headsep=0.75cm,   % distance from header line to body text (lowers header line)
     footskip=1.5cm
 ]{geometry}
 
@@ -77,7 +79,8 @@
 \usepackage{float}                      % precise float placement [H]
 \usepackage{subcaption}                 % subfigures (a), (b), …
 \usepackage[
-    justification=centering,
+    justification=justified,
+    singlelinecheck=false,
     labelfont=bf,
     font=small
 ]{caption}                              % caption styling
@@ -112,6 +115,7 @@
     hypertexnames=false,
     pdfstartview=FitH
 ]{hyperref}
+\usepackage{hyperxmp}                   % XMP metadata & PDF/A compliance (must be loaded after hyperref)
 
 % -------------------------------------------------------------------
 %   BIBLIOGRAPHY  (author–year, APA-like)
@@ -233,25 +237,28 @@
 ]{todonotes}                            % margin TODO notes (remove in final)
 
 % -------------------------------------------------------------------
-%   PDF METADATA
+%   PDF METADATA & PDF/A-2b CONFORMANCE
 % -------------------------------------------------------------------
-%\hypersetup{
-%    pdftitle   = {Thesis Emanuel Capone},
-%    pdfauthor  = {Emanuel Capone},
-%    pdfsubject = {Master's Thesis in Physics — Università della Calabria},
-%    pdfkeywords= {PADI4, citrullination, biophysics, protein, enzymology}
-%}
+\hypersetup{
+    pdfapart        = 2,
+    pdfaconformance = {B},
+    pdftitle        = {Thesis\_Capone\_Emanuel\_269099},
+    pdfauthor       = {Emanuel Capone},
+    pdfsubject      = {Master's Thesis in Physics — Università della Calabria},
+    pdfkeywords     = {PADI4, citrullination, biophysics, protein, enzymology},
+    pdflang         = {en}
+}
 
 % ====================================================================
-%   CUSTOM COMMANDS  (handy shortcuts)
+%   CUSTOM COMMANDS  (handy shortcuts, PDF-bookmark safe)
 % ====================================================================
 \newcommand{\padi}{PADI4\xspace}                                 % quick PADI4
-\newcommand{\cit}{\textit{citrullination}\xspace}
-\newcommand{\ca}{\ce{Ca^{2+}}\xspace}                           % calcium ion
-\newcommand{\kd}{$K_\mathrm{d}$\xspace}                         % dissociation constant
-\newcommand{\koff}{$k_\mathrm{off}$\xspace}
-\newcommand{\kon}{$k_\mathrm{on}$\xspace}
-\newcommand{\ic}{IC\textsubscript{50}\xspace}
+\newcommand{\cit}{\texorpdfstring{\textit{citrullination}}{citrullination}\xspace}
+\newcommand{\ca}{\texorpdfstring{\ce{Ca^{2+}}}{Ca2+}\xspace}                           % calcium ion
+\newcommand{\kd}{\texorpdfstring{$K_\mathrm{d}$}{Kd}\xspace}                         % dissociation constant
+\newcommand{\koff}{\texorpdfstring{$k_\mathrm{off}$}{koff}\xspace}
+\newcommand{\kon}{\texorpdfstring{$k_\mathrm{on}$}{kon}\xspace}
+\newcommand{\ic}{\texorpdfstring{IC\textsubscript{50}}{IC50}\xspace}
 
 % ====================================================================
 % ====================================================================
