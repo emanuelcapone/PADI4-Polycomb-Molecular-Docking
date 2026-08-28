@@ -28,7 +28,7 @@ Similarly, molecular docking was also performed for the citrullinated peptides, 
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.65\textwidth]{docking.jpg}
+    \includegraphics[width=0.8\textwidth]{docking.jpg}
     \caption{Docking poses of the full-length C-RING1B and RYBP peptides on the complete PADI4 monomer obtained using DiffDock. (A) Best poses for the wild-type peptides, C-RING1B-wt (green) and RYBP-wt (pink). The PADI4 monomer is shown in ribbon representation, with the C-terminal domain (residues 295--663) and the catalytic site around Cys645 indicated. The five best poses (red, orange, yellow, cyan, and blue) of the citrullinated peptides are shown for (B) C-RING1B-cit231, (C) RYBP-cit53, and (D) RYBP-cit56.}
     \label{fig:diffdock_poses}
 \end{figure}
@@ -170,26 +170,36 @@ Windows that do not contain the key peptide residue show identical values betwee
 
 To facilitate the comparison between the different peptide variants, the most favorable docking energies were plotted across the sliding windows, displaying the profiles for both the complete PADI4 monomer (panel A) and the isolated catalytic domain (panel B), for both the C-RING1B-derived and RYBP-derived peptides (Figures~\ref{fig:vina_energy_ring1}--\ref{fig:vina_energy_rybp56}). The energy value calculated for a window is assigned to the central residue of that window; for this reason, the values of the first and last three residues are not present in the graphs.
 
+\clearpage
+\vspace*{\fill}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{RING1B_energy_coupled.png}
+    \includegraphics[width=\textwidth]{RING1B_energy_coupled.png}
     \caption{Most favorable docking energies calculated by AutoDock Vina across the sliding windows for the C-RING1B peptide docked against (A) the complete PADI4 monomer, and (B) the isolated PADI4 catalytic domain. The shaded region highlights windows containing the key guest residue (Arg231/Cit231).}
     \label{fig:vina_energy_ring1}
 \end{figure}
+\vspace*{\fill}
+\clearpage
 
+\vspace*{\fill}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{RYBP53_energy_coupled.png}
+    \includegraphics[width=\textwidth]{RYBP53_energy_coupled.png}
     \caption{Most favorable docking energies calculated by AutoDock Vina across the sliding windows for the RYBP-cit53 peptide docked against (A) the complete PADI4 monomer, and (B) the isolated PADI4 catalytic domain. The shaded region highlights windows containing the key guest residue (Arg53/Cit53).}
     \label{fig:vina_energy_rybp53}
 \end{figure}
+\vspace*{\fill}
+\clearpage
 
+\vspace*{\fill}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{RYBP56_energy_coupled.png}
+    \includegraphics[width=\textwidth]{RYBP56_energy_coupled.png}
     \caption{Most favorable docking energies calculated by AutoDock Vina across the sliding windows for the RYBP-cit56 peptide docked against (A) the complete PADI4 monomer, and (B) the isolated PADI4 catalytic domain. The shaded region highlights windows containing the key guest residue (Arg56/Cit56).}
     \label{fig:vina_energy_rybp56}
 \end{figure}
+\vspace*{\fill}
+\clearpage
 
 The curves show that, in the case of C-RING1B peptides (Figure~\ref{fig:vina_energy_ring1}), the most favorable energy values are observed for windows containing the key peptide residue. In particular, the window centered around residue 231 (Arg231/Cit231) exhibits the minimum value for both the wild-type and citrullinated peptides, in the simulations performed using both the complete monomer and the catalytic domain of PADI4. In this window, arginine or citrulline occupies the central position of the seven-residue fragment.
 
@@ -214,14 +224,14 @@ The simulation results (Figure~\ref{fig:alphafold_rybp_cys645}) showed that in t
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[b]{0.48\textwidth}
+    \begin{subfigure}[b]{0.5\textwidth}
         \centering
         \includegraphics[width=\textwidth]{interact_Cys645_Arg11_AlphaFold.jpg}
         \caption{C-RING1B--PADI4 complex}
         \label{fig:alphafold_cring1b_cys645}
     \end{subfigure}
     \hfill
-    \begin{subfigure}[b]{0.48\textwidth}
+    \begin{subfigure}[b]{0.5\textwidth}
         \centering
         \includegraphics[width=\textwidth]{interact_Cys645_RYBP_AlphaFold_arrow.png}
         \caption{RYBP--PADI4 complex}

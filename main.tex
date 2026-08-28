@@ -77,13 +77,14 @@
 \usepackage{graphicx}                   % \includegraphics
 \graphicspath{{figures/}}               % default image folder
 \usepackage{float}                      % precise float placement [H]
-\usepackage{subcaption}                 % subfigures (a), (b), …
 \usepackage[
     justification=justified,
     singlelinecheck=false,
     labelfont=bf,
     font=small
-]{caption}                              % caption styling
+]{caption}                              % main caption styling (justified)
+\usepackage{subcaption}                 % subfigures (a), (b), …
+\captionsetup[subfigure]{justification=centering} % center subfigure titles only
 
 % -------------------------------------------------------------------
 %   TABLES
