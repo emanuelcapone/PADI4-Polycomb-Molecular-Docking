@@ -1,0 +1,2060 @@
+MODEL 1
+REMARK VINA RESULT:    -8.656      0.000      0.000
+REMARK INTER + INTRA:         -31.751
+REMARK INTER:                 -24.595
+REMARK INTRA:                  -7.156
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -4.072  41.899  66.414  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -4.882  42.417  67.180  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -2.947  41.315  66.832  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -2.595  41.247  68.236  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -1.439  40.312  68.270  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -0.739  40.369  66.933  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -1.817  40.570  65.910  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -2.472  42.650  68.812  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -1.615  43.424  68.389  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -3.329  42.976  69.781  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -4.010  42.293  70.084  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -3.314  44.280  70.411  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -3.619  44.148  71.897  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -3.014  44.835  72.719  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -4.557  43.263  72.240  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -5.015  42.730  71.516  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -4.937  43.045  73.621  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -4.753  41.580  73.989  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -4.223  41.268  75.053  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -5.196  40.682  73.106  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -5.624  41.005  72.250  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -5.079  39.257  73.340  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -3.995  38.667  72.449  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -4.215  38.454  71.259  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -2.821  38.406  73.030  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -2.689  38.600  74.012  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -2.066  38.014  72.486  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -6.383  38.538  73.028  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -7.403  38.733  74.141  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -7.821  39.856  74.413  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -7.802  37.634  74.785  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -7.428  36.733  74.524  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -8.477  37.703  75.533  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -6.400  43.418  73.813  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -6.846  43.039  75.221  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -6.568  44.920  73.613  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -7.474  45.175  72.413  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -4.359  45.201  69.800  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -3.674  46.250  68.932  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -2.562  46.923  69.730  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -1.266  46.239  69.516  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -0.391  46.021  70.494  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -0.623  46.408  71.745  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -1.037  45.923  68.584  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -1.484  46.883  71.976  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6       0.063  46.228  72.464  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6       0.741  45.397  70.189  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6       1.115  45.781  69.393  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -4.321  41.902  64.912  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -4.799  39.822  63.740  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -3.676  39.777  63.246  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -5.197  40.805  64.552  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -6.135  40.783  64.926  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.818  38.731  63.442  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -4.843  36.841  62.258  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -5.072  37.338  61.158  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -5.165  37.437  63.408  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -4.948  36.974  64.278  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -4.160  35.484  62.363  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -5.675  32.878  60.045  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -5.396  33.665  61.317  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -5.968  33.376  62.366  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -4.512  34.662  61.223  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -4.075  34.848  60.331  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -2.660  35.718  62.432  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -1.982  35.071  61.229  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -2.400  37.124  62.426  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -1.611  37.306  62.941  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -6.887  38.780  64.522  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -6.750  37.568  65.438  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -7.329  37.898  66.809  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -6.414  38.776  67.573  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -6.823  39.552  68.572  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -8.095  39.595  68.957  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -5.915  40.303  69.191  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -5.435  38.786  67.324  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -8.784  39.025  68.487  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -8.372  40.196  69.720  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -4.949  40.271  68.898  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -6.191  40.905  69.953  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -4.936  43.242  64.542  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -6.373  43.038  64.072  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -7.306  43.923  64.891  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -8.292  44.620  63.959  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -9.650  44.119  64.219  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -9.841  44.162  65.211  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -9.721  43.163  63.904  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4     -10.319  44.689  63.723  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.249      1.479      2.731
+REMARK INTER + INTRA:         -30.596
+REMARK INTER:                 -23.677
+REMARK INTRA:                  -6.919
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -4.122  41.743  66.330  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -5.008  42.199  67.049  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -2.986  41.233  66.810  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -2.711  41.180  68.231  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -1.498  40.325  68.330  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -0.728  40.438  67.035  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -1.757  40.572  65.952  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -2.716  42.584  68.818  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -1.884  43.413  68.454  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -3.655  42.848  69.728  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -4.309  42.122  69.984  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -3.765  44.147  70.361  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -3.806  43.991  71.875  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -3.238  44.806  72.599  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -4.480  42.941  72.350  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -4.923  42.309  71.701  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -4.592  42.683  73.771  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -4.201  41.244  74.074  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -3.840  40.922  75.204  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -4.275  40.379  73.060  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -4.580  40.708  72.156  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -3.929  38.981  73.221  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -2.745  38.630  72.331  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -2.311  39.446  71.521  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -2.222  37.411  72.486  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -2.614  36.776  73.167  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -1.434  37.124  71.922  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -5.090  38.078  72.832  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -6.387  38.866  72.710  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -6.668  39.446  71.665  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -7.178  38.883  73.786  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -6.902  38.390  74.623  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -8.051  39.390  73.762  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -6.030  42.904  74.219  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -6.982  42.528  73.089  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -6.319  42.035  75.437  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -6.324  42.903  76.691  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -5.035  44.865  69.930  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -6.142  43.847  69.682  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -7.495  44.550  69.709  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -8.237  44.319  68.448  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -9.436  44.843  68.207  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6     -10.057  45.619  69.092  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -7.814  43.737  67.739  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -9.618  45.826  69.978  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6     -10.967  46.000  68.877  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6     -10.013  44.570  67.041  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6     -10.517  43.757  67.116  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -4.285  41.739  64.816  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -4.697  39.672  63.597  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -3.557  39.649  63.139  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -5.134  40.637  64.411  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -6.083  40.597  64.753  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.690  38.572  63.249  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -4.653  36.672  62.138  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -4.836  37.151  61.021  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -5.030  37.282  63.263  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -4.850  36.833  64.149  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -3.969  35.320  62.293  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -5.738  32.765  60.102  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -5.434  33.644  61.307  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -6.154  33.608  62.302  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -4.363  34.437  61.214  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -3.812  34.420  60.368  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -2.467  35.553  62.293  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -1.863  35.020  60.998  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -2.205  36.955  62.399  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -1.370  37.092  62.850  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -6.821  38.624  64.265  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -6.752  37.401  65.174  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -7.341  37.746  66.537  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -6.490  38.726  67.249  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -6.903  39.402  68.317  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -8.121  39.243  68.824  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -6.055  40.259  68.879  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -5.553  38.889  66.908  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -8.765  38.592  68.396  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -8.403  39.773  69.637  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -5.129  40.380  68.493  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -6.336  40.790  69.691  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -4.883  43.075  64.406  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -6.349  42.889  64.028  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -7.171  44.040  64.595  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -8.532  44.080  63.908  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -8.722  42.850  63.125  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -8.520  42.047  63.704  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -8.099  42.858  62.331  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -9.678  42.801  62.803  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.161      2.853      5.463
+REMARK INTER + INTRA:         -30.344
+REMARK INTER:                 -23.735
+REMARK INTRA:                  -6.610
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -4.816  40.761  69.670  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -4.534  41.925  69.398  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -5.605  40.423  70.692  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -6.195  41.419  71.565  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -7.179  40.649  72.372  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -6.715  39.214  72.449  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -6.072  38.915  71.127  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -5.102  42.230  72.246  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -4.179  41.663  72.829  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -5.209  43.558  72.173  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -5.993  43.960  71.679  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -4.234  44.440  72.780  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -4.505  44.573  74.272  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -3.621  44.324  75.089  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -5.731  44.965  74.626  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -6.412  45.153  73.904  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -6.113  45.130  76.013  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -5.952  43.814  76.760  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -6.684  42.860  76.506  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -4.988  43.765  77.683  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -4.420  44.584  77.843  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -4.734  42.569  78.462  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -4.834  42.883  79.947  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -5.667  43.686  80.360  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -3.981  42.243  80.751  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -3.315  41.591  80.364  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -4.002  42.412  81.747  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -3.342  42.021  78.191  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -3.374  40.923  77.137  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -2.911  39.812  77.379  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -3.926  41.240  75.962  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -4.293  42.168  75.811  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -3.975  40.551  75.225  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -7.569  45.564  76.094  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -7.652  46.984  76.642  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -8.188  45.519  74.701  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -9.359  44.543  74.695  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -4.291  45.831  72.169  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -3.765  45.785  70.739  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -2.355  45.203  70.734  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -2.267  44.035  69.828  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -1.205  43.788  69.066  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -0.139  44.582  69.064  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -3.049  43.397  69.788  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -0.119  45.402  69.655  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6       0.651  44.366  68.473  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -1.233  42.709  68.290  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -0.623  42.827  67.558  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -4.262  39.617  68.831  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -5.591  39.219  66.831  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -6.336  38.435  67.413  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -4.569  39.834  67.432  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -3.994  40.467  66.895  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.804  39.534  65.357  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -5.502  38.161  63.370  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -4.879  39.043  62.785  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -5.984  38.308  64.606  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -6.488  37.543  65.031  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -5.761  36.821  62.693  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -3.471  33.972  63.739  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -4.092  35.058  62.873  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -3.677  35.258  61.733  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -5.089  35.761  63.416  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -5.383  35.547  64.358  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -7.265  36.598  62.658  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -7.631  35.754  61.441  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -7.670  35.917  63.849  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -6.961  35.952  64.495  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -7.024  40.435  65.243  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -6.645  41.725  64.523  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -7.542  41.910  63.304  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -7.216  40.922  62.251  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -7.887  40.837  61.106  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -8.907  41.642  60.825  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -7.509  39.911  60.229  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -6.449  40.284  62.410  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -9.194  42.345  61.492  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -9.396  41.550  59.946  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -6.734  39.299  60.443  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -7.997  39.818  59.350  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -2.761  39.551  69.063  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -2.424  38.331  69.914  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -1.851  38.787  71.252  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -2.466  37.960  72.376  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -3.140  38.853  73.329  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -3.651  39.563  72.823  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -2.452  39.293  73.922  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -3.782  38.318  73.896  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.149      3.219     10.737
+REMARK INTER + INTRA:         -30.311
+REMARK INTER:                 -22.453
+REMARK INTRA:                  -7.859
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -3.602  40.666  70.888  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -3.629  41.801  70.419  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -2.722  39.740  70.502  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -1.722  40.010  69.489  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -0.816  38.833  69.558  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -1.603  37.654  70.079  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -2.573  38.214  71.078  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -2.395  40.393  68.179  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -1.719  40.732  67.209  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -3.728  40.339  68.153  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -4.223  40.052  68.986  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -4.485  40.678  66.967  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -4.733  42.180  66.914  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -4.652  42.786  65.848  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -5.034  42.778  68.069  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -5.083  42.221  68.910  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -5.291  44.201  68.151  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -3.989  44.956  68.373  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -3.473  45.590  67.456  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -3.460  44.888  69.598  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -3.936  44.349  70.308  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -2.224  45.563  69.936  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -1.045  44.618  69.753  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8       0.083  45.063  69.553  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -1.310  43.311  69.825  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -2.254  42.996  69.993  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -0.565  42.639  69.711  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -2.229  46.030  71.383  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -3.338  45.355  72.179  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -3.380  44.131  72.274  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -4.237  46.159  72.751  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -4.159  47.160  72.644  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -4.995  45.766  73.291  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -6.227  44.484  69.317  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -6.831  45.876  69.164  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -7.342  43.445  69.334  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -8.375  43.789  68.266  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -5.837  39.981  66.956  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -6.465  40.099  65.572  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -5.962  38.963  64.687  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -7.041  37.986  64.414  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -6.810  36.768  63.931  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -5.581  36.340  63.658  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -7.996  38.258  64.601  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -4.788  36.946  63.817  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6      -5.440  35.409  63.292  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -7.854  35.972  63.723  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -7.857  35.272  64.379  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -4.600  40.252  71.962  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -4.160  40.555  74.337  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -4.030  39.348  74.524  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -4.434  41.079  73.140  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -4.529  42.081  73.053  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -4.011  41.535  75.492  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -5.011  43.754  75.518  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -3.917  44.310  75.460  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -5.152  42.427  75.538  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -6.081  42.033  75.587  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -6.291  44.576  75.572  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -5.959  48.135  76.870  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -6.357  46.667  76.818  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -6.998  46.163  77.738  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -5.974  45.980  75.739  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -5.448  46.452  75.017  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -7.058  44.334  74.281  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -7.667  45.643  73.791  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -6.164  43.823  73.289  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -6.562  43.062  72.860  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -3.888  40.730  76.776  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -3.086  41.521  77.805  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -2.226  40.565  78.623  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -2.531  40.680  80.067  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -1.591  40.693  81.007  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -0.298  40.601  80.712  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -1.978  40.801  82.275  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -3.498  40.753  80.351  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -0.005  40.518  79.749  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3       0.391  40.613  81.451  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -2.961  40.870  82.499  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -1.290  40.813  83.015  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -5.998  40.393  71.381  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -6.999  39.656  72.266  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -7.747  40.662  73.133  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -7.782  40.163  74.574  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -7.612  38.703  74.592  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -6.911  38.437  73.914  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -8.489  38.260  74.361  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -7.318  38.410  75.512  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.029      2.034      4.160
+REMARK INTER + INTRA:         -29.969
+REMARK INTER:                 -22.845
+REMARK INTRA:                  -7.124
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -4.349  41.334  68.780  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -3.803  42.428  68.658  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -5.351  41.112  69.633  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -5.874  42.159  70.488  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -7.112  41.567  71.062  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -6.956  40.065  71.084  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -6.170  39.712  69.857  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -4.776  42.689  71.399  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -4.076  41.912  72.045  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -4.628  44.014  71.449  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -5.237  44.597  70.892  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -3.620  44.641  72.278  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -4.048  44.610  73.739  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -3.428  45.255  74.582  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -5.110  43.858  74.035  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -5.574  43.352  73.295  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -5.616  43.746  75.388  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -5.577  42.294  75.843  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -6.070  41.966  76.920  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -4.991  41.425  75.016  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -4.606  41.759  74.145  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -4.890  40.015  75.335  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -3.430  39.617  75.493  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -2.871  38.944  74.631  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -2.813  40.039  76.600  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -3.315  40.591  77.279  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -1.843  39.805  76.757  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -5.491  39.157  74.232  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -6.955  38.845  74.509  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -7.627  39.589  75.219  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -7.448  37.740  73.945  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -6.855  37.160  73.368  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -8.414  37.484  74.094  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -7.056  44.236  75.438  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -7.107  45.612  76.092  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -7.607  44.327  74.019  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -8.573  45.503  73.923  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -3.407  46.095  71.884  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -1.968  46.297  71.423  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -1.935  46.427  69.903  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -1.958  45.094  69.257  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -0.854  44.431  68.925  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6       0.360  44.925  69.152  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -2.853  44.670  69.060  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6       0.463  45.830  69.590  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6       1.178  44.396  68.887  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -0.991  43.241  68.349  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -1.904  43.119  68.080  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -3.894  40.148  67.941  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -5.287  39.495  66.054  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -5.812  38.580  66.686  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -4.357  40.298  66.576  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -3.966  41.032  66.002  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.685  39.760  64.609  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -4.542  38.357  62.981  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -3.652  39.186  62.806  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -5.557  38.547  63.826  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -6.257  37.826  63.924  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -4.528  37.038  62.220  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -3.390  33.880  64.006  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -3.449  34.985  62.961  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -2.675  34.981  62.006  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -4.371  35.933  63.144  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -4.978  35.879  63.950  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -5.832  36.929  61.447  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -6.854  36.149  62.267  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -6.336  38.241  61.181  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -6.333  38.755  61.991  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -7.117  40.273  64.604  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -7.333  41.182  63.398  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -7.720  42.577  63.876  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -6.552  43.487  63.855  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -5.882  43.830  64.951  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -6.219  43.375  66.154  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -4.847  44.655  64.817  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -6.250  43.864  62.968  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -7.005  42.749  66.256  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -5.689  43.656  66.967  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -4.592  45.001  63.903  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -4.317  44.937  65.630  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -2.376  40.084  68.004  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -1.935  39.730  69.420  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -2.235  38.260  69.694  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -2.624  38.085  71.158  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -2.854  39.404  71.765  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -3.719  39.390  72.287  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -2.911  40.103  71.039  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -2.090  39.626  72.387  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.918      5.477     10.242
+REMARK INTER + INTRA:         -29.654
+REMARK INTER:                 -23.871
+REMARK INTRA:                  -5.783
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -5.916  42.795  74.146  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -4.835  42.264  74.394  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -6.417  43.798  74.870  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -5.714  44.341  76.016  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -6.477  45.572  76.352  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -7.902  45.395  75.883  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -7.823  44.597  74.615  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -5.499  43.255  77.060  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -6.456  42.629  77.513  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -4.240  43.035  77.443  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -3.499  43.584  77.032  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -3.904  42.029  78.430  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -3.808  42.662  79.811  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -2.853  43.380  80.100  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -4.799  42.393  80.663  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -5.554  41.794  80.363  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -4.823  42.935  82.007  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -4.019  42.045  82.944  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -4.382  40.894  83.173  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -2.923  42.583  83.485  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -2.680  43.536  83.255  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -2.074  41.840  84.394  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -2.510  42.079  85.832  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -2.221  43.128  86.403  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -3.210  41.103  86.415  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -3.424  40.260  85.902  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -3.526  41.208  87.368  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -0.621  42.271  84.267  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -0.198  42.370  82.808  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -0.422  41.447  82.030  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8       0.415  43.498  82.440  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8       0.576  44.230  83.118  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8       0.717  43.620  81.484  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -6.259  43.002  82.505  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -7.103  41.959  81.781  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -6.286  42.725  84.005  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -6.245  44.046  84.766  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -2.566  41.376  78.120  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -2.795  39.994  77.519  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -3.313  40.140  76.091  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -2.800  39.051  75.228  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -2.965  39.034  73.908  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -3.610  40.005  73.267  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -2.302  38.286  75.661  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -3.991  40.785  73.783  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6      -3.718  39.962  72.264  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -2.464  38.008  73.230  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -2.332  38.263  72.314  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -6.756  42.319  72.969  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -6.180  42.909  70.679  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -7.117  43.698  70.587  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -5.930  42.203  71.784  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -5.143  41.570  71.794  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.236  42.694  69.504  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -3.680  44.533  69.157  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -4.440  45.103  68.377  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -3.979  43.373  69.745  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -3.310  42.956  70.376  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -2.326  45.140  69.497  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -2.111  45.878  73.221  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -2.406  46.080  71.742  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -2.907  47.130  71.344  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -2.094  45.070  70.925  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -1.685  44.233  71.314  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -1.262  44.374  68.727  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2       0.072  45.107  68.824  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -1.128  43.063  69.284  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -1.279  42.408  68.601  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -5.031  41.196  69.337  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -4.721  40.879  67.877  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -3.502  39.967  67.803  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -2.586  40.213  68.939  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -2.058  39.234  69.668  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -2.321  37.954  69.425  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -1.247  39.569  70.668  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -2.351  41.168  69.171  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -2.937  37.700  68.666  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -1.903  37.235  69.999  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -1.049  40.542  70.854  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -0.830  38.850  71.243  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -7.372  40.980  73.344  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -7.103  39.962  72.241  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -6.731  38.622  72.864  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -6.965  38.680  74.370  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -7.973  37.680  74.748  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -7.570  36.755  74.689  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -8.762  37.744  74.121  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -8.280  37.852  75.695  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.778      3.862     12.168
+REMARK INTER + INTRA:         -29.258
+REMARK INTER:                 -23.629
+REMARK INTRA:                  -5.629
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -5.237  42.059  74.119  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -4.160  41.575  73.777  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -6.324  41.322  74.354  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -6.314  39.879  74.220  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -7.610  39.456  74.814  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -8.593  40.594  74.676  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -7.794  41.853  74.844  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -5.951  39.489  72.795  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -5.326  38.453  72.573  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -6.345  40.321  71.829  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -6.855  41.156  72.078  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -6.061  40.061  70.432  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -4.654  40.530  70.087  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -4.322  41.697  70.284  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -3.829  39.616  69.571  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -4.165  38.674  69.435  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -2.465  39.937  69.202  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -2.412  40.412  67.758  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -1.380  40.295  67.101  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -3.531  40.948  67.263  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -4.347  41.014  67.855  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -3.609  41.437  65.902  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -4.225  42.828  65.880  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -4.103  43.578  66.847  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -4.886  43.172  64.772  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -4.958  42.520  64.004  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -5.316  44.084  64.703  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -4.471  40.530  65.038  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -3.689  39.990  63.849  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -2.577  40.436  63.580  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -4.276  39.024  63.137  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -5.192  38.690  63.399  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -3.803  38.628  62.338  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -1.593  38.698  69.343  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -0.250  39.083  69.953  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -2.292  37.688  70.246  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -1.726  37.792  71.658  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -7.035  40.798  69.525  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -6.865  40.316  68.089  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -7.170  38.823  68.015  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -6.278  38.148  67.045  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -6.718  37.598  65.917  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -8.004  37.617  65.579  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -5.290  38.102  67.250  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -8.680  38.059  66.186  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6      -8.306  37.190  64.715  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -5.829  37.017  65.118  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -5.055  36.769  65.628  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -5.383  43.564  74.297  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -6.195  44.607  76.341  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -7.230  44.990  75.802  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -5.252  43.915  75.696  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -4.424  43.629  76.199  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.933  44.909  77.810  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -4.840  43.209  79.165  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -5.900  42.846  79.669  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -4.760  44.191  78.265  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -3.857  44.441  77.890  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -3.531  42.536  79.557  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -3.656  41.221  83.122  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -3.404  42.171  81.961  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -2.928  43.287  82.161  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -3.724  41.727  80.743  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -4.111  40.799  80.645  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -3.070  41.690  78.381  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -2.299  40.476  78.891  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -4.210  41.253  77.636  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -4.605  40.494  78.072  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -5.750  46.412  77.953  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -6.920  47.001  78.735  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -7.748  47.894  77.816  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -8.810  47.117  77.139  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -9.918  47.673  76.657  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3     -10.149  48.979  76.752  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3     -10.808  46.880  76.067  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -8.689  46.119  77.039  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -9.473  49.581  77.200  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3     -11.001  49.369  76.375  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3     -10.632  45.888  75.996  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3     -11.661  47.270  75.691  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -4.312  44.241  73.456  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -3.515  45.212  74.322  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -2.670  46.114  73.430  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -3.287  47.508  73.386  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -3.734  47.803  72.018  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -4.557  48.390  72.051  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -3.955  46.940  71.543  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -2.999  48.284  71.520  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.537      3.087     10.573
+REMARK INTER + INTRA:         -28.572
+REMARK INTER:                 -21.109
+REMARK INTRA:                  -7.463
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -3.243  39.987  71.335  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -3.266  41.154  70.949  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -2.373  39.086  70.877  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -1.378  39.422  69.878  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -0.480  38.236  69.854  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -1.272  37.029  70.296  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -2.231  37.521  71.339  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -2.058  39.902  68.604  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -1.439  40.583  67.788  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -3.333  39.546  68.436  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -3.783  38.986  69.145  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -4.090  39.941  67.266  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -4.047  41.453  67.099  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -3.917  41.952  65.982  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -4.157  42.182  68.211  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -4.261  41.710  69.098  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -4.130  43.630  68.185  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -3.022  44.150  69.089  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -1.887  43.684  69.013  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -3.354  45.120  69.944  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -4.305  45.460  69.956  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -2.389  45.699  70.857  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -3.086  46.171  72.125  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -4.203  46.683  72.067  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -2.425  45.997  73.271  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -1.510  45.571  73.266  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -2.840  46.292  74.143  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -1.690  46.897  70.233  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -0.382  46.491  69.570  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -0.073  46.945  68.471  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8       0.388  45.632  70.243  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8       0.090  45.286  71.145  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8       1.268  45.327  69.852  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -5.462  44.175  68.681  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -6.082  45.067  67.611  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -6.402  43.013  68.982  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -7.725  43.228  68.254  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -5.548  39.525  67.386  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -6.036  38.970  66.053  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -6.751  37.643  66.285  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -7.539  37.251  65.094  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -7.014  36.598  64.061  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -5.730  36.251  64.026  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -8.520  37.489  65.065  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -5.123  36.482  64.800  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6      -5.363  35.756  63.226  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -7.813  36.295  63.043  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -8.029  35.360  63.074  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -4.236  39.503  72.384  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -3.852  40.416  74.608  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -3.146  39.467  74.937  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -4.417  40.518  73.402  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -4.988  41.325  73.194  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -4.123  41.551  75.585  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -5.080  43.645  74.795  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -4.003  44.233  74.874  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -5.231  42.359  75.116  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -6.144  41.935  75.029  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -6.325  44.379  74.315  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -6.385  48.093  75.126  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -6.712  46.610  75.212  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -7.505  46.194  76.054  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -6.098  45.809  74.336  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -5.456  46.213  73.668  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -6.643  43.891  72.911  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -7.090  45.066  72.048  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -5.475  43.297  72.340  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -5.313  43.677  71.474  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -4.424  40.937  76.944  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -3.616  41.653  78.022  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -2.447  40.773  78.449  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -2.516  40.464  79.895  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -1.804  41.115  80.809  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -0.970  42.098  80.484  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -1.943  40.755  82.082  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -3.134  39.725  80.202  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -0.864  42.371  79.516  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -0.442  42.573  81.203  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -2.576  40.008  82.329  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -1.416  41.228  82.802  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -5.546  39.189  71.679  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -6.690  39.931  72.364  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -7.659  40.455  71.310  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -7.446  39.700  70.003  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -8.630  39.858  69.147  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -8.465  39.410  68.256  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -8.811  40.840  69.001  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -9.428  39.431  69.595  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.449      5.864     10.483
+REMARK INTER + INTRA:         -28.323
+REMARK INTER:                 -22.100
+REMARK INTRA:                  -6.223
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -4.798  41.998  73.734  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -4.032  41.745  74.662  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -5.540  43.106  73.685  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -5.497  44.103  74.735  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -6.250  45.254  74.168  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -7.237  44.725  73.155  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -6.564  43.560  72.491  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -5.914  43.485  76.062  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -7.048  43.030  76.207  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -4.996  43.470  77.030  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -4.083  43.860  76.846  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -5.270  42.909  78.337  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -4.812  43.869  79.426  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -4.884  45.085  79.253  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -4.340  43.322  80.548  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -4.307  42.316  80.625  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -3.874  44.128  81.657  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -2.356  44.066  81.748  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -1.682  43.841  80.745  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -1.821  44.269  82.954  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -2.432  44.451  83.738  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -0.389  44.236  83.171  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8       0.024  42.883  83.732  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8       0.961  42.262  83.235  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -0.679  42.428  84.773  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -1.439  42.977  85.147  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -0.448  41.536  85.186  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8       0.043  45.305  84.163  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -1.159  45.982  84.805  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -1.823  46.802  84.175  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -1.438  45.636  86.064  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -0.861  44.956  86.540  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -2.225  46.053  86.541  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -4.464  43.600  82.956  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -5.467  44.605  83.511  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -5.167  42.274  82.689  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -5.238  41.467  83.981  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -4.538  41.591  78.537  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -3.127  41.697  77.970  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -2.210  40.723  78.704  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -2.536  40.675  80.148  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -1.607  40.686  81.101  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -0.309  40.742  80.818  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -3.507  40.631  80.421  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -0.002  40.777  79.857  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6       0.370  40.748  81.566  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -2.012  40.640  82.366  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -2.843  40.163  82.418  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -4.938  41.032  72.565  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -4.415  41.511  70.237  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -5.574  41.319  69.878  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -4.018  41.396  71.507  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -3.049  41.568  71.735  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -3.348  41.899  69.222  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -2.751  44.257  69.320  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -3.605  44.566  68.492  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -2.556  43.002  69.730  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -1.837  42.814  70.413  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -1.850  45.320  69.932  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -2.570  45.742  73.642  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -2.658  45.960  72.139  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -3.435  46.792  71.674  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -1.860  45.208  71.377  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -1.244  44.541  71.820  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -0.450  45.127  69.373  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -0.210  46.112  68.233  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2       0.509  45.355  70.410  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2       0.863  44.515  70.709  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -2.485  40.675  68.959  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -2.971  39.964  67.699  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -2.674  40.831  66.481  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -3.428  40.358  65.298  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -2.838  39.969  64.171  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -1.516  39.980  64.028  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -3.612  39.562  63.169  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -4.437  40.328  65.349  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -0.928  40.290  64.789  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -1.100  39.679  63.158  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -4.616  39.555  63.278  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -3.197  39.261  62.299  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -4.658  39.630  73.081  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -3.227  39.231  72.736  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -3.243  37.974  71.873  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -1.824  37.654  71.415  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -1.841  37.278  69.994  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -1.051  36.680  69.793  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -1.786  38.110  69.425  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -2.697  36.784  69.787  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
+MODEL 10
+REMARK VINA RESULT:    -7.367      2.317     10.389
+REMARK INTER + INTRA:         -28.090
+REMARK INTER:                 -22.836
+REMARK INTRA:                  -5.253
+REMARK UNBOUND:                -7.156
+REMARK  Name = /kaggle/input/datasets/emanuelcap/capping/Capping/05_RYBPcit56/05_RYBPcit56_w5_v04final.pdb
+REMARK  37 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: CH3_1  and  C_2
+REMARK    2  A    between atoms: N_7  and  CA_8
+REMARK    3  A    between atoms: CA_8  and  C_9
+REMARK    4  A    between atoms: CA_8  and  CB_11
+REMARK    5  A    between atoms: CB_11  and  OG1_12
+REMARK    6  A    between atoms: CB_11  and  CG2_13
+REMARK    7  A    between atoms: N_21  and  CA_22
+REMARK    8  A    between atoms: CA_22  and  C_23
+REMARK    9  A    between atoms: CA_22  and  CB_25
+REMARK   10  A    between atoms: CB_25  and  CG_26
+REMARK   11  A    between atoms: CG_26  and  CD_27
+REMARK   12  A    between atoms: CD_27  and  NE_28
+REMARK   13  A    between atoms: N_45  and  CA_46
+REMARK   14  A    between atoms: CA_46  and  C_47
+REMARK   15  A    between atoms: CA_46  and  CB_49
+REMARK   16  A    between atoms: CB_49  and  CG_50
+REMARK   17  A    between atoms: CG_50  and  CD_51
+REMARK   18  A    between atoms: CD_51  and  CE_52
+REMARK   19  A    between atoms: CE_52  and  NZ_53
+REMARK   20  A    between atoms: CA_68  and  C_69
+REMARK   21  A    between atoms: N_81  and  CA_82
+REMARK   22  A    between atoms: CA_82  and  C_83
+REMARK   23  A    between atoms: CA_82  and  CB_85
+REMARK   24  A    between atoms: CB_85  and  CG_86
+REMARK   25  A    between atoms: CG_86  and  CD_87
+REMARK   26  A    between atoms: CD_87  and  NE_88
+REMARK   27  A    between atoms: CZ_89  and  OH2_91
+REMARK   28  A    between atoms: N_104  and  CA_105
+REMARK   29  A    between atoms: CA_105  and  C_106
+REMARK   30  A    between atoms: CA_105  and  CB_108
+REMARK   31  A    between atoms: CB_108  and  CG1_109
+REMARK   32  A    between atoms: CB_108  and  CG2_110
+REMARK   33  A    between atoms: CG1_109  and  CD1_111
+REMARK   34  A    between atoms: N_123  and  CA_124
+REMARK   35  A    between atoms: CA_124  and  C_125
+REMARK   36  A    between atoms: CA_124  and  CB_127
+REMARK   37  A    between atoms: CB_127  and  CG_128
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   LYS A   4      -3.203  42.018  68.091  0.00  0.00    +0.170 C 
+ATOM      2  O   LYS A   4      -3.482  42.093  66.897  0.00  0.00    -0.374 OA
+ATOM      3  N   PRO A   5      -3.080  40.858  68.738  0.00  0.00    -0.296 N 
+ATOM      4  CA  PRO A   5      -3.268  39.586  68.071  0.00  0.00    +0.217 C 
+ATOM      5  CB  PRO A   5      -2.792  38.586  69.065  0.00  0.00    +0.084 C 
+ATOM      6  CG  PRO A   5      -2.959  39.171  70.448  0.00  0.00    +0.049 C 
+ATOM      7  CD  PRO A   5      -2.683  40.639  70.313  0.00  0.00    +0.147 C 
+ENDROOT
+BRANCH   4   8
+ATOM      8  C   PRO A   5      -4.676  39.497  67.501  0.00  0.00    +0.169 C 
+ATOM      9  O   PRO A   5      -5.647  39.414  68.251  0.00  0.00    -0.375 OA
+ATOM     10  N   CIT A   6      -4.784  39.515  66.171  0.00  0.00    -0.292 N 
+ATOM     11  H   CIT A   6      -3.946  39.584  65.611  0.00  0.00    +0.195 HD
+BRANCH  10  12
+ATOM     12  CA  CIT A   6      -6.069  39.436  65.506  0.00  0.00    +0.214 C 
+BRANCH  12  13
+ATOM     13  C   CIT A   6      -6.248  38.064  64.872  0.00  0.00    +0.168 C 
+ATOM     14  O   CIT A   6      -6.982  37.228  65.397  0.00  0.00    -0.375 OA
+ATOM     15  N   ILE A   7      -5.577  37.834  63.742  0.00  0.00    -0.292 N 
+ATOM     16  H   ILE A   7      -4.990  38.563  63.364  0.00  0.00    +0.196 HD
+BRANCH  15  17
+ATOM     17  CA  ILE A   7      -5.664  36.568  63.043  0.00  0.00    +0.215 C 
+BRANCH  17  18
+ATOM     18  C   ILE A   7      -4.273  36.081  62.667  0.00  0.00    +0.169 C 
+ATOM     19  O   ILE A   7      -3.382  36.885  62.401  0.00  0.00    -0.375 OA
+ATOM     20  N   ASN A   8      -4.088  34.758  62.647  0.00  0.00    -0.287 N 
+ATOM     21  H   ASN A   8      -4.861  34.151  62.877  0.00  0.00    +0.196 HD
+BRANCH  20  22
+ATOM     22  CA  ASN A   8      -2.809  34.169  62.305  0.00  0.00    +0.241 C 
+BRANCH  22  23
+ATOM     23  C   ASN A   8      -2.362  34.650  60.932  0.00  0.00    +0.165 C 
+ATOM     24  O   ASN A   8      -3.007  34.354  59.928  0.00  0.00    -0.377 OA
+ATOM     25  N   NHE A   9      -1.255  35.396  60.891  0.00  0.00    -0.319 N 
+ATOM     26  H1  NHE A   9      -0.761  35.613  61.744  0.00  0.00    +0.180 HD
+ATOM     27  H2  NHE A   9      -0.913  35.743  60.006  0.00  0.00    +0.180 HD
+ENDBRANCH  22  23
+BRANCH  22  28
+ATOM     28  CB  ASN A   8      -2.894  32.651  62.264  0.00  0.00    +0.255 C 
+BRANCH  28  29
+ATOM     29  CG  ASN A   8      -4.338  32.181  62.154  0.00  0.00    +0.146 C 
+ATOM     30  OD1 ASN A   8      -5.002  31.967  63.165  0.00  0.00    -0.385 OA
+ATOM     31  ND2 ASN A   8      -4.822  32.022  60.920  0.00  0.00    -0.325 N 
+ATOM     32 HD21 ASN A   8      -4.236  32.211  60.120  0.00  0.00    +0.178 HD
+ATOM     33 HD22 ASN A   8      -5.775  31.712  60.787  0.00  0.00    +0.178 HD
+ENDBRANCH  28  29
+ENDBRANCH  22  28
+ENDBRANCH  20  22
+ENDBRANCH  17  18
+BRANCH  17  34
+ATOM     34  CB  ILE A   7      -6.482  36.742  61.772  0.00  0.00    +0.035 C 
+ATOM     35  CG2 ILE A   7      -7.837  36.063  61.936  0.00  0.00    +0.029 C 
+BRANCH  34  36
+ATOM     36  CG1 ILE A   7      -6.687  38.228  61.502  0.00  0.00    +0.013 C 
+ATOM     37  CD1 ILE A   7      -7.067  38.432  60.039  0.00  0.00    +0.010 C 
+ENDBRANCH  34  36
+ENDBRANCH  17  34
+ENDBRANCH  15  17
+ENDBRANCH  12  13
+BRANCH  12  38
+ATOM     38  CB  CIT A   6      -6.184  40.479  64.405  0.00  0.00    +0.083 C 
+BRANCH  38  39
+ATOM     39  CG  CIT A   6      -5.095  41.531  64.577  0.00  0.00    +0.047 C 
+BRANCH  39  40
+ATOM     40  CD  CIT A   6      -5.715  42.922  64.505  0.00  0.00    +0.137 C 
+BRANCH  40  41
+ATOM     41  NE  CIT A   6      -6.014  43.440  65.860  0.00  0.00    -0.326 N 
+ATOM     42  CZ  CIT A   6      -5.588  44.623  66.294  0.00  0.00    +0.107 C 
+ATOM     43  NH1 CIT A   6      -4.856  45.431  65.531  0.00  0.00    -0.365 N 
+ATOM     44  HE  CIT A   6      -6.566  42.868  66.483  0.00  0.00    +0.190 HD
+ATOM     45 HH11 CIT A   6      -4.608  45.152  64.592  0.00  0.00    +0.197 HD
+ATOM     46 HH12 CIT A   6      -4.548  46.323  65.891  0.00  0.00    +0.197 HD
+BRANCH  42  47
+ATOM     47  OH2 CIT A   6      -5.914  44.989  67.529  0.00  0.00    -0.530 OA
+ATOM     48  HH2 CIT A   6      -6.694  44.506  67.810  0.00  0.00    +0.354 HD
+ENDBRANCH  42  47
+ENDBRANCH  40  41
+ENDBRANCH  39  40
+ENDBRANCH  38  39
+ENDBRANCH  12  38
+ENDBRANCH  10  12
+ENDBRANCH   4   8
+BRANCH   1  49
+ATOM     49  CA  LYS A   4      -2.980  43.282  68.910  0.00  0.00    +0.214 C 
+BRANCH  49  52
+ATOM     50  C   ARG A   3      -4.377  44.144  70.708  0.00  0.00    +0.168 C 
+ATOM     51  O   ARG A   3      -4.564  45.210  70.127  0.00  0.00    -0.375 OA
+ATOM     52  N   LYS A   4      -3.630  43.161  70.199  0.00  0.00    -0.292 N 
+ATOM     53  H   LYS A   4      -3.515  42.308  70.729  0.00  0.00    +0.195 HD
+BRANCH  50  54
+ATOM     54  CA  ARG A   3      -5.004  43.888  72.072  0.00  0.00    +0.215 C 
+BRANCH  54  57
+ATOM     55  C   THR A   2      -5.770  41.780  73.015  0.00  0.00    +0.177 C 
+ATOM     56  O   THR A   2      -6.897  42.219  73.230  0.00  0.00    -0.373 OA
+ATOM     57  N   ARG A   3      -4.798  42.508  72.463  0.00  0.00    -0.291 N 
+ATOM     58  H   ARG A   3      -3.893  42.086  72.313  0.00  0.00    +0.196 HD
+BRANCH  55  59
+ATOM     59  CA  THR A   2      -5.421  40.343  73.379  0.00  0.00    +0.248 C 
+BRANCH  59  63
+ATOM     60  CH3 ACE A   1      -2.821  39.581  76.047  0.00  0.00    +0.233 C 
+ATOM     61  C   ACE A   1      -3.569  39.511  74.724  0.00  0.00    +0.140 C 
+ATOM     62  O   ACE A   1      -3.198  38.744  73.838  0.00  0.00    -0.387 OA
+ATOM     63  N   THR A   2      -4.626  40.316  74.590  0.00  0.00    -0.291 N 
+ATOM     64  H   THR A   2      -4.880  40.924  75.356  0.00  0.00    +0.196 HD
+ENDBRANCH  59  63
+BRANCH  59  65
+ATOM     65  CB  THR A   2      -6.722  39.576  73.556  0.00  0.00    +0.150 C 
+ATOM     66  CG2 THR A   2      -6.557  38.155  73.026  0.00  0.00    +0.087 C 
+BRANCH  65  67
+ATOM     67  OG1 THR A   2      -7.059  39.530  74.945  0.00  0.00    -0.445 OA
+ATOM     68  HG1 THR A   2      -7.215  38.621  75.207  0.00  0.00    +0.238 HD
+ENDBRANCH  65  67
+ENDBRANCH  59  65
+ENDBRANCH  55  59
+ENDBRANCH  54  57
+BRANCH  54  69
+ATOM     69  CB  ARG A   3      -4.366  44.845  73.067  0.00  0.00    +0.089 C 
+BRANCH  69  70
+ATOM     70  CG  ARG A   3      -3.981  44.088  74.334  0.00  0.00    +0.073 C 
+BRANCH  70  71
+ATOM     71  CD  ARG A   3      -4.939  44.460  75.460  0.00  0.00    +0.230 C 
+BRANCH  71  72
+ATOM     72  NE  ARG A   3      -4.792  43.537  76.608  0.00  0.00    -0.323 N 
+ATOM     73  CZ  ARG A   3      -5.702  42.620  76.920  0.00  0.00    +0.144 C 
+ATOM     74  NH1 ARG A   3      -6.819  42.467  76.216  0.00  0.00    -0.309 N 
+ATOM     75  NH2 ARG A   3      -5.468  41.843  77.974  0.00  0.00    -0.309 N 
+ATOM     76  HE  ARG A   3      -3.962  43.608  77.180  0.00  0.00    +0.300 HD
+ATOM     77 HH11 ARG A   3      -6.996  43.059  75.416  0.00  0.00    +0.296 HD
+ATOM     78 HH12 ARG A   3      -7.491  41.760  76.481  0.00  0.00    +0.296 HD
+ATOM     79 HH21 ARG A   3      -4.620  41.959  78.509  0.00  0.00    +0.296 HD
+ATOM     80 HH22 ARG A   3      -6.139  41.136  78.240  0.00  0.00    +0.296 HD
+ENDBRANCH  71  72
+ENDBRANCH  70  71
+ENDBRANCH  69  70
+ENDBRANCH  54  69
+ENDBRANCH  50  54
+ENDBRANCH  49  52
+BRANCH  49  81
+ATOM     81  CB  LYS A   4      -1.480  43.481  69.066  0.00  0.00    +0.075 C 
+BRANCH  81  82
+ATOM     82  CG  LYS A   4      -1.199  44.883  69.595  0.00  0.00    +0.008 C 
+BRANCH  82  83
+ATOM     83  CD  LYS A   4      -1.367  45.896  68.468  0.00  0.00    -0.024 C 
+BRANCH  83  84
+ATOM     84  CE  LYS A   4      -1.416  47.304  69.053  0.00  0.00    -0.097 C 
+BRANCH  84  85
+ATOM     85  NZ  LYS A   4      -2.383  47.341  70.159  0.00  0.00    +0.402 N 
+ATOM     86  HZ1 LYS A   4      -2.161  46.615  70.826  0.00  0.00    -0.091 HD
+ATOM     87  HZ2 LYS A   4      -3.314  47.193  69.797  0.00  0.00    -0.091 HD
+ATOM     88  HZ3 LYS A   4      -2.338  48.241  70.615  0.00  0.00    -0.091 HD
+ENDBRANCH  84  85
+ENDBRANCH  83  84
+ENDBRANCH  82  83
+ENDBRANCH  81  82
+ENDBRANCH  49  81
+ENDBRANCH   1  49
+TORSDOF 33
+ENDMDL
